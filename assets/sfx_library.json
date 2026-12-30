@@ -49,6 +49,16 @@
       "ms": 522,
       "prompt": "single running footstep, rubber sneaker sole on concrete, one short tap with a tiny scuff, close, dry room, only one step, no music, no echo"
     },
+    "hand_swipe_miss": {
+      "file": "assets/sfx/whooshes/hand_swipe_miss.mp3",
+      "category": "whooshes",
+      "tags": [
+        "hand swipe miss",
+        "grab misses"
+      ],
+      "ms": 522,
+      "prompt": "an open hand swipes fast through the air close by and grabs nothing, one short light swish, dry, no impact, no music, no echo"
+    },
     "plastic_snap": {
       "file": "assets/sfx/impacts/plastic_snap.mp3",
       "category": "impacts",

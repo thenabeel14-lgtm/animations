@@ -53,6 +53,15 @@
     "stability": 0.35,
     "style": 0.45
   },
+  "vo_007": {
+    "kind": "voice",
+    "speaker": "Tank",
+    "text": "With what?",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.9,
+    "style": 0.0
+  },
   "vo_008": {
     "kind": "voice",
     "speaker": "Narrator",

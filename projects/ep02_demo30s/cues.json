@@ -69,7 +69,7 @@
     {
       "id": "glide",
       "frames": 60,
-      "tailFrames": 8,
+      "tailFrames": 18,
       "mood": "playful",
       "music_track": "max_capers",
       "cues": [
@@ -208,7 +208,7 @@
     },
     {
       "id": "end",
-      "frames": 90,
+      "frames": 109,
       "tailFrames": 0,
       "music_track": "SILENCE",
       "cues": [
