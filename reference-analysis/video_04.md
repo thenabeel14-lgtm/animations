@@ -156,7 +156,7 @@ kind: **T** twist, **S** scale or shot jump, **C** comedy, **N** new rule or too
 
 that's 52 resets in 121 seconds, **about one every 2 seconds**. the fastest so far (01 and 02 are at 7, 03 at 8).
 
-**densest of the four.** nothing longer than about 5 seconds goes by without something new.
+**densest of the four.** nothing longer than about 6 seconds goes by without something new.
 
 #### ending
 
