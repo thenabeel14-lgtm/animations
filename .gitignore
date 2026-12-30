@@ -14,3 +14,6 @@ renders/*
 
 # test beeps from generate_audio.py --placeholder
 renderer/public/audio/*/beep-*
+
+# audio test of a few scenes, generate_audio.py --scenes
+projects/*/timeline.part.json

@@ -30,7 +30,7 @@
 | `[TIGHT CUT: 0.05s]` | 0.05s | 3 | an interruption |
 | no tag | 0.15s | 9 | normal reply |
 
-**these two tags are edit instructions, not elevenlabs commands.** the voice could read them out loud. record each line on its own without the tag, then place the gap in the timeline.
+**these two tags are edit instructions, not elevenlabs commands.** `scripts/generate_audio.py` turns them into silence and never sends them to the voice. if you paste lines into elevenlabs by hand, take the tags out.
 
 ## loop map
 
@@ -189,10 +189,12 @@
 
 **running jokes to keep consistent:** sandwich to crouton (first beat to last beat), tank's sneeze (mini-story 2 to 4), speed bump (hook to climax), zippy's shinier snowball.
 
-## before audio
+## audio
 
-- `scripts/generate_audio.py` can't do this yet. it uses one voice per episode and this has 7 speakers. it also leaves 6 frames between lines, so the 3-frame tight cut isn't possible
-- it doesn't know `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]` and would send them to the voice as text
+- `python3 scripts/plan_to_timeline.py projects/ep01/plan.md` turns this sheet into `timeline.json`. run it again after changing lines here
+- `scripts/generate_audio.py` handles all 7 speakers and places both gap tags frame exact. it takes the tags out before the text goes to the voice
+- the voices in `timeline.json` are a first pick from stock voices, nobody has listened to them in these roles yet
+- every effect starts on frame 0 of its beat for now. move it to its contact frame when the shot exists
 
 ## rule check
 

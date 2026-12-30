@@ -114,7 +114,7 @@ check their docs before generating, models and tags change `[ext]`.
 - older models: `<break time="0.4s" />`, up to 3s. too many makes the voice unstable
 - pauses from tags aren't frame exact. **generate line by line and place the gaps in the timeline.** all gaps in section 2 are made there, not in the voice
 - write numbers as words: "nine point eight metres per second squared"
-- one voice, one settings block, saved per episode
+- one voice and one settings block per speaker, saved per episode
 - get timestamps with the audio. captions and mouth moves read from them
 - api key comes from the environment. **never in a file or commit**
 
@@ -141,6 +141,11 @@ one per episode, `projects/<episode>/timeline.json`. `scripts/generate_audio.py`
 }
 ```
 
+- **several speakers:** add `"voices": { "max": { "voiceId": "..." }, ... }` and put `"speaker": "max"` on each cue. a speaker uses the shared `voice` block for anything it doesn't set
+- **exact gaps:** start a line with `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]`. it's silence on the timeline and never goes to the voice. without a tag the gap is `gapFrames`, 6 if you don't set it
+- a line with no `at` plays right after the line before it
+- `"under": true` on an effect lets voices play over it. never use it on the 3 biggest hits
+- the silence elevenlabs leaves around a line is cut off, so gaps are exact
 - `at` counts from the start of the scene
 - an effect stays on its frame, always. a voice line waits until nothing else plays
 - a scene gets longer when its sound doesn't fit

@@ -93,7 +93,8 @@ run from `renderer/`:
 sound, from the repo root:
 
 - `python3 scripts/generate_audio.py projects/<episode>/timeline.json` needs `ELEVENLABS_API_KEY` in `.env`
-- add `--placeholder` for beeps with no key, `--dry-run` for timing only
+- add `--placeholder` for beeps with no key, `--dry-run` for timing only, `--scenes b001,b002` to make just those scenes
+- `python3 scripts/plan_to_timeline.py projects/<episode>/plan.md` turns a beat sheet into a first `timeline.json`, all speakers and gaps included
 - it writes `timeline.built.json`, and scenes get longer if the sound needs it. never edit that file by hand
 
 fresh machine: `bash scripts/setup_env.sh`

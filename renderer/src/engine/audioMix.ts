@@ -10,7 +10,7 @@ export interface BuiltTimeline {
   scenes: { id: string; from: number; frames: number; planned: number }[];
   clips: {
     id: string; kind: string; scene: string; from: number; frames: number;
-    src: string | null; gainDb: number; text: string;
+    src: string | null; gainDb: number; text: string; speaker?: string;
   }[];
   voiceRanges: number[][];
   music: { src: string; gainDb: number } | null;
