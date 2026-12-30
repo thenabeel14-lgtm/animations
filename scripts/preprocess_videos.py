@@ -66,6 +66,15 @@ def extract_frames(video, out):
     })
 
 
+def extract_full_hook(video, out):
+    """Every source frame of the hook, for frame-by-frame motion work."""
+    folder = out / "frames_hook_full"
+    shutil.rmtree(folder, ignore_errors=True)
+    folder.mkdir(parents=True)
+    ffmpeg("-i", video, "-t", HOOK_END, "-fps_mode", "passthrough", "-vf", "scale=960:-1",
+           "-q:v", 3, folder / "frame_%05d.jpg")
+
+
 def analyse_audio(wav, out):
     y, _ = librosa.load(wav, sr=SR, mono=True)
     hop = int(SR * HOP_SEC)
@@ -142,6 +151,7 @@ def main():
         wav = out / "audio_16k_mono.wav"
         if "frames" in args.stages:
             extract_frames(video, out)
+            extract_full_hook(video, out)
         if "audio" in args.stages or not wav.exists():
             ffmpeg("-i", video, "-vn", "-ac", 1, "-ar", SR, wav)
         if "audio" in args.stages:
