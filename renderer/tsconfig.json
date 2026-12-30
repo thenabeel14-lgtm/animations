@@ -11,5 +11,5 @@
     "skipLibCheck": true,
     "esModuleInterop": true
   },
-  "include": ["src", "remotion.config.ts"]
+  "include": ["src", "tests", "remotion.config.ts"]
 }

@@ -4,7 +4,7 @@
 
 ## the rules are not optional
 
-there are 6 rule files. **read all 6 in full before planning, scripting, storyboarding, coding, making audio for or rendering any video, even a 5 second test.** they load by themselves at the start of a claude code session. if one isn't in your context (long session, subagent, other tool), open it and read it.
+there are 7 rule files. **read all 7 in full before planning, scripting, storyboarding, coding, making audio for or rendering any video, even a 5 second test.** they load by themselves at the start of a claude code session. if one isn't in your context (long session, subagent, other tool), open it and read it.
 
 | file | owns |
 |---|---|
@@ -14,6 +14,11 @@ there are 6 rule files. **read all 6 in full before planning, scripting, storybo
 | `.claude/rules/04-studio-polish-and-visuals.md` | lines, light, blur, flashes, colour, equations |
 | `.claude/rules/05-physics-and-environment-fx.md` | real numbers, matter-js, particles, force arrows |
 | `.claude/rules/06-voice-and-sfx-design.md` | voice, silence, effects, mix, cue sheet |
+| `.claude/rules/07-character-cast-bible.md` | the 6 locked characters: colours, sizes, faces, personality |
+
+### the cast is locked
+
+**every video uses only the 6 approved rigs in `renderer/src/engine/cast/`: max, gizmo, maya, tank, zippy, bolt.** no other characters, no changed colours, outfits or proportions, no redrawn or simplified versions. the old plain hero in `StudioCharacterRig.tsx` is for the engine demo only. any change needs the user's clear yes first, the steps are in 07.
 
 ### when rules fight
 
@@ -33,7 +38,7 @@ every step has a gate. don't start the next one until it passes.
 | script | reset table, set-up and payoff list, cue sheet draft | 01, 06 |
 | storyboard | 0.1s grid for the first 3s, shot size and reason per shot | 01, 02 |
 | code | motion, physics and camera as pure functions of the frame | 02 to 05 |
-| render | stills looked at, video checked, sound checked on contact frames | all 6 |
+| render | stills looked at, video checked, sound checked on contact frames, cast matches 07 | all 7 |
 
 - at each gate go through the "reject if" list at the end of the matching files. fix every fail
 - a rule may be broken **on purpose** only. say which one and why, in the reply and in the episode notes
@@ -52,6 +57,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 |---|---|
 | `DeterministicPhysicsWorld.ts` | bodies, ramps, pendulums, throws, drag, exact friction, forces in newtons, contact events. `snapshot(frame)` works in any order |
 | `rigPose.ts` + `StudioCharacterRig.tsx` | poses, ik, planted feet, faces. svg rig by default, rive if a `.riv` is in `assets/rigs/` |
+| `cast/` | the 6 locked characters, one rig file each, same props. see 07 |
 | `cameraTrack.ts` + `VirtualCamera2D.tsx` | follow, zoom, tilt, shake, `findSlot` for text that never covers the action |
 | `ParallaxStage25D.tsx` | 4 layers, floor, boxes, blur on the layers behind and in front in a close-up |
 | `particles.ts` + `EnvironmentFXLayer.tsx` | shadows, dust, sparks, rings, wind |
@@ -61,6 +67,8 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 | `theme.ts` | the only place for colours |
 
 - `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
+- `CastBiblePreview` is the approved cast sheet. `assets/rigs/cast_preview.html` is the same with controls
+- the old run, brake and slam poses don't drive the cast yet. connect them before the first episode
 - `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
 - engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
 - rive mode was tested with one sample file, not with a character of ours
@@ -72,8 +80,9 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 run from `renderer/`:
 
 - `npm run typecheck`
-- `npm test` for physics, joints, camera, effects and audio timing. **run it after every engine change**
+- `npm test` for physics, joints, camera, effects, the cast lock and audio timing. **run it after every engine change**
 - `npm run studio` to preview
+- `npm run cast:board` and `npm run cast:page` for the cast sheet
 - `npm run render:4k` for `MainVideo`. goes to `renders/`
 - `npm run still` and `npm run render` are for the old test scene
 

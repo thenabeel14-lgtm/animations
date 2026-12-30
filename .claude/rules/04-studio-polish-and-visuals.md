@@ -59,9 +59,9 @@ EWS can drop the taper and rim. nobody can see them.
 
 ## 6. colour
 
-- **2 accents. that's it.** everything else is ink, paper and greys
+- **2 accents for effects, arrows and maths. that's it.** the world around them is ink, paper and greys. the cast brings its own locked colours, see 07
 - accent A = the force or idea of the episode. accent B = danger
-- the hero owns one look and nothing else shares it `[01]` `[02]` `[03]`
+- each of the 6 characters owns one look and nothing else shares it `[01]` `[02]` `[03]`, 07 has the exact colours
 - no third colour for "variety". different values of the same thing use light and dark of one accent
 - starting values, change them once and only in one file:
 
@@ -99,7 +99,7 @@ entry order, after the effect already happened (see 01):
 
 - [ ] it has a plain uniform `<line>` limb in WS or closer
 - [ ] shadows or rims point in different directions
-- [ ] there's a third accent
+- [ ] there's a third accent (cast colours from 07 don't count)
 - [ ] text or the contact point is blurred
 - [ ] more than one full screen flash in any second
 - [ ] glow is on something that isn't light, impact, an arrow or the key equation

@@ -10,6 +10,8 @@
     "render": "remotion render StickmanPhysics ../renders/stickman-physics.mp4",
     "render:4k": "remotion render src/index.ts MainVideo ../renders/output_4k60.mp4 --width=3840 --height=2160 --fps=60 --crf=15 --pixel-format=yuv420p --concurrency=50%",
     "still": "remotion still StickmanPhysics ../renders/stickman-physics.png",
+    "cast:board": "remotion still CastBiblePreview ../renders/cast_board_preview.png",
+    "cast:page": "node tools/build-cast-preview.mjs",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts* && python3 ../scripts/test_generate_audio.py"
   },
@@ -27,9 +29,11 @@
     "remotion": "4.0.552"
   },
   "devDependencies": {
+    "@fontsource-variable/baloo-2": "6.0.2",
     "@types/matter-js": "0.20.2",
     "@types/node": "22.20.8",
     "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
     "tsx": "4.23.18",
     "typescript": "5.9.3"
   }
