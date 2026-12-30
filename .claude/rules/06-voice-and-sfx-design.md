@@ -125,21 +125,27 @@ example: `heavy stone block hits concrete floor, one short low thud, dry room, n
 
 ### cue sheet
 
-one per episode, `projects/<episode>/cues.json`. voice, effects, ducking and captions all read from it.
+one per episode, `projects/<episode>/timeline.json`. `scripts/generate_audio.py` turns it into sound files and `timeline.built.json`, which the video reads.
 
 ```json
 {
-  "fps": 60,
-  "voice": [
-    { "id": "v01", "frame": 96, "text": "no grip. [short pause] no control.", "wpm": 170 }
-  ],
-  "sfx": [
-    { "id": "s01", "frame": 212, "event": "slam", "speed": 7.4, "gainDb": 3,
-      "prompt": "body hits wooden floor, one dull thud, dry, no music", "seconds": 0.8 }
-  ],
-  "silence": [{ "from": 186, "to": 211, "why": "before the slam" }]
+  "episode": "no-grip", "fps": 60,
+  "voice": { "voiceId": "...", "modelId": "eleven_v3", "settings": { "stability": 0.5 } },
+  "music": { "src": "audio/no-grip/music.mp3", "gainDb": -8 },
+  "scenes": [
+    { "id": "slip", "frames": 330, "cues": [
+      { "id": "v01", "at": 20, "text": "no grip. [short pause] no control.", "wpm": 170 },
+      { "id": "s01", "at": 172, "text": "[SFX: body hits concrete wall, one dull thud, dry, no music]", "seconds": 0.8, "gainDb": 4 }
+    ] }
+  ]
 }
 ```
+
+- `at` counts from the start of the scene
+- an effect stays on its frame, always. a voice line waits until nothing else plays
+- a scene gets longer when its sound doesn't fit
+- `"loop": true` marks a bed that voice may play over
+- the script prints every line it moved. a moved line means the script is too tight, fix the words
 
 ## reject the mix if
 

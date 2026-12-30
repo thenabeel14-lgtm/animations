@@ -36,10 +36,9 @@ EWS can drop the taper and rim. nobody can see them.
 ## 4. blur, bloom, grain
 
 - **motion blur:** 180° shutter, only on things over **40 px per frame**. planted feet, faces and text stay sharp
-  - use `HtmlInCanvasMotionBlur` from `@remotion/motion-blur`. it's what remotion recommends now `[ext]`. it's **not installed yet** and needs chrome's html-in-canvas flag. do a one second test first. start at 8 samples
-  - `CameraMotionBlur` is no longer recommended and shifts colours `[ext]`. backup only
-  - backup that always works: 3 to 5 seeded ghost copies along the path
-- **bloom:** only on light sources, impacts and the one key equation. never on the hero or on normal text. save the strongest for the climax `[01]` `[03]`
+  - use `MotionBlur` in `StudioPostProcessing.tsx`. it averages 10 moments along the real path. speed counts on screen, so a tracked body stays sharp
+  - remotion's own `CameraMotionBlur` is no longer recommended and shifts colours `[ext]`
+- **bloom:** only on light sources, impacts, force and speed arrows and the one key equation. never on the hero or on normal text. save the strongest for the climax `[01]` `[03]`
 - **depth of field:** CU and ECU only. background blur 16 to 32 px, bokeh from small light dots. never blur the contact point or a number
 - **grain:** 2 to 3% strength, new seed every 2 frames. drop it if the export shows blocky mush, since grain eats bitrate
 - check `@remotion/effects` before writing a new effect. blur, glow, drop shadow, vignette and noise are already in there
@@ -103,4 +102,4 @@ entry order, after the effect already happened (see 01):
 - [ ] there's a third accent
 - [ ] text or the contact point is blurred
 - [ ] more than one full screen flash in any second
-- [ ] glow is on something that isn't light, impact or the key equation
+- [ ] glow is on something that isn't light, impact, an arrow or the key equation

@@ -9,8 +9,10 @@ tags: `[01]` to `[05]` measured in audits, `[test]` tested in our own setup, `[o
 | | decoration | lesson |
 |---|---|---|
 | examples | rubble, ragdoll, debris, crowds | the block, ramp, ball or fall we're explaining |
-| engine | `matter-js` | **exact formula** as a function of time |
+| engine | `DeterministicPhysicsWorld` | `DeterministicPhysicsWorld`, or the **exact formula** |
 | shows numbers | never | yes |
+
+our world uses matter-js only for collisions. friction, drag and pendulums are our own code and match the textbook within 2 to 4% `[test]`, see `renderer/tests/physics.test.ts`.
 
 why: matter-js friction isn't real friction `[test]`. a block sliding on a flat floor, slide distance against real physics:
 
@@ -18,7 +20,7 @@ why: matter-js friction isn't real friction `[test]`. a block sliding on a flat 
 |---|---|---|---|---|
 | distance | 0.5 to 0.6x | about 1.0 to 1.1x | **1.8x to 1.9x** | 2.5 to 2.6x |
 
-and on a ramp the block crept at every angle and let go at about 30 to 34° for both μ = 0.3 and μ = 0.5. real answers are 16.7° and 26.6°. **never use matter-js for a friction lesson.** free fall is fine, it's within 1%, but only with `frictionAir: 0`.
+and on a ramp the block crept at every angle and let go at about 30 to 34° for both μ = 0.3 and μ = 0.5. real answers are 16.7° and 26.6°. **never use raw matter-js for a friction lesson.** free fall is fine, it's within 1%, but only with `frictionAir: 0`.
 
 lesson formulas, x in metres, t in seconds:
 
@@ -39,7 +41,7 @@ lesson formulas, x in metres, t in seconds:
 remotion renders frames out of order in parallel tabs. so:
 
 - physics is a **pure function of the frame number**: run from 0, store every pose, look it up. see `renderer/src/simulate.ts`
-- fixed step: `1000 / 60 / 4` ms. changing the substeps changes friction, so lock it per episode
+- fixed step: `1000 / 60 / 4` ms. one video frame is always 1000/60 ms, cut into 4 slices. lock it per episode
 - no `Math.random`, no `Date`, no `requestAnimationFrame`, no `useState` for motion. use remotion's `random("seed-" + i)`
 - same for particles, shake, blink, grain, wobble
 - **test:** run the sim twice, the output must match exactly
@@ -63,9 +65,9 @@ each one is triggered by a **contact event** (frame, point, normal, speed), not 
 | landing dust | body or block lands | low flat cloud, about 42 frames | `[02]` |
 | slam shards | hard block hit | grey shards in a V from both corners, about 12 frames | `[01]` |
 | drag dust | sliding | trail behind the contact, up to 105 frames for a big block | `[01]` |
-| friction sparks | metal or stone sliding over 3 m/s | 2 to 4 per frame, 8 to 24 px streaks, live 8 to 14 frames, fly **with** the sliding body's motion, fall with real gravity | `[own]` |
+| friction sparks | metal or stone sliding over 3 m/s | 2 to 4 per frame, 40 to 110 px streaks, live 8 to 14 frames, fly **with** the sliding body's motion, fall with real gravity | `[own]` |
 | hit glow | force on a surface | starts at the contact, fades across the face, 30 to 60 frames. brighter and wider = more newtons | `[02]` |
-| shockwave ring | impact over 8 m/s only | thin ring, 0 to 900 px in 24 frames, keep 0.88, line 12 to 2 px, fades by the end. half circle on a floor | shape `[01]` `[02]`, numbers `[own]` |
+| shockwave ring | impact over 8 m/s only | thin ring, 0 to 900 px in 24 frames, keep 0.88, line 24 to 4 px, fades by the end. half circle on a floor | shape `[01]` `[02]`, numbers `[own]` |
 | wind lines | air speed over 5 m/s, or drag is the lesson | 6 to 12 long lines, bend around the body, move at the real air speed, wake behind it | `[own]` |
 | explosion | | grow 36, darken and fade 20, debris is made of **what broke** | `[04]` `[01]` |
 
@@ -94,7 +96,7 @@ none of the five videos shows a force arrow. **this is our signature.** `[own]`
 ## reject the shot if
 
 - [ ] a printed number doesn't match the motion within 2%
-- [ ] friction or a ramp is taught with matter-js
+- [ ] friction or a ramp is taught with raw matter-js
 - [ ] arrow lengths don't match their values
 - [ ] two runs give different frames
 - [ ] an effect plays with no contact

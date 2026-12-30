@@ -8,12 +8,15 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render StickmanPhysics ../renders/stickman-physics.mp4",
+    "render:4k": "remotion render src/index.ts MainVideo ../renders/output_4k60.mp4 --width=3840 --height=2160 --fps=60 --crf=15 --pixel-format=yuv420p --concurrency=50%",
     "still": "remotion still StickmanPhysics ../renders/stickman-physics.png",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts* && python3 ../scripts/test_generate_audio.py"
   },
   "dependencies": {
     "@remotion/cli": "4.0.552",
     "@remotion/lottie": "4.0.552",
+    "@remotion/media": "4.0.552",
     "@rive-app/react-canvas": "4.45.0",
     "katex": "0.19.5",
     "lottie-web": "5.13.0",
@@ -27,6 +30,7 @@
     "@types/matter-js": "0.20.2",
     "@types/node": "22.20.8",
     "@types/react": "19.3.4",
+    "tsx": "4.23.18",
     "typescript": "5.9.3"
   }
 }

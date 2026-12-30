@@ -6,3 +6,11 @@ __pycache__/
 # 4K renders are too big for GitHub
 renders/*
 !renders/.gitkeep
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# test beeps from generate_audio.py --placeholder
+renderer/public/audio/*/beep-*
