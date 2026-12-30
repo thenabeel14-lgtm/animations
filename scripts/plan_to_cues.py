@@ -4,9 +4,9 @@
   python3 scripts/plan_to_cues.py projects/ep01/plan.md
 
 One beat is one scene. Lines play back to back with the gaps the plan asks for.
-Effects all start on frame 0 of their beat, under the voice. Move them to their contact
-frame in cues.json when the shot exists. Themes and stingers come from the plan's
-"music map" table. Music also goes silent before each of Tank's paused lines.
+Every sound becomes its own cue, so the shared library can reuse it. They start half a second
+apart, under the voice. Move them to their contact frame in cues.json when the shot exists.
+Moods, themes, stingers and custom music come from the plan's "music map".
 It stops if you changed the scenes by hand, unless you pass --force.
 """
 import argparse
@@ -30,17 +30,39 @@ def spoken(text):
 
 
 def music_map(plan):
-    """Rows like "| 1:10 | dark_horror | record_scratch at end |". The time must be the start of a beat."""
-    rows = {}
-    section = plan.partition("## music map")[2].partition("\n## ")[0]
-    for time, track, stinger in re.findall(r"^\| (\d+:\d\d) \| (\w*) \| ?([\w ]*?) ?\|$", section, re.M):
+    """
+    Rows like "| 1:10 | scary | dark_horror | record_scratch at end |". The time must be the start of a beat.
+    Custom tracks are rows like "| bgm:sad_violin | prompt |" in the same section.
+    """
+    rows, section = {}, plan.partition("## music map")[2].partition("\n## ")[0]
+    for time, mood, track, stinger in re.findall(r"^\| (\d+:\d\d) \| (\w*) ?\| ([\w:]*) ?\| ?([\w ]*?) ?\|$", section, re.M):
         name, _, at = stinger.partition(" at ")
-        rows[time] = {**({"music_track": track} if track else {}), **({"stinger": {"name": name, "at": at} if at else name} if name else {})}
-    return rows
+        rows[time] = {
+            **({"mood": mood} if mood else {}), **({"music_track": track} if track else {}),
+            **({"stinger": {"name": name, "at": at} if at else name} if name else {}),
+        }
+    return rows, dict(re.findall(r"^\| bgm:(\w+) \| (.+?) \|$", section, re.M))
+
+
+NOT_A_SOUND = re.compile(r"\b(silence|cuts?|hard stop|no room tone|dead air|speeding up|muffled|per piece|\d+ frames)\b")
+
+
+def sounds_from(text):
+    """"0.4s silence, then a huge crunch" is one sound at frame 24. Stage directions are left out."""
+    out, at = [], 0
+    for piece in text.removeprefix("[SFX:").removesuffix("]").split(","):
+        piece = re.sub(r"^then (an? |the )?| ×\d+$| only$", "", piece.strip())
+        wait = re.search(r"([\d.]+)s silence", piece)
+        if wait:
+            at += round(float(wait[1]) * 60)
+        elif piece and not NOT_A_SOUND.search(piece):
+            out.append((piece, at))
+            at += 30
+    return out
 
 
 def scenes_from(plan):
-    scenes, tags = [], music_map(plan)
+    scenes, tags = [], music_map(plan)[0]
     for row in plan.splitlines():
         match = ROW.match(row)
         if not match:
@@ -54,12 +76,10 @@ def scenes_from(plan):
             if not found:
                 sys.exit(f"error: can't read this line in {beat}: {line}")
             gap, who, words = found.groups()
-            cue = {"id": f"{beat}-v{i + 1}", "speaker": who, "text": f"{gap + ' ' if gap else ''}{spoken(words)}"}
-            if who == "Tank" and gap and "PAUSE" in gap:
-                cue["music_track"] = "SILENCE"
-            cues.append(cue)
-        effect = {"id": f"{beat}-s1", "at": 0, "text": cells[-1], "seconds": 1.5}
-        cues.append(effect if silent else {**effect, "under": True, "gainDb": -6})
+            cues.append({"id": f"{beat}-v{i + 1}", "speaker": who, "text": f"{gap + ' ' if gap else ''}{spoken(words)}"})
+        for i, (sound, at) in enumerate(sounds_from(cells[-1])):
+            effect = {"id": f"{beat}-s{i + 1}", "at": at, "text": f"[SFX: {sound}]", "seconds": 1.5}
+            cues.append(effect if silent else {**effect, "under": True, "gainDb": -6})
         scene = {"id": beat, "frames": (c * 60 + d - a * 60 - b) * 60, "tailFrames": 0, **tags.pop(f"{a}:{b:02d}", {}), "cues": cues}
         scenes.append(scene)
     if not scenes:
@@ -83,7 +103,8 @@ def main():
     old = json.loads(out.read_text()) if out.exists() else {}
     if old and not args.force and old.get("planStamp") != stamp(old["scenes"]):
         sys.exit(f"error: {out} was edited by hand. --force replaces its scenes")
-    sheet = {"fps": 60, "gapFrames": old.get("gapFrames", 9), "wpm": old.get("wpm", 190), "planStamp": stamp(scenes), "scenes": scenes}
+    sheet = {"fps": 60, "gapFrames": old.get("gapFrames", 9), "wpm": old.get("wpm", 190), "planStamp": stamp(scenes),
+             "custom_music": music_map(args.plan.read_text())[1], "scenes": scenes}
     out.write_text(json.dumps(sheet, indent=2, ensure_ascii=False) + "\n")
     print(f"{len(scenes)} beats, {sum(s['frames'] for s in scenes) / 60:.0f}s planned. wrote {out}")
 

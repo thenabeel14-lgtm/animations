@@ -3,12 +3,11 @@ import { CameraTrack, findSlot, shakesFrom, SHOT } from "../engine/cameraTrack";
 import { clamp, HERO_HEIGHT, lerp, smoothstep, vec } from "../engine/core";
 import { ContactShadows, EnvironmentFXLayer, rigShadows } from "../engine/EnvironmentFXLayer";
 import { FloorSlab, ParallaxStage25D, SolidBox } from "../engine/ParallaxStage25D";
-import { footfalls } from "../engine/rigPose";
 import { StudioCharacterRig } from "../engine/StudioCharacterRig";
 import { VectorAndFormulaHUD } from "../engine/VectorAndFormulaHUD";
 import { VirtualCamera2D } from "../engine/VirtualCamera2D";
 import { FrictionSlider, SLIDER } from "./FrictionSlider";
-import { heroX, slamFrame, slipPose } from "./poses";
+import { heroX, slamFrame, slipPose, slipSteps } from "./poses";
 import { SLIP, slipFriction, slipGround, slipWorld } from "./worlds";
 
 export const slipSetup = (frames: number) => {
@@ -32,7 +31,7 @@ export const slipSetup = (frames: number) => {
   const since = slamFrame + 60;
   const avoid = (f: number) => [heroBox(f), SLIDER, wallBox(f)];
   const slot = findSlot({ size: { width: 1280, height: 460 }, from: since, to: frames - 1, avoid });
-  const steps = footfalls(heroX, 0, SLIP.brake, SLIP.stride)
+  const steps = slipSteps
     .map((s) => ({ frame: s.frame, point: vec(s.x, 0), normal: vec(0, -1), speed: SLIP.speed, kind: "foot" as const }));
   return { events, track, heroBox, slot, since, steps };
 };

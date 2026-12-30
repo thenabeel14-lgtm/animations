@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import { Sequence } from "remotion";
 import timelineJson from "../../projects/engine-demo/timeline.json";
 import { RampScene } from "./demo/RampScene";
+import { slipSteps } from "./demo/poses";
 import { SlipScene } from "./demo/SlipScene";
 import { ThrowScene } from "./demo/ThrowScene";
 import type { BuiltTimeline } from "./engine/audioMix";
@@ -26,6 +27,6 @@ export const MainVideo = () => (
         );
       })}
     </StudioPostProcessing>
-    <AudioSyncTrack timeline={timeline} />
+    <AudioSyncTrack timeline={timeline} strides={{ "slip/hero": slipSteps }} />
   </>
 );

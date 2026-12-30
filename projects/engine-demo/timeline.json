@@ -10,6 +10,7 @@
       "frames": 330,
       "planned": 330,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -18,6 +19,7 @@
       "frames": 296,
       "planned": 290,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -26,10 +28,25 @@
       "frames": 373,
       "planned": 330,
       "music_track": null,
+      "mood": null,
       "stinger": null
     }
   ],
   "clips": [
+    {
+      "id": "f01",
+      "kind": "sfx",
+      "scene": "slip",
+      "from": 0,
+      "frames": 29,
+      "trim": 3,
+      "ms": 522,
+      "src": "audio/sfx/foley/footstep_run_sneaker.mp3",
+      "asset": "assets/sfx/foley/footstep_run_sneaker.mp3",
+      "gainDb": 3.7,
+      "text": "running footsteps",
+      "steps": "hero"
+    },
     {
       "id": "v01",
       "kind": "voice",
@@ -39,6 +56,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "he needs one thing to stop.",
       "speaker": "Narrator"
@@ -52,6 +70,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 4,
       "text": "person runs into a concrete wall, one dull body thud, dry, no music"
     },
@@ -64,6 +83,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "grip.",
       "speaker": "Narrator"
@@ -77,6 +97,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "same slider. bigger problem.",
       "speaker": "Narrator"
@@ -90,6 +111,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 6,
       "text": "heavy stone block slams into a wooden stop, one low thud with short stone crack, no music"
     },
@@ -102,6 +124,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -8,
       "text": "small ball thrown fast, one short whoosh, dry, no music"
     },
@@ -114,6 +137,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -2,
       "text": "rubber ball bounces once on concrete, dry, no music"
     },
@@ -126,6 +150,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "the wind gets a vote.",
       "speaker": "Narrator"

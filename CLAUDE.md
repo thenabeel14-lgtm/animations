@@ -67,7 +67,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 | `particles.ts` + `EnvironmentFXLayer.tsx` | shadows, dust, sparks, rings, wind |
 | `VectorAndFormulaHUD.tsx` | live arrows, dotted paths, equations |
 | `StudioPostProcessing.tsx` | motion blur, grain, vignette |
-| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.json`: voices, effects, stingers, looping themes with ducking, crossfades and silence |
+| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.json`: voices, effects, stingers, footsteps on the rig's contacts, looping themes and custom music, with ducking, crossfades and silence |
 | `theme.ts` | the only place for colours |
 
 - `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
@@ -76,7 +76,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 - `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
 - engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
 - rive mode was tested with one sample file, not with a character of ours
-- the show's music and stingers are real elevenlabs files, except `03_theme_heist_sneak.mp3`, which isn't made yet. no voice line has been made yet
+- the 6 themes, 3 stingers and the first library sounds are real elevenlabs files. no voice line or custom track has been made yet
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
 ## commands
@@ -92,11 +92,17 @@ run from `renderer/`:
 
 sound, from the repo root:
 
-- **voices, effects and music are made with the elevenlabs mcp tools, never with api scripts or an api key.** steps are in rule 06, section 5
+- **voices, effects and music are made with the elevenlabs mcp tools, never with api scripts or an api key**
+- **the audio director runs by itself on every episode, nobody has to ask for it.** full steps in rule 06, section 5:
+  1. all voices first, stored as `projects/<slug>/audio/vo_XXX.mp3` and measured
+  2. custom music for every scene whose mood no signature theme fits, as `bgm_XXX.mp3`, made to the measured length
+  3. every sound comes from `assets/sfx_library.json` first. only make what's missing, and add it to the library right away
+  4. `build_timeline.py --final` has to pass before any render
 - `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` turns a beat sheet into `cues.json`
-- `python3 scripts/build_timeline.py projects/<slug>` measures the clips and writes `timeline.json`. `--todo` lists clips still to make, `--save` stores one. never edit `timeline.json` by hand
+- `python3 scripts/build_timeline.py projects/<slug>` measures the clips and writes `timeline.json`. `--todo` shows the next clips to make, `--save` stores one. never edit `timeline.json` by hand
+- `python3 scripts/sfx_library.py find|add|tag|check` is the shared sound library
 - run the build once on a fresh clone before rendering, it makes the render copies of the audio
-- the 7 voices are in `assets/audio_cast_config.json`, the show's music is in `assets/music/`
+- the 7 voices are in `assets/audio_cast_config.json`, the show's music is in `assets/music/`, shared sounds in `assets/sfx/`
 
 fresh machine: `bash scripts/setup_env.sh`
 

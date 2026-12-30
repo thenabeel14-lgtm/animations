@@ -13,7 +13,7 @@
     "cast:board": "remotion still CastBiblePreview ../renders/cast_board_preview.png",
     "cast:page": "node tools/build-cast-preview.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts* && python3 ../scripts/test_build_timeline.py"
+    "test": "tsx --test tests/*.test.ts* && python3 ../scripts/test_build_timeline.py && python3 ../scripts/sfx_library.py check"
   },
   "dependencies": {
     "@remotion/cli": "4.0.552",

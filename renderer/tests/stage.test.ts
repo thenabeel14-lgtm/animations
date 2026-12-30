@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { slipSteps } from "../src/demo/poses";
 import { rampWorld, slipWorld, throwWorld, THROW } from "../src/demo/worlds";
-import { duck, hush, musicVolume, SWELL, UNDER_VOICE, type MusicSegment } from "../src/engine/audioMix";
+import { duck, footstepHits, hush, musicVolume, SWELL, UNDER_VOICE, type MusicSegment } from "../src/engine/audioMix";
 import { CameraTrack, findSlot, SAFE, shakesFrom } from "../src/engine/cameraTrack";
 import { intersects, vec } from "../src/engine/core";
 import { MAX_PARTICLES, puffsAt, landingBursts, sparksAt, windLinesAt } from "../src/engine/particles";
@@ -89,7 +90,7 @@ test("a silence reaches exactly 0 in 3 frames and stays there", () => {
 });
 
 test("themes crossfade in 15 frames with steady power and no gap", () => {
-  const music: MusicSegment[] = [{ track: "a", src: "a", from: 0, to: 100 }, { track: "b", src: "b", from: 100, to: 200 }];
+  const music: MusicSegment[] = [{ track: "a", src: "a", from: 0, to: 100, loop: true }, { track: "b", src: "b", from: 100, to: 200, loop: false }];
   const mix = { music, voiceRanges: [], silences: [] };
   for (let f = 0; f < 200; f++) {
     const [a, b] = [musicVolume(f, 0, mix), musicVolume(f, 1, mix)];
@@ -98,6 +99,19 @@ test("themes crossfade in 15 frames with steady power and no gap", () => {
     assert.equal(b > 0, f > 100, `new theme on ${f}`);
   }
   assert.equal(musicVolume(0, 0, mix), SWELL);
+});
+
+test("footsteps land on every rig contact, and no two in a row sound the same", () => {
+  const clip = { id: "f", kind: "sfx", scene: "slip", from: 500, frames: 30, trim: 0, ms: 500, src: "x", asset: "x", gainDb: 0, text: "", steps: "hero" };
+  const hits = footstepHits(clip, 500, { "slip/hero": slipSteps });
+  assert.ok(hits.length >= 3);
+  assert.deepEqual(hits.map((h) => h.from), slipSteps.map((s) => 500 + s.frame));
+  hits.forEach((h, i) => {
+    assert.ok(Math.abs(h.rate - 1) <= 0.04 && Math.abs(h.rate - 1) >= 0.01, `rate ${h.rate}`);
+    if (i) assert.ok(Math.abs(h.rate - hits[i - 1].rate) >= 0.02);
+  });
+  assert.deepEqual(hits, footstepHits(clip, 500, { "slip/hero": slipSteps }));
+  assert.throws(() => footstepHits(clip, 500, {}));
 });
 
 test("demo sound effects sit on real contact frames", () => {

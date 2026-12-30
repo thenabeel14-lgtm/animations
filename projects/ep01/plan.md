@@ -191,55 +191,62 @@
 
 ## music map
 
-a theme plays until the next row. `SILENCE` cuts the music and the row after it brings it back. it also cuts out before every paused tank line, that part is automatic.
+music plays until the next row. `SILENCE` cuts it and the row after brings it back. it also cuts out 0.3s before every `[PAUSE: 0.8s]` line, that part is automatic. each mood must fit its theme, the list is in rule 06.
 
-| from | theme | stinger |
-|---|---|---|
-| 0:00 | max_capers | |
-| 0:20 | gizmo_lab | |
-| 0:26 | max_capers | |
-| 1:10 | dark_horror | |
-| 1:31 | gizmo_lab | record_scratch |
-| 1:55 | epic_payoff | |
-| 1:59 | SILENCE | |
-| 2:03 | max_capers | |
-| 2:34 | danger_panic | |
-| 2:45 | SILENCE | |
-| 2:53 | danger_panic | |
-| 2:58 | max_capers | |
-| 3:25 | gizmo_lab | |
-| 3:45 | max_capers | |
-| 4:37 | epic_payoff | victory_fanfare at end |
-| 4:53 | max_capers | |
-| 5:07 | max_capers | sad_trombone at end |
-| 5:24 | SILENCE | |
-| 5:28 | dark_horror | |
-| 6:02 | SILENCE | |
-| 6:06 | heist_sneak | |
-| 6:19 | danger_panic | |
-| 6:31 | max_capers | |
-| 6:43 | epic_payoff | |
-| 6:56 | gizmo_lab | |
-| 7:12 | heist_sneak | |
-| 7:43 | SILENCE | |
-| 7:47 | gizmo_lab | |
-| 8:02 | heist_sneak | |
-| 8:28 | max_capers | |
-| 8:49 | danger_panic | |
-| 9:00 | gizmo_lab | |
-| 9:15 | epic_payoff | |
-| 9:29 | danger_panic | |
-| 9:34 | SILENCE | |
-| 9:38 | max_capers | |
-| 9:42 | SILENCE | |
-| 9:47 | max_capers | |
+| from | mood | music | stinger |
+|---|---|---|---|
+| 0:00 | smug | max_capers | |
+| 0:20 | curious | gizmo_lab | |
+| 0:26 | playful | max_capers | |
+| 0:33 | sad | bgm:poverty_violin | |
+| 1:04 | playful | max_capers | |
+| 1:10 | scary | dark_horror | |
+| 1:31 | curious | gizmo_lab | record_scratch |
+| 1:55 | triumphant | epic_payoff | |
+| 1:59 | | SILENCE | |
+| 2:03 | playful | max_capers | |
+| 2:30 | countdown | bgm:rocket_countdown | |
+| 2:45 | | SILENCE | |
+| 2:53 | panic | danger_panic | |
+| 2:58 | playful | max_capers | |
+| 3:25 | curious | gizmo_lab | |
+| 3:45 | playful | max_capers | |
+| 4:37 | triumphant | epic_payoff | victory_fanfare at end |
+| 4:53 | playful | max_capers | |
+| 5:07 | playful | max_capers | sad_trombone at end |
+| 5:24 | | SILENCE | |
+| 5:28 | doom | dark_horror | |
+| 6:02 | | SILENCE | |
+| 6:06 | tempting | heist_sneak | |
+| 6:19 | panic | danger_panic | |
+| 6:31 | playful | max_capers | |
+| 6:43 | triumphant | epic_payoff | |
+| 6:56 | curious | gizmo_lab | |
+| 7:12 | sneaky | heist_sneak | |
+| 7:43 | | SILENCE | |
+| 7:47 | curious | gizmo_lab | |
+| 8:02 | sneaky | heist_sneak | |
+| 8:28 | playful | max_capers | |
+| 8:49 | chase | danger_panic | |
+| 9:00 | curious | gizmo_lab | |
+| 9:15 | triumphant | epic_payoff | |
+| 9:29 | chase | danger_panic | |
+| 9:34 | | SILENCE | |
+| 9:38 | playful | max_capers | |
+| 9:42 | | SILENCE | |
+| 9:47 | playful | max_capers | |
+
+| custom music | prompt |
+|---|---|
+| bgm:poverty_violin | Overly dramatic sad solo violin over sparse, slow piano, instrumental. Mock tragic poverty montage, 70 BPM, melodramatic and slightly out of tune for comedy, dry and close. Steady level, no big build. |
+| bgm:rocket_countdown | Tense rocket launch countdown instrumental with ticking percussion, pulsing low synth and a snare roll that keeps climbing. 140 BPM, rising the whole way, then a bright brass blast in the last three seconds. |
 
 ## audio
 
 - `python3 scripts/plan_to_cues.py projects/ep01/plan.md` turns this sheet into `cues.json`. run it again after changing lines or music here
-- `python3 scripts/build_timeline.py projects/ep01 --todo` lists every clip still to make with the elevenlabs mcp, and without `--todo` it builds `timeline.json`
+- `python3 scripts/build_timeline.py projects/ep01 --todo` lists the next clips to make with the elevenlabs mcp: voices, then custom music, then new sounds. without `--todo` it builds `timeline.json`
 - voices are set in `assets/audio_cast_config.json`. they're a first pick from descriptions, nobody has listened to them in these roles yet
-- every effect starts on frame 0 of its beat for now. move it to its contact frame when the shot exists
+- effects come from the shared library in `assets/sfx/`. for now they start at the top of their beat, half a second apart. move each to its contact frame when the shot exists
 
 ## rule check
 

@@ -23,6 +23,13 @@
           "text": "[SFX: person runs into a concrete wall, one dull body thud, dry, no music]",
           "seconds": 0.8,
           "gainDb": 4
+        },
+        {
+          "id": "f01",
+          "at": 0,
+          "text": "[SFX: running footsteps]",
+          "steps": "hero",
+          "gainDb": -4
         }
       ]
     },

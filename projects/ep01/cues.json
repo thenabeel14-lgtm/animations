@@ -2,12 +2,17 @@
   "fps": 60,
   "gapFrames": 9,
   "wpm": 190,
-  "planStamp": "57a00ceb722d",
+  "planStamp": "30179e7cb8b9",
+  "custom_music": {
+    "poverty_violin": "Overly dramatic sad solo violin over sparse, slow piano, instrumental. Mock tragic poverty montage, 70 BPM, melodramatic and slightly out of tune for comedy, dry and close. Steady level, no big build.",
+    "rocket_countdown": "Tense rocket launch countdown instrumental with ticking percussion, pulsing low synth and a snare roll that keeps climbing. 140 BPM, rising the whole way, then a bright brass blast in the last three seconds."
+  },
   "scenes": [
     {
       "id": "b001",
       "frames": 180,
       "tailFrames": 0,
+      "mood": "smug",
       "music_track": "max_capers",
       "cues": [
         {
@@ -18,7 +23,15 @@
         {
           "id": "b001-s1",
           "at": 0,
-          "text": "[SFX: sneaker squeal, tiny choir]",
+          "text": "[SFX: sneaker squeal]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b001-s2",
+          "at": 30,
+          "text": "[SFX: tiny choir]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -43,7 +56,15 @@
         {
           "id": "b002-s1",
           "at": 0,
-          "text": "[SFX: whistle, paper slam]",
+          "text": "[SFX: whistle]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b002-s2",
+          "at": 30,
+          "text": "[SFX: paper slam]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -63,7 +84,15 @@
         {
           "id": "b003-s1",
           "at": 0,
-          "text": "[SFX: pen scratch, low boom]",
+          "text": "[SFX: pen scratch]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b003-s2",
+          "at": 30,
+          "text": "[SFX: low boom]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -109,6 +138,7 @@
       "id": "b005",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "cues": [
         {
@@ -129,7 +159,23 @@
         {
           "id": "b005-s1",
           "at": 0,
-          "text": "[SFX: sheet whoosh, trapdoor, fading yell]",
+          "text": "[SFX: sheet whoosh]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b005-s2",
+          "at": 30,
+          "text": "[SFX: trapdoor]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b005-s3",
+          "at": 60,
+          "text": "[SFX: fading yell]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -140,6 +186,7 @@
       "id": "b006",
       "frames": 420,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -150,8 +197,7 @@
         {
           "id": "b006-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] You bought a hat for your lunch.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] You bought a hat for your lunch."
         },
         {
           "id": "b006-s1",
@@ -167,6 +213,8 @@
       "id": "b007",
       "frames": 420,
       "tailFrames": 0,
+      "mood": "sad",
+      "music_track": "bgm:poverty_violin",
       "cues": [
         {
           "id": "b007-v1",
@@ -216,7 +264,7 @@
         {
           "id": "b008-s1",
           "at": 0,
-          "text": "[SFX: single plip, dead air]",
+          "text": "[SFX: single plip]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -231,8 +279,7 @@
         {
           "id": "b009-v1",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] I drank it. It was warm air.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] I drank it. It was warm air."
         },
         {
           "id": "b009-v2",
@@ -267,8 +314,7 @@
         {
           "id": "b010-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] I'm on square four.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] I'm on square four."
         },
         {
           "id": "b010-s1",
@@ -298,13 +344,12 @@
         {
           "id": "b011-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] I cancelled mine.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] I cancelled mine."
         },
         {
           "id": "b011-s1",
           "at": 0,
-          "text": "[SFX: receipt printer, then no room tone at all]",
+          "text": "[SFX: receipt printer]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -315,6 +360,8 @@
       "id": "b012",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
       "cues": [
         {
           "id": "b012-v1",
@@ -329,7 +376,15 @@
         {
           "id": "b012-s1",
           "at": 0,
-          "text": "[SFX: cash flutter, nose squeak]",
+          "text": "[SFX: cash flutter]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b012-s2",
+          "at": 30,
+          "text": "[SFX: nose squeak]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -340,6 +395,7 @@
       "id": "b013",
       "frames": 240,
       "tailFrames": 0,
+      "mood": "scary",
       "music_track": "dark_horror",
       "cues": [
         {
@@ -370,8 +426,7 @@
         {
           "id": "b014-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] I'm in bed too.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] I'm in bed too."
         },
         {
           "id": "b014-v3",
@@ -381,7 +436,7 @@
         {
           "id": "b014-s1",
           "at": 0,
-          "text": "[SFX: heartbeat, hard stop]",
+          "text": "[SFX: heartbeat]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -442,6 +497,7 @@
       "id": "b017",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "stinger": "record_scratch",
       "cues": [
@@ -543,7 +599,7 @@
         {
           "id": "b020-s1",
           "at": 0,
-          "text": "[SFX: page flutter, speeding up]",
+          "text": "[SFX: page flutter]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -554,6 +610,7 @@
       "id": "b021",
       "frames": 240,
       "tailFrames": 0,
+      "mood": "triumphant",
       "music_track": "epic_payoff",
       "cues": [
         {
@@ -579,8 +636,8 @@
       "cues": [
         {
           "id": "b022-s1",
-          "at": 0,
-          "text": "[SFX: 0.4s silence, then a huge crunch]",
+          "at": 24,
+          "text": "[SFX: huge crunch]",
           "seconds": 1.5
         }
       ]
@@ -589,6 +646,7 @@
       "id": "b023",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -664,7 +722,15 @@
         {
           "id": "b025-s1",
           "at": 0,
-          "text": "[SFX: tire screech, electric hum]",
+          "text": "[SFX: tire screech]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b025-s2",
+          "at": 30,
+          "text": "[SFX: electric hum]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -700,6 +766,8 @@
       "id": "b027",
       "frames": 240,
       "tailFrames": 0,
+      "mood": "countdown",
+      "music_track": "bgm:rocket_countdown",
       "cues": [
         {
           "id": "b027-v1",
@@ -714,8 +782,7 @@
         {
           "id": "b027-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] Goodbye, Max.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] Goodbye, Max."
         },
         {
           "id": "b027-s1",
@@ -731,7 +798,6 @@
       "id": "b028",
       "frames": 360,
       "tailFrames": 0,
-      "music_track": "danger_panic",
       "cues": [
         {
           "id": "b028-v1",
@@ -746,7 +812,15 @@
         {
           "id": "b028-s1",
           "at": 0,
-          "text": "[SFX: button slam, ignition]",
+          "text": "[SFX: button slam]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b028-s2",
+          "at": 30,
+          "text": "[SFX: ignition]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -787,21 +861,12 @@
         {
           "id": "b030-v1",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] There's a pebble.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] There's a pebble."
         },
         {
           "id": "b030-v2",
           "speaker": "Max",
           "text": "[TIGHT CUT: 0.05s] A what?"
-        },
-        {
-          "id": "b030-s1",
-          "at": 0,
-          "text": "[SFX: music cuts dead]",
-          "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
         }
       ]
     },
@@ -813,7 +878,13 @@
         {
           "id": "b031-s1",
           "at": 0,
-          "text": "[SFX: silence, tiny tink, then a huge boom]",
+          "text": "[SFX: tiny tink]",
+          "seconds": 1.5
+        },
+        {
+          "id": "b031-s2",
+          "at": 30,
+          "text": "[SFX: huge boom]",
           "seconds": 1.5
         }
       ]
@@ -822,6 +893,7 @@
       "id": "b032",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "panic",
       "music_track": "danger_panic",
       "cues": [
         {
@@ -853,6 +925,7 @@
       "id": "b033",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -868,7 +941,15 @@
         {
           "id": "b033-s1",
           "at": 0,
-          "text": "[SFX: counter spins down, clunk]",
+          "text": "[SFX: counter spins down]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b033-s2",
+          "at": 30,
+          "text": "[SFX: clunk]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -928,13 +1009,20 @@
         {
           "id": "b035-v4",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] So, a sneeze.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] So, a sneeze."
         },
         {
           "id": "b035-s1",
           "at": 0,
-          "text": "[SFX: marker squeak, fuse fizz]",
+          "text": "[SFX: marker squeak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b035-s2",
+          "at": 30,
+          "text": "[SFX: fuse fizz]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -964,7 +1052,23 @@
         {
           "id": "b036-s1",
           "at": 0,
-          "text": "[SFX: tiny ignition, giant sneeze, sad pop]",
+          "text": "[SFX: tiny ignition]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b036-s2",
+          "at": 30,
+          "text": "[SFX: giant sneeze]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b036-s3",
+          "at": 60,
+          "text": "[SFX: sad pop]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -975,6 +1079,7 @@
       "id": "b037",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "cues": [
         {
@@ -1015,8 +1120,7 @@
         {
           "id": "b038-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] For three of them.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] For three of them."
         },
         {
           "id": "b038-s1",
@@ -1051,7 +1155,15 @@
         {
           "id": "b039-s1",
           "at": 0,
-          "text": "[SFX: small roll, light bulb pop]",
+          "text": "[SFX: small roll]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b039-s2",
+          "at": 30,
+          "text": "[SFX: light bulb pop]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1062,6 +1174,7 @@
       "id": "b040",
       "frames": 420,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -1102,13 +1215,20 @@
         {
           "id": "b041-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] Nice marble.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] Nice marble."
         },
         {
           "id": "b041-s1",
           "at": 0,
-          "text": "[SFX: grunts, casual humming]",
+          "text": "[SFX: grunts]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b041-s2",
+          "at": 30,
+          "text": "[SFX: casual humming]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1153,7 +1273,15 @@
         {
           "id": "b043-s1",
           "at": 0,
-          "text": "[SFX: tall stack thunk, tiny tick]",
+          "text": "[SFX: tall stack thunk]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b043-s2",
+          "at": 30,
+          "text": "[SFX: tiny tick]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1213,7 +1341,15 @@
         {
           "id": "b045-s1",
           "at": 0,
-          "text": "[SFX: skate roll, crash]",
+          "text": "[SFX: skate roll]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b045-s2",
+          "at": 30,
+          "text": "[SFX: crash]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1279,6 +1415,7 @@
       "id": "b048",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "triumphant",
       "music_track": "epic_payoff",
       "stinger": {
         "name": "victory_fanfare",
@@ -1348,7 +1485,15 @@
         {
           "id": "b050-s1",
           "at": 0,
-          "text": "[SFX: deep roll, car alarms]",
+          "text": "[SFX: deep roll]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b050-s2",
+          "at": 30,
+          "text": "[SFX: car alarms]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1359,13 +1504,13 @@
       "id": "b051",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
           "id": "b051-v1",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] It's heading for me. I'll allow it.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] It's heading for me. I'll allow it."
         },
         {
           "id": "b051-v2",
@@ -1416,6 +1561,7 @@
       "id": "b053",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "stinger": {
         "name": "sad_trombone",
@@ -1490,7 +1636,15 @@
         {
           "id": "b055-s1",
           "at": 0,
-          "text": "[SFX: tape squeal, birdsong]",
+          "text": "[SFX: tape squeal]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b055-s2",
+          "at": 30,
+          "text": "[SFX: birdsong]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1507,14 +1661,6 @@
           "id": "b056-v1",
           "speaker": "Narrator",
           "text": "[PAUSE: 0.8s] Then the birds stopped."
-        },
-        {
-          "id": "b056-s1",
-          "at": 0,
-          "text": "[SFX: birdsong cut, 1.2s silence]",
-          "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
         }
       ]
     },
@@ -1522,6 +1668,7 @@
       "id": "b057",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "doom",
       "music_track": "dark_horror",
       "cues": [
         {
@@ -1532,8 +1679,7 @@
         {
           "id": "b057-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] That's not sweat.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] That's not sweat."
         },
         {
           "id": "b057-s1",
@@ -1568,7 +1714,15 @@
         {
           "id": "b058-s1",
           "at": 0,
-          "text": "[SFX: hair dryer roar, plug pop]",
+          "text": "[SFX: hair dryer roar]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b058-s2",
+          "at": 30,
+          "text": "[SFX: plug pop]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1689,7 +1843,7 @@
         {
           "id": "b063-s1",
           "at": 0,
-          "text": "[SFX: rain only]",
+          "text": "[SFX: rain]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1700,6 +1854,7 @@
       "id": "b064",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "tempting",
       "music_track": "heist_sneak",
       "cues": [
         {
@@ -1756,6 +1911,7 @@
       "id": "b066",
       "frames": 420,
       "tailFrames": 0,
+      "mood": "panic",
       "music_track": "danger_panic",
       "cues": [
         {
@@ -1776,7 +1932,23 @@
         {
           "id": "b066-s1",
           "at": 0,
-          "text": "[SFX: door smash, whistle, splash]",
+          "text": "[SFX: door smash]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b066-s2",
+          "at": 30,
+          "text": "[SFX: whistle]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b066-s3",
+          "at": 60,
+          "text": "[SFX: splash]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1796,7 +1968,15 @@
         {
           "id": "b067-s1",
           "at": 0,
-          "text": "[SFX: stamp thud, bigger stamp thud]",
+          "text": "[SFX: stamp thud]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b067-s2",
+          "at": 30,
+          "text": "[SFX: bigger stamp thud]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1807,6 +1987,7 @@
       "id": "b068",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -1863,6 +2044,7 @@
       "id": "b070",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "triumphant",
       "music_track": "epic_payoff",
       "cues": [
         {
@@ -1878,7 +2060,15 @@
         {
           "id": "b070-s1",
           "at": 0,
-          "text": "[SFX: warm swell, birds return]",
+          "text": "[SFX: warm swell]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b070-s2",
+          "at": 30,
+          "text": "[SFX: birds return]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1919,6 +2109,7 @@
       "id": "b072",
       "frames": 480,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "cues": [
         {
@@ -1934,7 +2125,7 @@
         {
           "id": "b072-s1",
           "at": 0,
-          "text": "[SFX: three soft clicks, one per piece]",
+          "text": "[SFX: three soft clicks]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -1975,6 +2166,7 @@
       "id": "b074",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "sneaky",
       "music_track": "heist_sneak",
       "cues": [
         {
@@ -2010,8 +2202,7 @@
         {
           "id": "b075-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] You're three apples tall.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] You're three apples tall."
         },
         {
           "id": "b075-v3",
@@ -2066,8 +2257,7 @@
         {
           "id": "b077-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] It's growling.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] It's growling."
         },
         {
           "id": "b077-s1",
@@ -2123,7 +2313,13 @@
         {
           "id": "b079-s1",
           "at": 0,
-          "text": "[SFX: crash ×4, one plate spinning]",
+          "text": "[SFX: crash]",
+          "seconds": 1.5
+        },
+        {
+          "id": "b079-s2",
+          "at": 30,
+          "text": "[SFX: one plate spinning]",
           "seconds": 1.5
         }
       ]
@@ -2132,6 +2328,7 @@
       "id": "b080",
       "frames": 480,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "cues": [
         {
@@ -2193,6 +2390,7 @@
       "id": "b082",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "sneaky",
       "music_track": "heist_sneak",
       "cues": [
         {
@@ -2208,7 +2406,15 @@
         {
           "id": "b082-s1",
           "at": 0,
-          "text": "[SFX: laser hum, choir stab]",
+          "text": "[SFX: laser hum]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b082-s2",
+          "at": 30,
+          "text": "[SFX: choir stab]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2233,8 +2439,7 @@
         {
           "id": "b083-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] No.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] No."
         },
         {
           "id": "b083-s1",
@@ -2254,8 +2459,7 @@
         {
           "id": "b084-v1",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] I have to sneeze.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] I have to sneeze."
         },
         {
           "id": "b084-v2",
@@ -2270,7 +2474,23 @@
         {
           "id": "b084-s1",
           "at": 0,
-          "text": "[SFX: giant sneeze, rope zing, 40 fast blips, silence]",
+          "text": "[SFX: giant sneeze]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b084-s2",
+          "at": 30,
+          "text": "[SFX: rope zing]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b084-s3",
+          "at": 60,
+          "text": "[SFX: 40 fast blips]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2285,8 +2505,7 @@
         {
           "id": "b085-v1",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] It says your name.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] It says your name."
         },
         {
           "id": "b085-v2",
@@ -2312,6 +2531,7 @@
       "id": "b086",
       "frames": 420,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -2327,7 +2547,15 @@
         {
           "id": "b086-s1",
           "at": 0,
-          "text": "[SFX: vault creak, one cough of dust]",
+          "text": "[SFX: vault creak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b086-s2",
+          "at": 30,
+          "text": "[SFX: one cough of dust]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2352,7 +2580,23 @@
         {
           "id": "b087-s1",
           "at": 0,
-          "text": "[SFX: coin, coin, brighter coin]",
+          "text": "[SFX: coin]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b087-s2",
+          "at": 30,
+          "text": "[SFX: coin]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b087-s3",
+          "at": 60,
+          "text": "[SFX: brighter coin]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2382,7 +2626,7 @@
         {
           "id": "b088-s1",
           "at": 0,
-          "text": "[SFX: whistle, muffled]",
+          "text": "[SFX: whistle]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2393,6 +2637,7 @@
       "id": "b089",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "chase",
       "music_track": "danger_panic",
       "cues": [
         {
@@ -2408,7 +2653,23 @@
         {
           "id": "b089-s1",
           "at": 0,
-          "text": "[SFX: chain snap, ball roll, crunch]",
+          "text": "[SFX: chain snap]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b089-s2",
+          "at": 30,
+          "text": "[SFX: ball roll]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b089-s3",
+          "at": 60,
+          "text": "[SFX: crunch]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2438,7 +2699,15 @@
         {
           "id": "b090-s1",
           "at": 0,
-          "text": "[SFX: starting beeps, squeaky polish]",
+          "text": "[SFX: starting beeps]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b090-s2",
+          "at": 30,
+          "text": "[SFX: squeaky polish]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2449,6 +2718,7 @@
       "id": "b091",
       "frames": 480,
       "tailFrames": 0,
+      "mood": "curious",
       "music_track": "gizmo_lab",
       "cues": [
         {
@@ -2464,7 +2734,15 @@
         {
           "id": "b091-s1",
           "at": 0,
-          "text": "[SFX: tape snap, crowd pop]",
+          "text": "[SFX: tape snap]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        },
+        {
+          "id": "b091-s2",
+          "at": 30,
+          "text": "[SFX: crowd pop]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2505,6 +2783,7 @@
       "id": "b093",
       "frames": 360,
       "tailFrames": 0,
+      "mood": "triumphant",
       "music_track": "epic_payoff",
       "cues": [
         {
@@ -2540,8 +2819,7 @@
         {
           "id": "b094-v2",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] Respect.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] Respect."
         },
         {
           "id": "b094-v3",
@@ -2562,6 +2840,7 @@
       "id": "b095",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "chase",
       "music_track": "danger_panic",
       "cues": [
         {
@@ -2577,13 +2856,12 @@
         {
           "id": "b095-v3",
           "speaker": "Tank",
-          "text": "[PAUSE: 0.8s] Run, Max.",
-          "music_track": "SILENCE"
+          "text": "[PAUSE: 0.8s] Run, Max."
         },
         {
           "id": "b095-s1",
           "at": 0,
-          "text": "[SFX: riser, 90 frames]",
+          "text": "[SFX: riser]",
           "seconds": 1.5,
           "under": true,
           "gainDb": -6
@@ -2599,7 +2877,7 @@
         {
           "id": "b096-s1",
           "at": 0,
-          "text": "[SFX: silence, then the loudest hit of the episode]",
+          "text": "[SFX: loudest hit of the episode]",
           "seconds": 1.5
         }
       ]
@@ -2608,6 +2886,7 @@
       "id": "b097",
       "frames": 240,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {
@@ -2650,6 +2929,7 @@
       "id": "b099",
       "frames": 300,
       "tailFrames": 0,
+      "mood": "playful",
       "music_track": "max_capers",
       "cues": [
         {

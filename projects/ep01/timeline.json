@@ -2,7 +2,7 @@
   "episode": "ep01",
   "fps": 60,
   "totalFrames": 35532,
-  "clipsMissing": 324,
+  "clipsMissing": 350,
   "scenes": [
     {
       "id": "b001",
@@ -10,6 +10,7 @@
       "frames": 180,
       "planned": 180,
       "music_track": "max_capers",
+      "mood": "smug",
       "stinger": null
     },
     {
@@ -18,6 +19,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -26,6 +28,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -34,6 +37,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -42,6 +46,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": null
     },
     {
@@ -50,6 +55,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -57,7 +63,8 @@
       "from": 1980,
       "frames": 420,
       "planned": 420,
-      "music_track": null,
+      "music_track": "bgm:poverty_violin",
+      "mood": "sad",
       "stinger": null
     },
     {
@@ -66,6 +73,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -74,6 +82,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -82,6 +91,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -90,6 +100,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -97,7 +108,8 @@
       "from": 3840,
       "frames": 360,
       "planned": 360,
-      "music_track": null,
+      "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -106,6 +118,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "dark_horror",
+      "mood": "scary",
       "stinger": null
     },
     {
@@ -114,6 +127,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -122,6 +136,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -130,6 +145,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -138,6 +154,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": "record_scratch"
     },
     {
@@ -146,6 +163,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -154,6 +172,7 @@
       "frames": 306,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -162,6 +181,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -170,6 +190,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "epic_payoff",
+      "mood": "triumphant",
       "stinger": null
     },
     {
@@ -178,6 +199,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -186,6 +208,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -194,6 +217,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -202,6 +226,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -210,6 +235,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -217,7 +243,8 @@
       "from": 9006,
       "frames": 240,
       "planned": 240,
-      "music_track": null,
+      "music_track": "bgm:rocket_countdown",
+      "mood": "countdown",
       "stinger": null
     },
     {
@@ -225,7 +252,8 @@
       "from": 9246,
       "frames": 360,
       "planned": 360,
-      "music_track": "danger_panic",
+      "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -234,6 +262,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -242,6 +271,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -250,6 +280,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -258,6 +289,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "danger_panic",
+      "mood": "panic",
       "stinger": null
     },
     {
@@ -266,6 +298,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -274,6 +307,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -282,6 +316,7 @@
       "frames": 540,
       "planned": 540,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -290,6 +325,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -298,6 +334,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": null
     },
     {
@@ -306,6 +343,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -314,6 +352,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -322,6 +361,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -330,6 +370,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -338,6 +379,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -346,6 +388,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -354,6 +397,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -362,6 +406,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -370,6 +415,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -378,6 +424,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -386,6 +433,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "epic_payoff",
+      "mood": "triumphant",
       "stinger": "victory_fanfare"
     },
     {
@@ -394,6 +442,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -402,6 +451,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -410,6 +460,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -418,6 +469,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -426,6 +478,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": "sad_trombone"
     },
     {
@@ -434,6 +487,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -442,6 +496,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -450,6 +505,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -458,6 +514,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "dark_horror",
+      "mood": "doom",
       "stinger": null
     },
     {
@@ -466,6 +523,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -474,6 +532,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -482,6 +541,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -490,6 +550,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -498,6 +559,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -506,6 +568,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -514,6 +577,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "heist_sneak",
+      "mood": "tempting",
       "stinger": null
     },
     {
@@ -522,6 +586,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -530,6 +595,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": "danger_panic",
+      "mood": "panic",
       "stinger": null
     },
     {
@@ -538,6 +604,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -546,6 +613,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -554,6 +622,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -562,6 +631,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "epic_payoff",
+      "mood": "triumphant",
       "stinger": null
     },
     {
@@ -570,6 +640,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -578,6 +649,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": null
     },
     {
@@ -586,6 +658,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -594,6 +667,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "heist_sneak",
+      "mood": "sneaky",
       "stinger": null
     },
     {
@@ -602,6 +676,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -610,6 +685,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -618,6 +694,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -626,6 +703,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -634,6 +712,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -642,6 +721,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": null
     },
     {
@@ -650,6 +730,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -658,6 +739,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "heist_sneak",
+      "mood": "sneaky",
       "stinger": null
     },
     {
@@ -666,6 +748,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -674,6 +757,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -682,6 +766,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -690,6 +775,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -698,6 +784,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -706,6 +793,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -714,6 +802,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "danger_panic",
+      "mood": "chase",
       "stinger": null
     },
     {
@@ -722,6 +811,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -730,6 +820,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": "gizmo_lab",
+      "mood": "curious",
       "stinger": null
     },
     {
@@ -738,6 +829,7 @@
       "frames": 420,
       "planned": 420,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -746,6 +838,7 @@
       "frames": 360,
       "planned": 360,
       "music_track": "epic_payoff",
+      "mood": "triumphant",
       "stinger": null
     },
     {
@@ -754,6 +847,7 @@
       "frames": 480,
       "planned": 480,
       "music_track": null,
+      "mood": null,
       "stinger": null
     },
     {
@@ -762,6 +856,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "danger_panic",
+      "mood": "chase",
       "stinger": null
     },
     {
@@ -770,6 +865,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -778,6 +874,7 @@
       "frames": 240,
       "planned": 240,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     },
     {
@@ -786,6 +883,7 @@
       "frames": 300,
       "planned": 300,
       "music_track": "SILENCE",
+      "mood": null,
       "stinger": null
     },
     {
@@ -794,6 +892,7 @@
       "frames": 306,
       "planned": 300,
       "music_track": "max_capers",
+      "mood": "playful",
       "stinger": null
     }
   ],
@@ -807,8 +906,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "sneaker squeal, tiny choir"
+      "text": "sneaker squeal"
     },
     {
       "id": "b001-v1",
@@ -819,9 +919,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I brought a sandwich. I'm basically rich now.",
       "speaker": "Max"
+    },
+    {
+      "id": "b001-s2",
+      "kind": "sfx",
+      "scene": "b001",
+      "from": 30,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "tiny choir"
     },
     {
       "id": "b002-s1",
@@ -832,8 +946,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "whistle, paper slam"
+      "text": "whistle"
     },
     {
       "id": "b002-v1",
@@ -844,9 +959,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You saved five dollars.",
       "speaker": "Maya"
+    },
+    {
+      "id": "b002-s2",
+      "kind": "sfx",
+      "scene": "b002",
+      "from": 210,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "paper slam"
     },
     {
       "id": "b002-v2",
@@ -857,6 +986,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "One million in thirty-five years, or you're my speed bump.",
       "speaker": "Bolt"
@@ -870,8 +1000,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "pen scratch, low boom"
+      "text": "pen scratch"
     },
     {
       "id": "b003-v1",
@@ -882,9 +1013,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max signed. He missed the tiny line at the bottom.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b003-s2",
+      "kind": "sfx",
+      "scene": "b003",
+      "from": 510,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "low boom"
     },
     {
       "id": "b004-s1",
@@ -895,6 +1040,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "paper thwap"
     },
@@ -907,6 +1053,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "What tiny line?",
       "speaker": "Max"
@@ -920,6 +1067,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "The one that explains everything.",
       "speaker": "Maya"
@@ -933,6 +1081,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So, boring stuff.",
       "speaker": "Max"
@@ -946,6 +1095,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Correct. Ignore it. See what happens.",
       "speaker": "Maya"
@@ -959,8 +1109,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "sheet whoosh, trapdoor, fading yell"
+      "text": "sheet whoosh"
     },
     {
       "id": "b005-v1",
@@ -971,9 +1122,36 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Into the life simulator! Five hundred dollars a month. Go!",
       "speaker": "Gizmo"
+    },
+    {
+      "id": "b005-s2",
+      "kind": "sfx",
+      "scene": "b005",
+      "from": 1230,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "trapdoor"
+    },
+    {
+      "id": "b005-s3",
+      "kind": "sfx",
+      "scene": "b005",
+      "from": 1260,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "fading yell"
     },
     {
       "id": "b005-v2",
@@ -984,6 +1162,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Wait, is this safe?",
       "speaker": "Max"
@@ -997,6 +1176,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "No!",
       "speaker": "Gizmo"
@@ -1010,6 +1190,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "spring boing"
     },
@@ -1022,6 +1203,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Easy. I'll just never spend money again.",
       "speaker": "Max"
@@ -1035,6 +1217,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You bought a hat for your lunch.",
       "speaker": "Tank"
@@ -1048,6 +1231,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "light switch clunk"
     },
@@ -1060,6 +1244,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Bro, what about lights?",
       "speaker": "Zippy"
@@ -1073,6 +1258,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Lights are for the weak.",
       "speaker": "Max"
@@ -1086,6 +1272,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You're talking to a coat.",
       "speaker": "Maya"
@@ -1099,8 +1286,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "single plip, dead air"
+      "text": "single plip"
     },
     {
       "id": "b008-v1",
@@ -1111,6 +1299,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Is that the same tea bag?",
       "speaker": "Maya"
@@ -1124,6 +1313,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's vintage.",
       "speaker": "Max"
@@ -1137,6 +1327,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's from spring.",
       "speaker": "Maya"
@@ -1146,11 +1337,12 @@
       "kind": "sfx",
       "scene": "b009",
       "from": 2760,
-      "frames": 90,
-      "trim": 0,
-      "ms": null,
-      "src": null,
-      "gainDb": -6,
+      "frames": 83,
+      "trim": 8,
+      "ms": 1515,
+      "src": "audio/sfx/comedy/cricket_chirp.mp3",
+      "asset": "assets/sfx/comedy/cricket_chirp.mp3",
+      "gainDb": -0.5,
       "text": "cricket chirp"
     },
     {
@@ -1162,6 +1354,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I drank it. It was warm air.",
       "speaker": "Tank"
@@ -1175,6 +1368,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's the premium blend.",
       "speaker": "Max"
@@ -1188,6 +1382,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "safe dial clicks"
     },
@@ -1200,6 +1395,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Why is the toilet paper numbered?",
       "speaker": "Maya"
@@ -1213,6 +1409,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Rationing.",
       "speaker": "Max"
@@ -1226,6 +1423,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm on square four.",
       "speaker": "Tank"
@@ -1239,8 +1437,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "receipt printer, then no room tone at all"
+      "text": "receipt printer"
     },
     {
       "id": "b011-v1",
@@ -1251,6 +1450,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "He billed me for breathing!",
       "speaker": "Zippy"
@@ -1264,6 +1464,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's a subscription.",
       "speaker": "Max"
@@ -1277,6 +1478,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I cancelled mine.",
       "speaker": "Tank"
@@ -1290,8 +1492,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "cash flutter, nose squeak"
+      "text": "cash flutter"
     },
     {
       "id": "b012-v1",
@@ -1302,9 +1505,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "But the pile grew. Every single night, Max slept higher.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b012-s2",
+      "kind": "sfx",
+      "scene": "b012",
+      "from": 3870,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "nose squeak"
     },
     {
       "id": "b012-v2",
@@ -1315,6 +1532,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I can smell the ceiling!",
       "speaker": "Max"
@@ -1328,6 +1546,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "floorboard creak"
     },
@@ -1340,6 +1559,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Then, one night, something moved.",
       "speaker": "Narrator"
@@ -1353,8 +1573,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "heartbeat, hard stop"
+      "text": "heartbeat"
     },
     {
       "id": "b014-v1",
@@ -1365,6 +1586,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Tank? Is that you?",
       "speaker": "Max"
@@ -1378,6 +1600,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm in bed too.",
       "speaker": "Tank"
@@ -1391,6 +1614,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Then who's in the kitchen?",
       "speaker": "Max"
@@ -1404,6 +1628,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "soft zwip"
     },
@@ -1416,6 +1641,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It didn't touch his money. It touched everything else.",
       "speaker": "Narrator"
@@ -1429,6 +1655,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Not the fridge. Take Zippy!",
       "speaker": "Max"
@@ -1442,6 +1669,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "shrink pop"
     },
@@ -1454,6 +1682,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "My sandwich! It's a crouton!",
       "speaker": "Max"
@@ -1467,6 +1696,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I raised that sandwich!",
       "speaker": "Max"
@@ -1480,6 +1710,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "record scratch"
     },
@@ -1492,6 +1723,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Show yourself, coward!",
       "speaker": "Max"
@@ -1501,10 +1733,11 @@
       "kind": "stinger",
       "scene": "b017",
       "from": 5460,
-      "frames": 91,
-      "trim": 0,
+      "frames": 75,
+      "trim": 16,
       "ms": 1515,
       "src": "audio/music/record_scratch.mp3",
+      "asset": "assets/music/stingers/record_scratch.mp3",
       "gainDb": -5.0,
       "text": "record_scratch"
     },
@@ -1517,6 +1750,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Oh! Sorry. That's my inflation ray.",
       "speaker": "Gizmo"
@@ -1530,6 +1764,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "In my HOUSE?",
       "speaker": "Max"
@@ -1543,6 +1778,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "tiny metal tink"
     },
@@ -1555,6 +1791,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "How long has that been on?",
       "speaker": "Bolt"
@@ -1568,6 +1805,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Since forever, mostly.",
       "speaker": "Gizmo"
@@ -1581,6 +1819,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's not even illegal. I hate that.",
       "speaker": "Bolt"
@@ -1594,6 +1833,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "needle tick"
     },
@@ -1606,6 +1846,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "American prices have climbed about three percent a year since nineteen twenty-eight.",
       "speaker": "Narrator"
@@ -1619,6 +1860,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's it? Three?",
       "speaker": "Zippy"
@@ -1632,8 +1874,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "page flutter, speeding up"
+      "text": "page flutter"
     },
     {
       "id": "b020-v1",
@@ -1644,6 +1887,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Three? That's adorable.",
       "speaker": "Max"
@@ -1657,6 +1901,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Do seventeen years of adorable.",
       "speaker": "Maya"
@@ -1670,6 +1915,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "party horn"
     },
@@ -1682,6 +1928,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "A hundred grand! Bow to me!",
       "speaker": "Max"
@@ -1690,13 +1937,14 @@
       "id": "b022-s1",
       "kind": "sfx",
       "scene": "b022",
-      "from": 7146,
+      "from": 7170,
       "frames": 90,
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
-      "text": "0.4s silence, then a huge crunch"
+      "text": "huge crunch"
     },
     {
       "id": "b023-s1",
@@ -1707,6 +1955,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "ant-size squeak"
     },
@@ -1719,6 +1968,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Same bills. They now shop like sixty-one thousand.",
       "speaker": "Narrator"
@@ -1732,6 +1982,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's a wallet for ants!",
       "speaker": "Max"
@@ -1745,6 +1996,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "tape measure snap"
     },
@@ -1757,6 +2009,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Keep some cash for emergencies. Not your whole life.",
       "speaker": "Maya"
@@ -1770,6 +2023,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Speed bump practice starts Monday.",
       "speaker": "Bolt"
@@ -1783,6 +2037,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Why do you know my width?",
       "speaker": "Max"
@@ -1796,8 +2051,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "tire screech, electric hum"
+      "text": "tire screech"
     },
     {
       "id": "b025-v1",
@@ -1808,9 +2064,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Saving's for grandpas. I got a button.",
       "speaker": "Zippy"
+    },
+    {
+      "id": "b025-s2",
+      "kind": "sfx",
+      "scene": "b025",
+      "from": 8256,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "electric hum"
     },
     {
       "id": "b025-v2",
@@ -1821,6 +2091,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "What does it do?",
       "speaker": "Max"
@@ -1834,6 +2105,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "More.",
       "speaker": "Zippy"
@@ -1847,6 +2119,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "whistle squashed mid-blow"
     },
@@ -1859,6 +2132,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Mattress? Dead. And that was the smart plan.",
       "speaker": "Narrator"
@@ -1872,6 +2146,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Wait until you see the fast one.",
       "speaker": "Narrator"
@@ -1885,6 +2160,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "rising whine"
     },
@@ -1897,6 +2173,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max, no.",
       "speaker": "Maya"
@@ -1910,6 +2187,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max, yes.",
       "speaker": "Max"
@@ -1923,6 +2201,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Goodbye, Max.",
       "speaker": "Tank"
@@ -1936,8 +2215,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "button slam, ignition"
+      "text": "button slam"
     },
     {
       "id": "b028-v1",
@@ -1948,9 +2228,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Ten grand! Times a hundred! Smash it!",
       "speaker": "Zippy"
+    },
+    {
+      "id": "b028-s2",
+      "kind": "sfx",
+      "scene": "b028",
+      "from": 9276,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "ignition"
     },
     {
       "id": "b028-v2",
@@ -1961,6 +2255,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "What's the worst that could happen?",
       "speaker": "Max"
@@ -1974,6 +2269,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "triumphant brass"
     },
@@ -1986,6 +2282,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm rich! I'm buying the moon! I'm renaming it!",
       "speaker": "Max"
@@ -1999,21 +2296,10 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Name it Zippy!",
       "speaker": "Zippy"
-    },
-    {
-      "id": "b030-s1",
-      "kind": "sfx",
-      "scene": "b030",
-      "from": 9906,
-      "frames": 90,
-      "trim": 0,
-      "ms": null,
-      "src": null,
-      "gainDb": -6,
-      "text": "music cuts dead"
     },
     {
       "id": "b030-v1",
@@ -2024,6 +2310,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "There's a pebble.",
       "speaker": "Tank"
@@ -2037,6 +2324,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "A what?",
       "speaker": "Max"
@@ -2050,8 +2338,22 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
-      "text": "silence, tiny tink, then a huge boom"
+      "text": "tiny tink"
+    },
+    {
+      "id": "b031-s2",
+      "kind": "sfx",
+      "scene": "b031",
+      "from": 10176,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": 0,
+      "text": "huge boom"
     },
     {
       "id": "b032-s1",
@@ -2062,6 +2364,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "slide whistle down"
     },
@@ -2074,6 +2377,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It was a pebble! A baby pebble!",
       "speaker": "Max"
@@ -2087,6 +2391,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Hold on tighter!",
       "speaker": "Zippy"
@@ -2100,6 +2405,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "TO WHAT?",
       "speaker": "Max"
@@ -2113,8 +2419,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "counter spins down, clunk"
+      "text": "counter spins down"
     },
     {
       "id": "b033-v1",
@@ -2125,9 +2432,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "At a hundred times, one percent down is everything.",
       "speaker": "Maya"
+    },
+    {
+      "id": "b033-s2",
+      "kind": "sfx",
+      "scene": "b033",
+      "from": 10716,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "clunk"
     },
     {
       "id": "b033-v2",
@@ -2138,6 +2459,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "One? One is nothing!",
       "speaker": "Max"
@@ -2151,6 +2473,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "wheels rolling by"
     },
@@ -2163,6 +2486,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Everything everything?",
       "speaker": "Max"
@@ -2176,6 +2500,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Your shoes are his now.",
       "speaker": "Maya"
@@ -2189,6 +2514,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "They smell like regret.",
       "speaker": "Zippy"
@@ -2202,8 +2528,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "marker squeak, fuse fizz"
+      "text": "marker squeak"
     },
     {
       "id": "b035-v1",
@@ -2214,9 +2541,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Do a thousand times!",
       "speaker": "Zippy"
+    },
+    {
+      "id": "b035-s2",
+      "kind": "sfx",
+      "scene": "b035",
+      "from": 11376,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "fuse fizz"
     },
     {
       "id": "b035-v2",
@@ -2227,6 +2568,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Would that fix it?",
       "speaker": "Max"
@@ -2240,6 +2582,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "At a thousand, a tenth of a percent kills you.",
       "speaker": "Gizmo"
@@ -2253,6 +2596,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So, a sneeze.",
       "speaker": "Tank"
@@ -2266,8 +2610,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "tiny ignition, giant sneeze, sad pop"
+      "text": "tiny ignition"
     },
     {
       "id": "b036-v1",
@@ -2278,9 +2623,36 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I still have one dollar!",
       "speaker": "Max"
+    },
+    {
+      "id": "b036-s2",
+      "kind": "sfx",
+      "scene": "b036",
+      "from": 11916,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "giant sneeze"
+    },
+    {
+      "id": "b036-s3",
+      "kind": "sfx",
+      "scene": "b036",
+      "from": 11946,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "sad pop"
     },
     {
       "id": "b036-v2",
@@ -2291,6 +2663,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max, don't.",
       "speaker": "Maya"
@@ -2304,6 +2677,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Bless you.",
       "speaker": "Zippy"
@@ -2317,6 +2691,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "clock tick"
     },
@@ -2329,6 +2704,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Researchers followed Brazilian day traders who lasted over three hundred days.",
       "speaker": "Narrator"
@@ -2342,6 +2718,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "My people! They got rich, right?",
       "speaker": "Max"
@@ -2355,6 +2732,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "mass paper thud"
     },
@@ -2367,6 +2745,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Ninety-seven percent lost money.",
       "speaker": "Narrator"
@@ -2380,6 +2759,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So there's a chance!",
       "speaker": "Zippy"
@@ -2393,6 +2773,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "For three of them.",
       "speaker": "Tank"
@@ -2406,8 +2787,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "small roll, light bulb pop"
+      "text": "small roll"
     },
     {
       "id": "b039-v1",
@@ -2418,9 +2800,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Try this. It owns bits of hundreds of big companies.",
       "speaker": "Maya"
+    },
+    {
+      "id": "b039-s2",
+      "kind": "sfx",
+      "scene": "b039",
+      "from": 13056,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "light bulb pop"
     },
     {
       "id": "b039-v2",
@@ -2431,6 +2827,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Five hundred companies, one grape!",
       "speaker": "Gizmo"
@@ -2444,6 +2841,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Finally. Show me the beast.",
       "speaker": "Max"
@@ -2453,11 +2851,12 @@
       "kind": "sfx",
       "scene": "b040",
       "from": 13506,
-      "frames": 90,
-      "trim": 0,
-      "ms": null,
-      "src": null,
-      "gainDb": -6,
+      "frames": 83,
+      "trim": 8,
+      "ms": 1515,
+      "src": "audio/sfx/comedy/cricket_chirp.mp3",
+      "asset": "assets/sfx/comedy/cricket_chirp.mp3",
+      "gainDb": -0.5,
       "text": "cricket chirp"
     },
     {
@@ -2469,6 +2868,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's a grape.",
       "speaker": "Max"
@@ -2482,6 +2882,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I've lost bigger in my beanie.",
       "speaker": "Tank"
@@ -2495,6 +2896,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I've eaten bigger off the floor.",
       "speaker": "Zippy"
@@ -2508,8 +2910,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "grunts, casual humming"
+      "text": "grunts"
     },
     {
       "id": "b041-v1",
@@ -2520,9 +2923,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "He pushed. Tank walked past with the groceries. Twice.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b041-s2",
+      "kind": "sfx",
+      "scene": "b041",
+      "from": 13956,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "casual humming"
     },
     {
       "id": "b041-v2",
@@ -2533,6 +2950,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Nice marble.",
       "speaker": "Tank"
@@ -2546,6 +2964,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "sad clink"
     },
@@ -2558,6 +2977,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "One whole year! Pay me, grape!",
       "speaker": "Max"
@@ -2571,6 +2991,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's not a vending machine, Max.",
       "speaker": "Maya"
@@ -2584,8 +3005,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "tall stack thunk, tiny tick"
+      "text": "tall stack thunk"
     },
     {
       "id": "b043-v1",
@@ -2596,9 +3018,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "He put in six thousand. It earned one hundred ninety.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b043-s2",
+      "kind": "sfx",
+      "scene": "b043",
+      "from": 14616,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "tiny tick"
     },
     {
       "id": "b044-s1",
@@ -2609,6 +3045,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "hair spring boing"
     },
@@ -2621,6 +3058,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's a haircut!",
       "speaker": "Max"
@@ -2634,6 +3072,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Not for you. You need the deluxe.",
       "speaker": "Maya"
@@ -2647,6 +3086,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "And a deposit.",
       "speaker": "Tank"
@@ -2660,8 +3100,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "skate roll, crash"
+      "text": "skate roll"
     },
     {
       "id": "b045-v1",
@@ -2672,9 +3113,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm using seven percent a year, after inflation. History's rough average.",
       "speaker": "Gizmo"
+    },
+    {
+      "id": "b045-s2",
+      "kind": "sfx",
+      "scene": "b045",
+      "from": 15516,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "crash"
     },
     {
       "id": "b045-v2",
@@ -2685,6 +3140,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So it's guaranteed?",
       "speaker": "Max"
@@ -2698,6 +3154,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Absolutely not!",
       "speaker": "Gizmo"
@@ -2711,6 +3168,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "awkward violin"
     },
@@ -2723,6 +3181,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Year five. I've named it. We don't talk.",
       "speaker": "Max"
@@ -2736,6 +3195,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Who gets the kids?",
       "speaker": "Zippy"
@@ -2749,6 +3209,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "distant rumble"
     },
@@ -2761,6 +3222,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Don't quit. Something flips around year ten.",
       "speaker": "Maya"
@@ -2774,6 +3236,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Flips what? Flips me?",
       "speaker": "Max"
@@ -2787,6 +3250,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Just push.",
       "speaker": "Maya"
@@ -2800,6 +3264,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "ice crack"
     },
@@ -2812,6 +3277,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Year eleven. A hundred thousand dollars.",
       "speaker": "Narrator"
@@ -2825,6 +3291,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm going to throw up. Happily.",
       "speaker": "Max"
@@ -2838,6 +3305,7 @@
       "trim": 0,
       "ms": 2038,
       "src": "audio/music/victory_fanfare.mp3",
+      "asset": "assets/music/stingers/victory_fanfare.mp3",
       "gainDb": -2.2,
       "text": "victory_fanfare"
     },
@@ -2850,6 +3318,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "freight train rumble"
     },
@@ -2862,6 +3331,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Why am I not pushing? WHY AM I NOT PUSHING?",
       "speaker": "Max"
@@ -2875,6 +3345,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's working! Probably!",
       "speaker": "Gizmo"
@@ -2888,8 +3359,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "deep roll, car alarms"
+      "text": "deep roll"
     },
     {
       "id": "b050-v1",
@@ -2900,9 +3372,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "First hundred grand, eleven years. The tenth takes seventeen months.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b050-s2",
+      "kind": "sfx",
+      "scene": "b050",
+      "from": 17256,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "car alarms"
     },
     {
       "id": "b050-v2",
@@ -2913,6 +3399,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Same me! Same money!",
       "speaker": "Max"
@@ -2926,6 +3413,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "enormous soft fwump"
     },
@@ -2938,6 +3426,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's heading for me. I'll allow it.",
       "speaker": "Tank"
@@ -2951,6 +3440,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Think that hurt? The sky hadn't fallen yet.",
       "speaker": "Narrator"
@@ -2964,6 +3454,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "whistle"
     },
@@ -2976,6 +3467,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I did it! A million! Eat that, Bolt!",
       "speaker": "Max"
@@ -2989,6 +3481,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Check the clock, son.",
       "speaker": "Bolt"
@@ -3002,6 +3495,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Clocks are an opinion.",
       "speaker": "Max"
@@ -3015,6 +3509,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "buzzer"
     },
@@ -3027,6 +3522,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "He took thirty-seven years. He had thirty-five.",
       "speaker": "Narrator"
@@ -3040,6 +3536,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Lie down. Face the traffic.",
       "speaker": "Bolt"
@@ -3053,6 +3550,7 @@
       "trim": 0,
       "ms": 2038,
       "src": "audio/music/sad_trombone.mp3",
+      "asset": "assets/music/stingers/sad_trombone.mp3",
       "gainDb": 5.4,
       "text": "sad_trombone"
     },
@@ -3065,6 +3563,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "lever clunk"
     },
@@ -3077,6 +3576,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "And that was with perfect weather.",
       "speaker": "Maya"
@@ -3090,6 +3590,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "There's weather?",
       "speaker": "Max"
@@ -3103,6 +3604,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "There is now!",
       "speaker": "Gizmo"
@@ -3116,8 +3618,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "tape squeal, birdsong"
+      "text": "tape squeal"
     },
     {
       "id": "b055-v1",
@@ -3128,9 +3631,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Back to year eleven. One quiet, sunny morning.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b055-s2",
+      "kind": "sfx",
+      "scene": "b055",
+      "from": 19176,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "birdsong"
     },
     {
       "id": "b055-v2",
@@ -3141,21 +3658,10 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Nothing can go wrong. I checked.",
       "speaker": "Max"
-    },
-    {
-      "id": "b056-s1",
-      "kind": "sfx",
-      "scene": "b056",
-      "from": 19446,
-      "frames": 90,
-      "trim": 0,
-      "ms": null,
-      "src": null,
-      "gainDb": -6,
-      "text": "birdsong cut, 1.2s silence"
     },
     {
       "id": "b056-v1",
@@ -3166,6 +3672,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Then the birds stopped.",
       "speaker": "Narrator"
@@ -3179,6 +3686,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "rushing water"
     },
@@ -3191,6 +3699,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's melting. Guys? Why is it melting?",
       "speaker": "Max"
@@ -3204,6 +3713,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's not sweat.",
       "speaker": "Tank"
@@ -3217,8 +3727,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "hair dryer roar, plug pop"
+      "text": "hair dryer roar"
     },
     {
       "id": "b058-v1",
@@ -3229,9 +3740,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'll save it!",
       "speaker": "Zippy"
+    },
+    {
+      "id": "b058-s2",
+      "kind": "sfx",
+      "scene": "b058",
+      "from": 20076,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "plug pop"
     },
     {
       "id": "b058-v2",
@@ -3242,6 +3767,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Zippy, that's a hair dryer.",
       "speaker": "Maya"
@@ -3255,6 +3781,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's helping it dry!",
       "speaker": "Zippy"
@@ -3268,6 +3795,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "one soft ping"
     },
@@ -3280,6 +3808,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You check your balance once. Everybody does.",
       "speaker": "Narrator"
@@ -3293,6 +3822,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Just a peek.",
       "speaker": "Max"
@@ -3306,6 +3836,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "ping ping ping"
     },
@@ -3318,6 +3849,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max checked it four hundred times. Before breakfast.",
       "speaker": "Narrator"
@@ -3331,6 +3863,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "What if it's better now? No. Now?",
       "speaker": "Max"
@@ -3344,6 +3877,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "thunder crack"
     },
@@ -3356,6 +3890,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "This storm was real. From two thousand seven, stocks fell fifty-seven percent.",
       "speaker": "Narrator"
@@ -3369,6 +3904,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Real people lived through this?",
       "speaker": "Max"
@@ -3382,6 +3918,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "slow drip"
     },
@@ -3394,6 +3931,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "His hundred thousand sank to about fifty-six.",
       "speaker": "Narrator"
@@ -3407,6 +3945,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Eleven years. I missed birthdays for this.",
       "speaker": "Max"
@@ -3420,8 +3959,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "rain only"
+      "text": "rain"
     },
     {
       "id": "b063-v1",
@@ -3432,6 +3972,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Make it stop. Please make it stop.",
       "speaker": "Max"
@@ -3445,6 +3986,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "angelic choir"
     },
@@ -3457,6 +3999,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "And on the wall, a friendly red lever.",
       "speaker": "Narrator"
@@ -3470,6 +4013,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Ooh. Shiny.",
       "speaker": "Zippy"
@@ -3483,6 +4027,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "heartbeat"
     },
@@ -3495,6 +4040,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Don't touch it.",
       "speaker": "Maya"
@@ -3508,6 +4054,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'm looking at it. With my hand.",
       "speaker": "Max"
@@ -3521,6 +4068,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's touching, Max.",
       "speaker": "Maya"
@@ -3534,8 +4082,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "door smash, whistle, splash"
+      "text": "door smash"
     },
     {
       "id": "b066-v1",
@@ -3546,9 +4095,36 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "FREEZE! Hands off the retirement account!",
       "speaker": "Bolt"
+    },
+    {
+      "id": "b066-s2",
+      "kind": "sfx",
+      "scene": "b066",
+      "from": 22776,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "whistle"
+    },
+    {
+      "id": "b066-s3",
+      "kind": "sfx",
+      "scene": "b066",
+      "from": 22806,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "splash"
     },
     {
       "id": "b066-v2",
@@ -3559,6 +4135,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "How long were you out there?",
       "speaker": "Max"
@@ -3572,6 +4149,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Since Thursday.",
       "speaker": "Bolt"
@@ -3585,8 +4163,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "stamp thud, bigger stamp thud"
+      "text": "stamp thud"
     },
     {
       "id": "b067-v1",
@@ -3597,9 +4176,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Pull early and I take ten percent. Then income tax eats.",
       "speaker": "Bolt"
+    },
+    {
+      "id": "b067-s2",
+      "kind": "sfx",
+      "scene": "b067",
+      "from": 23196,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "bigger stamp thud"
     },
     {
       "id": "b068-s1",
@@ -3610,6 +4203,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "card reader beep"
     },
@@ -3622,6 +4216,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So I'd sell at the bottom, then tip you?",
       "speaker": "Max"
@@ -3635,6 +4230,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I accept cards.",
       "speaker": "Bolt"
@@ -3648,6 +4244,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "chip crunch"
     },
@@ -3660,6 +4257,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Do the hardest thing in finance. Nothing.",
       "speaker": "Maya"
@@ -3673,6 +4271,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I trained for this.",
       "speaker": "Max"
@@ -3686,6 +4285,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I'll hold the lever.",
       "speaker": "Tank"
@@ -3699,8 +4299,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "warm swell, birds return"
+      "text": "warm swell"
     },
     {
       "id": "b070-v1",
@@ -3711,9 +4312,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "He kept adding. By November twenty ten, he was back.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b070-s2",
+      "kind": "sfx",
+      "scene": "b070",
+      "from": 24216,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "birds return"
     },
     {
       "id": "b070-v2",
@@ -3724,6 +4339,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I did nothing! I'm a genius!",
       "speaker": "Max"
@@ -3737,6 +4353,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "low hum"
     },
@@ -3749,6 +4366,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Let go for a second.",
       "speaker": "Maya"
@@ -3762,6 +4380,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I haven't pushed since Tuesday.",
       "speaker": "Max"
@@ -3775,6 +4394,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Haunted! It's haunted!",
       "speaker": "Zippy"
@@ -3788,8 +4408,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "three soft clicks, one per piece"
+      "text": "three soft clicks"
     },
     {
       "id": "b072-v1",
@@ -3800,6 +4421,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Near eighty-six thousand, it earns what you put in.",
       "speaker": "Maya"
@@ -3813,6 +4435,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "My snowball has a job?",
       "speaker": "Max"
@@ -3826,6 +4449,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "low boom"
     },
@@ -3838,6 +4462,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So a hundred grand is the magic number!",
       "speaker": "Max"
@@ -3851,6 +4476,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Nope. Read your contract.",
       "speaker": "Maya"
@@ -3864,6 +4490,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It has words in it.",
       "speaker": "Max"
@@ -3877,6 +4504,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "heist bass line"
     },
@@ -3889,6 +4517,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Later! I've got two years to steal back.",
       "speaker": "Max"
@@ -3902,6 +4531,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Quiet. This is a heist.",
       "speaker": "Maya"
@@ -3915,6 +4545,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "mouth-made engine noises"
     },
@@ -3927,6 +4558,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Can I be the getaway driver?",
       "speaker": "Zippy"
@@ -3940,6 +4572,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You're three apples tall.",
       "speaker": "Tank"
@@ -3953,6 +4586,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Four, with the hat.",
       "speaker": "Zippy"
@@ -3966,6 +4600,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "chain clang"
     },
@@ -3978,6 +4613,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Go! Go! Why am I not going?",
       "speaker": "Max"
@@ -3991,6 +4627,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Max. What's on your leg?",
       "speaker": "Maya"
@@ -4004,6 +4641,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "metal growl"
     },
@@ -4016,6 +4654,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's fine. I pay the minimum. Like everyone.",
       "speaker": "Max"
@@ -4029,6 +4668,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's growling.",
       "speaker": "Tank"
@@ -4042,6 +4682,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "accordion wheeze"
     },
@@ -4054,6 +4695,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Pay it with what?",
       "speaker": "Maya"
@@ -4067,6 +4709,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "The other card.",
       "speaker": "Max"
@@ -4080,6 +4723,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "How many cards?",
       "speaker": "Tank"
@@ -4093,6 +4737,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Yes.",
       "speaker": "Max"
@@ -4106,8 +4751,22 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
-      "text": "crash ×4, one plate spinning"
+      "text": "crash"
+    },
+    {
+      "id": "b079-s2",
+      "kind": "sfx",
+      "scene": "b079",
+      "from": 27816,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": 0,
+      "text": "one plate spinning"
     },
     {
       "id": "b080-s1",
@@ -4118,6 +4777,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "branding-iron sizzle"
     },
@@ -4130,6 +4790,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Card debt now averages over twenty-two percent. Stocks averaged about ten.",
       "speaker": "Narrator"
@@ -4143,6 +4804,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So the ball's faster?",
       "speaker": "Max"
@@ -4156,6 +4818,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Way faster.",
       "speaker": "Maya"
@@ -4169,6 +4832,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "metal snip"
     },
@@ -4181,6 +4845,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Almost nothing beats killing that. Except one thing.",
       "speaker": "Maya"
@@ -4194,6 +4859,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Violence?",
       "speaker": "Max"
@@ -4207,6 +4873,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Later. Look over there.",
       "speaker": "Maya"
@@ -4220,8 +4887,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "laser hum, choir stab"
+      "text": "laser hum"
     },
     {
       "id": "b082-v1",
@@ -4232,9 +4900,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "The vault. Lasers. Guards. Forty years of secrets.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b082-s2",
+      "kind": "sfx",
+      "scene": "b082",
+      "from": 28956,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "choir stab"
     },
     {
       "id": "b082-v2",
@@ -4245,6 +4927,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I was born for this.",
       "speaker": "Max"
@@ -4258,6 +4941,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "rope creak"
     },
@@ -4270,6 +4954,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Lower me, Tank. Gently.",
       "speaker": "Max"
@@ -4283,6 +4968,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Can I hold the rope?",
       "speaker": "Zippy"
@@ -4296,6 +4982,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "No.",
       "speaker": "Tank"
@@ -4309,8 +4996,22 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "giant sneeze, rope zing, 40 fast blips, silence"
+      "text": "giant sneeze"
+    },
+    {
+      "id": "b084-s2",
+      "kind": "sfx",
+      "scene": "b084",
+      "from": 29676,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "rope zing"
     },
     {
       "id": "b084-v1",
@@ -4321,9 +5022,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I have to sneeze.",
       "speaker": "Tank"
+    },
+    {
+      "id": "b084-s3",
+      "kind": "sfx",
+      "scene": "b084",
+      "from": 29706,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "40 fast blips"
     },
     {
       "id": "b084-v2",
@@ -4334,6 +5049,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Don't you dare.",
       "speaker": "Max"
@@ -4347,6 +5063,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Bless you.",
       "speaker": "Maya"
@@ -4360,6 +5077,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "disco sting"
     },
@@ -4372,6 +5090,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It says your name.",
       "speaker": "Tank"
@@ -4385,6 +5104,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Why's my name on the vault?",
       "speaker": "Max"
@@ -4398,6 +5118,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Open it.",
       "speaker": "Maya"
@@ -4411,8 +5132,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "vault creak, one cough of dust"
+      "text": "vault creak"
     },
     {
       "id": "b086-v1",
@@ -4423,9 +5145,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "It's your employer match. You never signed the form.",
       "speaker": "Maya"
+    },
+    {
+      "id": "b086-s2",
+      "kind": "sfx",
+      "scene": "b086",
+      "from": 30516,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "one cough of dust"
     },
     {
       "id": "b086-v2",
@@ -4436,6 +5172,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I thought that was spam!",
       "speaker": "Max"
@@ -4449,8 +5186,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "coin, coin, brighter coin"
+      "text": "coin"
     },
     {
       "id": "b087-v1",
@@ -4461,9 +5199,36 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "A common one adds fifty cents per dollar, up to six percent.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b087-s2",
+      "kind": "sfx",
+      "scene": "b087",
+      "from": 30936,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "coin"
+    },
+    {
+      "id": "b087-s3",
+      "kind": "sfx",
+      "scene": "b087",
+      "from": 30966,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "brighter coin"
     },
     {
       "id": "b087-v2",
@@ -4474,6 +5239,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's a free sandwich every day!",
       "speaker": "Max"
@@ -4487,8 +5253,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "whistle, muffled"
+      "text": "whistle"
     },
     {
       "id": "b088-v1",
@@ -4499,6 +5266,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "I broke into my own paycheck?",
       "speaker": "Max"
@@ -4512,6 +5280,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "That's still a ticket.",
       "speaker": "Bolt"
@@ -4525,6 +5294,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "You're upside down.",
       "speaker": "Max"
@@ -4538,8 +5308,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "chain snap, ball roll, crunch"
+      "text": "chain snap"
     },
     {
       "id": "b089-v1",
@@ -4550,9 +5321,36 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Match first. Then the chain. Now RUN IT!",
       "speaker": "Max"
+    },
+    {
+      "id": "b089-s2",
+      "kind": "sfx",
+      "scene": "b089",
+      "from": 31776,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "ball roll"
+    },
+    {
+      "id": "b089-s3",
+      "kind": "sfx",
+      "scene": "b089",
+      "from": 31806,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "crunch"
     },
     {
       "id": "b089-v2",
@@ -4563,6 +5361,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Final run! No refunds!",
       "speaker": "Gizmo"
@@ -4576,8 +5375,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "starting beeps, squeaky polish"
+      "text": "starting beeps"
     },
     {
       "id": "b090-v1",
@@ -4588,9 +5388,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Or just get double the returns!",
       "speaker": "Zippy"
+    },
+    {
+      "id": "b090-s2",
+      "kind": "sfx",
+      "scene": "b090",
+      "from": 32076,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "squeaky polish"
     },
     {
       "id": "b090-v2",
@@ -4601,6 +5415,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Race you, then.",
       "speaker": "Maya"
@@ -4614,6 +5429,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Easy. Mine's shinier.",
       "speaker": "Zippy"
@@ -4627,8 +5443,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "tape snap, crowd pop"
+      "text": "tape snap"
     },
     {
       "id": "b091-v1",
@@ -4639,9 +5456,23 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Double returns, nine years. Double savings, under seven. Early on, shoving wins.",
       "speaker": "Narrator"
+    },
+    {
+      "id": "b091-s2",
+      "kind": "sfx",
+      "scene": "b091",
+      "from": 32436,
+      "frames": 90,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": -6,
+      "text": "crowd pop"
     },
     {
       "id": "b091-v2",
@@ -4652,6 +5483,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "But mine was shinier!",
       "speaker": "Zippy"
@@ -4665,6 +5497,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "thousand-marble rumble"
     },
@@ -4677,6 +5510,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "And real history? I ran seven hundred fifty-six starting months.",
       "speaker": "Gizmo"
@@ -4690,6 +5524,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "When did you sleep?",
       "speaker": "Maya"
@@ -4703,6 +5538,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "What's sleep?",
       "speaker": "Gizmo"
@@ -4716,6 +5552,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "rising chime wave"
     },
@@ -4728,6 +5565,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "The second hundred came faster ninety-one percent of the time.",
       "speaker": "Narrator"
@@ -4741,6 +5579,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "So it's not just me!",
       "speaker": "Max"
@@ -4754,6 +5593,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "tiny squeaky roll"
     },
@@ -4766,6 +5606,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "The unluckiest one took almost eighteen years.",
       "speaker": "Narrator"
@@ -4779,6 +5620,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Respect.",
       "speaker": "Tank"
@@ -4792,6 +5634,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Luck gets a vote. It isn't the boss.",
       "speaker": "Maya"
@@ -4805,8 +5648,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
-      "text": "riser, 90 frames"
+      "text": "riser"
     },
     {
       "id": "b095-v1",
@@ -4817,6 +5661,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Clock's nearly out, son. Lie down.",
       "speaker": "Bolt"
@@ -4830,6 +5675,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Not today, moustache!",
       "speaker": "Max"
@@ -4843,6 +5689,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Run, Max.",
       "speaker": "Tank"
@@ -4856,8 +5703,9 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
-      "text": "silence, then the loudest hit of the episode"
+      "text": "loudest hit of the episode"
     },
     {
       "id": "b097-s1",
@@ -4868,6 +5716,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "ba-dump"
     },
@@ -4880,6 +5729,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Speed bump!",
       "speaker": "Zippy"
@@ -4893,6 +5743,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "one clean bell"
     },
@@ -4905,6 +5756,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Years one to ten, you work. After that, the money works harder.",
       "speaker": "Maya"
@@ -4918,6 +5770,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": -6,
       "text": "one tiny crunch"
     },
@@ -4930,6 +5783,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Lunch is on me!",
       "speaker": "Max"
@@ -4943,6 +5797,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "Sandwiches are thirteen fifty now.",
       "speaker": "Zippy"
@@ -4956,6 +5811,7 @@
       "trim": 0,
       "ms": null,
       "src": null,
+      "asset": null,
       "gainDb": 0,
       "text": "...I brought one.",
       "speaker": "Max"
@@ -5192,198 +6048,314 @@
       "track": "max_capers",
       "from": 0,
       "to": 1200,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 1200,
       "to": 1560,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "max_capers",
       "from": 1560,
+      "to": 1980,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
+      "src": "audio/music/01_theme_max_capers.wav"
+    },
+    {
+      "track": "bgm:poverty_violin",
+      "from": 1980,
+      "to": 3840,
+      "loop": false,
+      "asset": null,
+      "src": null
+    },
+    {
+      "track": "max_capers",
+      "from": 3840,
       "to": 4200,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "dark_horror",
       "from": 4200,
       "to": 5460,
+      "loop": true,
+      "asset": "assets/music/05_theme_dark_horror.mp3",
       "src": "audio/music/05_theme_dark_horror.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 5460,
       "to": 6906,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "epic_payoff",
       "from": 6906,
       "to": 7386,
+      "loop": true,
+      "asset": "assets/music/06_theme_epic_payoff.mp3",
       "src": "audio/music/06_theme_epic_payoff.wav"
     },
     {
       "track": "max_capers",
       "from": 7386,
-      "to": 9246,
+      "to": 9006,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
+      "track": "bgm:rocket_countdown",
+      "from": 9006,
+      "to": 10386,
+      "loop": false,
+      "asset": null,
+      "src": null
+    },
+    {
       "track": "danger_panic",
-      "from": 9246,
+      "from": 10386,
       "to": 10686,
+      "loop": true,
+      "asset": "assets/music/04_theme_danger_panic.mp3",
       "src": "audio/music/04_theme_danger_panic.wav"
     },
     {
       "track": "max_capers",
       "from": 10686,
       "to": 12306,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 12306,
       "to": 13506,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "max_capers",
       "from": 13506,
       "to": 16626,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "epic_payoff",
       "from": 16626,
       "to": 17586,
+      "loop": true,
+      "asset": "assets/music/06_theme_epic_payoff.mp3",
       "src": "audio/music/06_theme_epic_payoff.wav"
     },
     {
       "track": "max_capers",
       "from": 17586,
       "to": 19686,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "dark_horror",
       "from": 19686,
       "to": 21966,
+      "loop": true,
+      "asset": "assets/music/05_theme_dark_horror.mp3",
       "src": "audio/music/05_theme_dark_horror.wav"
     },
     {
       "track": "heist_sneak",
       "from": 21966,
       "to": 22746,
-      "src": null
+      "loop": true,
+      "asset": "assets/music/03_theme_heist_sneak.mp3",
+      "src": "audio/music/03_theme_heist_sneak.wav"
     },
     {
       "track": "danger_panic",
       "from": 22746,
       "to": 23466,
+      "loop": true,
+      "asset": "assets/music/04_theme_danger_panic.mp3",
       "src": "audio/music/04_theme_danger_panic.wav"
     },
     {
       "track": "max_capers",
       "from": 23466,
       "to": 24186,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "epic_payoff",
       "from": 24186,
       "to": 24966,
+      "loop": true,
+      "asset": "assets/music/06_theme_epic_payoff.mp3",
       "src": "audio/music/06_theme_epic_payoff.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 24966,
       "to": 25926,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "heist_sneak",
       "from": 25926,
       "to": 28026,
-      "src": null
+      "loop": true,
+      "asset": "assets/music/03_theme_heist_sneak.mp3",
+      "src": "audio/music/03_theme_heist_sneak.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 28026,
       "to": 28926,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "heist_sneak",
       "from": 28926,
       "to": 30486,
-      "src": null
+      "loop": true,
+      "asset": "assets/music/03_theme_heist_sneak.mp3",
+      "src": "audio/music/03_theme_heist_sneak.wav"
     },
     {
       "track": "max_capers",
       "from": 30486,
       "to": 31746,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     },
     {
       "track": "danger_panic",
       "from": 31746,
       "to": 32406,
+      "loop": true,
+      "asset": "assets/music/04_theme_danger_panic.mp3",
       "src": "audio/music/04_theme_danger_panic.wav"
     },
     {
       "track": "gizmo_lab",
       "from": 32406,
       "to": 33306,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
       "src": "audio/music/02_theme_gizmo_lab.wav"
     },
     {
       "track": "epic_payoff",
       "from": 33306,
       "to": 34146,
+      "loop": true,
+      "asset": "assets/music/06_theme_epic_payoff.mp3",
       "src": "audio/music/06_theme_epic_payoff.wav"
     },
     {
       "track": "danger_panic",
       "from": 34146,
       "to": 34686,
+      "loop": true,
+      "asset": "assets/music/04_theme_danger_panic.mp3",
       "src": "audio/music/04_theme_danger_panic.wav"
     },
     {
       "track": "max_capers",
       "from": 34686,
       "to": 35532,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
       "src": "audio/music/01_theme_max_capers.wav"
     }
   ],
   "silences": [
     [
-      1702,
+      929,
+      1013
+    ],
+    [
+      1732,
       1892
     ],
     [
-      2760,
+      2202,
+      2324
+    ],
+    [
+      2553,
+      2618
+    ],
+    [
+      2790,
       2950
     ],
     [
-      3259,
+      3213,
+      3259
+    ],
+    [
+      3289,
       3392
     ],
     [
-      3653,
+      3683,
       3767
     ],
     [
-      4525,
+      4555,
       4658
+    ],
+    [
+      5556,
+      5697
+    ],
+    [
+      5973,
+      6057
+    ],
+    [
+      6702,
+      6824
     ],
     [
       7146,
       7386
     ],
     [
-      9103,
+      7956,
+      8078
+    ],
+    [
+      8492,
+      8538
+    ],
+    [
+      9133,
       9198
     ],
     [
@@ -5391,63 +6363,175 @@
       10146
     ],
     [
-      11727,
+      11123,
+      11245
+    ],
+    [
+      11757,
       11841
     ],
     [
-      12839,
+      12070,
+      12135
+    ],
+    [
+      12869,
       12972
     ],
     [
-      14106,
+      13536,
+      13620
+    ],
+    [
+      14136,
       14201
     ],
     [
-      17586,
+      14379,
+      14520
+    ],
+    [
+      15162,
+      15322
+    ],
+    [
+      16466,
+      16531
+    ],
+    [
+      17616,
       17776
+    ],
+    [
+      18225,
+      18328
+    ],
+    [
+      18598,
+      18720
+    ],
+    [
+      18939,
+      19004
     ],
     [
       19446,
       19686
     ],
     [
-      19828,
+      19858,
       19942
+    ],
+    [
+      20145,
+      20267
     ],
     [
       21726,
       21966
     ],
     [
-      26349,
+      22157,
+      22222
+    ],
+    [
+      22422,
+      22582
+    ],
+    [
+      23034,
+      23099
+    ],
+    [
+      23676,
+      23760
+    ],
+    [
+      23938,
+      24041
+    ],
+    [
+      24680,
+      24802
+    ],
+    [
+      25176,
+      25298
+    ],
+    [
+      25725,
+      25847
+    ],
+    [
+      26379,
       26482
     ],
     [
-      27167,
+      27197,
       27262
+    ],
+    [
+      27481,
+      27565
+    ],
+    [
+      27670,
+      27716
     ],
     [
       27786,
       28026
     ],
     [
-      29478,
+      28362,
+      28427
+    ],
+    [
+      28697,
+      28743
+    ],
+    [
+      29508,
       29554
     ],
     [
-      29646,
+      29676,
       29779
     ],
     [
-      30126,
+      29878,
+      29943
+    ],
+    [
+      30156,
       30259
     ],
     [
-      33808,
+      30696,
+      30818
+    ],
+    [
+      31479,
+      31582
+    ],
+    [
+      32199,
+      32283
+    ],
+    [
+      32673,
+      32776
+    ],
+    [
+      33209,
+      33274
+    ],
+    [
+      33838,
       33884
     ],
     [
-      34338,
+      34368,
       34433
     ],
     [
@@ -5457,6 +6541,10 @@
     [
       34926,
       35226
+    ],
+    [
+      35448,
+      35532
     ]
   ]
 }

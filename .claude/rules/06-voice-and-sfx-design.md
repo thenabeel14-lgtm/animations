@@ -95,7 +95,8 @@ the references mostly **don't** use risers, they use a drop. so the drop is the 
 - music is down 9 frames before the first word and takes 30 to come back up
 - gaps under 60 frames between lines: stay down, or it pumps. a 0.8s joke pause is 48, so music stays low through it
 - theme to theme is a **15 frame crossfade**
-- `SILENCE` drops music to exactly 0 in **3 frames**, and it comes back in 15
+- **before every punchline the music is cut 0.3s early.** any line with a pause of 0.5s or more counts as one, so `[PAUSE: 0.8s]` does it by itself. `"music_track": "KEEP"` on the line turns it off, only for a pause that isn't a joke
+- a cut drops music to exactly 0 in **3 frames**, and it comes back in 15
 - duck music and beds only. never duck hits, just move them off the words
 - final: about **-14 LUFS**, peaks under **-1 dBTP**. that's what most mixing guides say for youtube `[ext]`, no official page was found
 - check on a phone speaker and on mute
@@ -111,14 +112,56 @@ there are two mcp servers. use whichever one is live, they take the same values:
 | signed-in connector `Elevenlabs MCP`, **the one we use** | `creative_generate_speech` | `creative_generate_in_flow`, `sfx` | `creative_generate_in_flow`, `music` |
 | local `elevenlabs-mcp` from `.mcp.json`, only starts if `ELEVENLABS_API_KEY` is set | `text_to_speech` | `text_to_sound_effects` | `compose_music` |
 
-### every episode, in this order
+### the audio director: every episode, in this order, without being asked
 
-1. `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` makes `cues.json`
-2. `python3 scripts/build_timeline.py projects/<slug> --todo` lists every clip to make, with its file name and exact values. `--scenes b001,b002` for a small test
-3. check the credits left, and tell the user if the job doesn't fit
-4. call the **text to speech tool once for every `vo_XXX` line** and the **sound effects tool once for every `sfx_XXX` line**. one take each
-5. store each one: `python3 scripts/build_timeline.py projects/<slug> --save vo_001 "<link>"`. it lands in `projects/<slug>/audio/`. if the main link is blocked, use the fallback link
-6. `python3 scripts/build_timeline.py projects/<slug>` measures every clip and writes `timeline.json`
+when an episode has a `plan.md`, do all of this on your own. don't wait for a prompt, don't ask which music or sounds to use.
+
+**0. plan it.** give every part of the plan's `## music map` a mood and music, see "scoring" below. then `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` makes `cues.json`. check the credits left. if the job doesn't fit, say so before spending
+
+**1. voices first.** `python3 scripts/build_timeline.py projects/<slug> --todo` lists them. one text to speech call per line, one take. store each: `--save vo_001 "<link>"`. it measures them with ffprobe
+
+**2. custom music.** run `--todo` again. it only lists music once every voice in those scenes is made, because the length comes from the real voices. make it at exactly the `duration_seconds` shown, then `--save bgm_001 "<link>"`
+
+**3. sounds.** run `--todo` again. it lists only what the library doesn't have. see "sound library" below
+
+**4. build and check.** `python3 scripts/build_timeline.py projects/<slug> --final` writes `timeline.json` and fails if anything is missing. **never render an episode that fails it**
+
+add `--scenes b001,b002` to `--todo` for a small test. if a main download link is blocked, use the fallback link.
+
+### sound library, `assets/sfx/` + `assets/sfx_library.json`
+
+**look here before making any sound. never pay twice for the same one.**
+
+- a cue like `[SFX: cricket chirp]` finds its sound by name or tag. the build does this by itself
+- not found? run `python3 scripts/sfx_library.py find "police whistle"` and look at what's similar. if one fits, reuse it: `sfx_library.py tag <name> "police whistle"`
+- only if nothing fits, make it with the mcp sound tool, then store it right away:
+  `python3 scripts/sfx_library.py add comedy/cricket_chirp "<link>" --prompt "..." --tags "crickets"`
+- `add` refuses a sound that looks like one we have. `--new` only if it really sounds different
+- categories: `foley`, `impacts`, `whooshes`, `ui_money`, `comedy`, `ambience`
+- names say what it is: `footstep_run_sneaker`, not `sound_12`. one sound per file, nothing baked together
+- never edit `sfx_library.json` by hand. `sfx_library.py check` runs with `npm test`
+
+**footsteps:** the library holds **one single step**. a cue with `"steps": "hero"` plays it on every frame that character's foot lands. pass the real contacts: `<AudioSyncTrack strides={{ "<scene>/hero": footfalls(...) }} />`. never place steps by hand and never use a recorded loop of walking. each step gets its own speed (1 to 4% off) and volume, left and right lean opposite ways
+
+### scoring: signature themes + custom tracks
+
+| `music_track` | moods it may play under |
+|---|---|
+| `max_capers` | playful, smug, cheerful |
+| `gizmo_lab` | curious, nerdy |
+| `heist_sneak` | sneaky, tempting |
+| `danger_panic` | panic, chase |
+| `dark_horror` | scary, doom |
+| `epic_payoff` | triumphant |
+| `bgm:<name>` | any other mood: sad, courtroom, arcade, casino, countdown... |
+| `SILENCE` | anything |
+
+- signature themes for the beats that come back every episode. that's how people recognise the show
+- **custom track** when a scene is a genre parody, a montage or a special place, and a normal theme would feel flat
+- a mood no theme fits, for **more than 12 seconds**, always gets a custom track. shorter: custom or `SILENCE`
+- never put an upbeat theme on a sad or tense beat. the build stops if the mood and the theme don't match. **don't relabel a mood to get past it**
+- a custom track belongs to one stretch of one episode. never use it again somewhere else, the build stops that too
+- custom music costs about 15 credits a second
 
 - **never repeat a call because it's slow, it charges again.** wait and check the status. if it says busy, stop and try later
 - with the connector, stability and style go in `model_parameters`: `{"voice_settings": {"stability": 0.9, "style": 0}}`
@@ -134,18 +177,6 @@ effects: 0.5 to 30s. `prompt_influence` default is 0.3, use 0.5 to 0.7 for exact
 prompt shape: `source, material, action, size, space, what to leave out`
 example: `heavy stone block hits concrete floor, one short low thud, dry room, no music, no echo`
 
-### signature music, `assets/music/`
-
-| `music_track` | use for |
-|---|---|
-| `max_capers` | normal comedy, max's plans |
-| `gizmo_lab` | gizmo, math, simulator |
-| `heist_sneak` | sneaking, temptation |
-| `danger_panic` | chases, crashes, deadlines |
-| `dark_horror` | the tone flip to scary |
-| `epic_payoff` | a real win |
-| `SILENCE` | right before a deadpan line or a big hit |
-
 stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute. reuse these files, don't make new ones per episode.
 
 ### cue sheet, `projects/<slug>/cues.json`
@@ -153,10 +184,12 @@ stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute.
 ```json
 {
   "fps": 60, "gapFrames": 9, "wpm": 190,
+  "custom_music": { "sad_violin": "melodramatic solo violin, slow, instrumental" },
   "scenes": [
-    { "id": "b001", "frames": 330, "music_track": "max_capers", "stinger": { "name": "sad_trombone", "at": "end" }, "cues": [
+    { "id": "b001", "frames": 330, "mood": "playful", "music_track": "max_capers", "stinger": { "name": "sad_trombone", "at": "end" }, "cues": [
       { "id": "v1", "speaker": "Max", "text": "it's vintage." },
-      { "id": "v2", "speaker": "Tank", "text": "[PAUSE: 0.8s] it was warm air.", "music_track": "SILENCE" },
+      { "id": "v2", "speaker": "Tank", "text": "[PAUSE: 0.8s] it was warm air." },
+      { "id": "f1", "at": 0, "text": "[SFX: running footsteps]", "steps": "hero" },
       { "id": "s1", "at": 172, "text": "[SFX: body hits concrete wall, one dull thud, dry, no music]", "seconds": 0.8, "gainDb": 4 }
     ] }
   ]
@@ -165,7 +198,7 @@ stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute.
 
 - **exact gaps:** start a line with `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]`. it's silence on the timeline and never goes to the voice. without a tag the gap is `gapFrames`
 - a line with no `at` plays right after the line before it. no `speaker` means narrator
-- a scene with no `music_track` keeps the last theme. `SILENCE` on a scene mutes all of it. on a line it mutes from the start of the pause until the line is said
+- a scene with no `music_track` or `mood` keeps the last one. `SILENCE` on a scene mutes all of it. on a line it mutes from 0.3s before the line until it's said
 - `stinger` can be just a name, then it plays on the scene's first frame. `"at"` takes a frame or `"end"`, right after the last word
 - `"under": true` on an effect lets voices play over it. never use it on the 3 biggest hits
 - `at` counts from the start of the scene
@@ -179,4 +212,6 @@ stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute.
 - [ ] a word sits on one of the 3 biggest hits
 - [ ] the loudest peak isn't on the biggest picture
 - [ ] there's no real silence in the first minute
+- [ ] `build_timeline.py --final` fails
+- [ ] a theme plays under a mood it doesn't fit
 - [ ] any voice line only repeats what's on screen
