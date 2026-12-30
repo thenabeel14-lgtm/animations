@@ -1,0 +1,32 @@
+{
+  "name": "renderer",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render StickmanPhysics ../renders/stickman-physics.mp4",
+    "still": "remotion still StickmanPhysics ../renders/stickman-physics.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "@remotion/lottie": "4.0.552",
+    "@rive-app/react-canvas": "4.45.0",
+    "katex": "0.19.5",
+    "lottie-web": "5.13.0",
+    "lucide-react": "1.97.0",
+    "matter-js": "0.20.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/matter-js": "0.20.2",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,8 @@
+.venv/
+raw-refs/
+node_modules/
+__pycache__/
+.DS_Store
+# 4K renders are too big for GitHub
+renders/*
+!renders/.gitkeep
