@@ -52,7 +52,7 @@ const cubic = (a: Vec, b: Vec, c: Vec, d: Vec, t: number): Vec => {
   return add(add(mul(a, u * u * u), mul(b, 3 * u * u * t)), add(mul(c, 3 * u * t * t), mul(d, t * t * t)));
 };
 
-const curve = (a: Vec, joint: Vec, b: Vec, steps = 9): Vec[] => {
+const curve = (a: Vec, joint: Vec, b: Vec, steps = 36): Vec[] => {
   const through = unit(sub(b, a));
   const [la, lb] = [len(sub(joint, a)), len(sub(b, joint))];
   const first = [a, add(a, mul(sub(joint, a), 0.55)), sub(joint, mul(through, la * 0.28)), joint] as const;

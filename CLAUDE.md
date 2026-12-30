@@ -64,7 +64,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 - `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
 - engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
 - rive mode was tested with one sample file, not with a character of ours
-- the elevenlabs calls follow their official python package but have never been run with a real key
+- the elevenlabs endpoints answer, but no real voice or effect has been made yet, that needs a key
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
 ## commands

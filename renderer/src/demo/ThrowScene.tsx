@@ -96,7 +96,8 @@ export const ThrowScene = ({ frames }: { frames: number }) => {
         <circle cx={weight.pivot.x} cy={weight.pivot.y} r={34} fill={THEME.inkSoft} />
         <circle cx={n(bob.x)} cy={n(bob.y)} r={weight.radius} fill="url(#weight-fill)" />
         <StudioCharacterRig id="hero" poseAt={throwPose} zoom={track.at(frame).zoom} mode="svg" />
-        <MotionBlur positionAt={ballAt} render={(f) => <Ball frame={f} />} />
+        {/* In the hand it's as sharp as the hand. */}
+        {frame < THROW.release ? <Ball frame={frame} /> : <MotionBlur positionAt={ballAt} render={(f) => <Ball frame={f} />} />}
         <EnvironmentFXLayer seed="throw" events={events} part="front" />
       </ParallaxStage25D>
       <VectorAndFormulaHUD
