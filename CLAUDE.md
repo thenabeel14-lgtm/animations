@@ -67,7 +67,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 | `particles.ts` + `EnvironmentFXLayer.tsx` | shadows, dust, sparks, rings, wind |
 | `VectorAndFormulaHUD.tsx` | live arrows, dotted paths, equations |
 | `StudioPostProcessing.tsx` | motion blur, grain, vignette |
-| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.built.json`, ducks music |
+| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.json`: voices, effects, stingers, looping themes with ducking, crossfades and silence |
 | `theme.ts` | the only place for colours |
 
 - `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
@@ -76,7 +76,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 - `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
 - engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
 - rive mode was tested with one sample file, not with a character of ours
-- the elevenlabs endpoints answer, but no real voice or effect has been made yet, that needs a key
+- the show's music and stingers are real elevenlabs files, except `03_theme_heist_sneak.mp3`, which isn't made yet. no voice line has been made yet
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
 ## commands
@@ -92,10 +92,11 @@ run from `renderer/`:
 
 sound, from the repo root:
 
-- `python3 scripts/generate_audio.py projects/<episode>/timeline.json` needs `ELEVENLABS_API_KEY` in `.env`
-- add `--placeholder` for beeps with no key, `--dry-run` for timing only, `--scenes b001,b002` to make just those scenes
-- `python3 scripts/plan_to_timeline.py projects/<episode>/plan.md` turns a beat sheet into a first `timeline.json`, all speakers and gaps included
-- it writes `timeline.built.json`, and scenes get longer if the sound needs it. never edit that file by hand
+- **voices, effects and music are made with the elevenlabs mcp tools, never with api scripts or an api key.** steps are in rule 06, section 5
+- `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` turns a beat sheet into `cues.json`
+- `python3 scripts/build_timeline.py projects/<slug>` measures the clips and writes `timeline.json`. `--todo` lists clips still to make, `--save` stores one. never edit `timeline.json` by hand
+- run the build once on a fresh clone before rendering, it makes the render copies of the audio
+- the 7 voices are in `assets/audio_cast_config.json`, the show's music is in `assets/music/`
 
 fresh machine: `bash scripts/setup_env.sh`
 

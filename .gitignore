@@ -12,8 +12,6 @@ renders/*
 .env.*
 !.env.example
 
-# test beeps from generate_audio.py --placeholder
-renderer/public/audio/*/beep-*
-
-# audio test of a few scenes, generate_audio.py --scenes
-projects/*/timeline.part.json
+# render copies made by scripts/build_timeline.py, the originals are in assets/music and projects/*/audio
+renderer/public/audio/*
+!renderer/public/audio/.gitkeep

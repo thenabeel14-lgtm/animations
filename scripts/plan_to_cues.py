@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Turn the beat sheet in a plan.md into a first timeline.json for generate_audio.py.
+"""Turn the beat sheet in a plan.md into cues.json, the input of build_timeline.py.
 
-  python3 scripts/plan_to_timeline.py projects/ep01/plan.md
+  python3 scripts/plan_to_cues.py projects/ep01/plan.md
 
 One beat is one scene. Lines play back to back with the gaps the plan asks for.
 Effects all start on frame 0 of their beat, under the voice. Move them to their contact
-frame when the shot exists. If a timeline.json is there, its voices are kept and
-everything else is replaced. It stops if you changed the scenes by hand, unless you pass --force.
+frame in cues.json when the shot exists. Themes and stingers come from the plan's
+"music map" table. Music also goes silent before each of Tank's paused lines.
+It stops if you changed the scenes by hand, unless you pass --force.
 """
 import argparse
 import hashlib
@@ -28,8 +29,18 @@ def spoken(text):
     return text
 
 
+def music_map(plan):
+    """Rows like "| 1:10 | dark_horror | record_scratch at end |". The time must be the start of a beat."""
+    rows = {}
+    section = plan.partition("## music map")[2].partition("\n## ")[0]
+    for time, track, stinger in re.findall(r"^\| (\d+:\d\d) \| (\w*) \| ?([\w ]*?) ?\|$", section, re.M):
+        name, _, at = stinger.partition(" at ")
+        rows[time] = {**({"music_track": track} if track else {}), **({"stinger": {"name": name, "at": at} if at else name} if name else {})}
+    return rows
+
+
 def scenes_from(plan):
-    scenes = []
+    scenes, tags = [], music_map(plan)
     for row in plan.splitlines():
         match = ROW.match(row)
         if not match:
@@ -43,12 +54,18 @@ def scenes_from(plan):
             if not found:
                 sys.exit(f"error: can't read this line in {beat}: {line}")
             gap, who, words = found.groups()
-            cues.append({"id": f"{beat}-v{i + 1}", "speaker": who.lower(), "text": f"{gap + ' ' if gap else ''}{spoken(words)}"})
+            cue = {"id": f"{beat}-v{i + 1}", "speaker": who, "text": f"{gap + ' ' if gap else ''}{spoken(words)}"}
+            if who == "Tank" and gap and "PAUSE" in gap:
+                cue["music_track"] = "SILENCE"
+            cues.append(cue)
         effect = {"id": f"{beat}-s1", "at": 0, "text": cells[-1], "seconds": 1.5}
         cues.append(effect if silent else {**effect, "under": True, "gainDb": -6})
-        scenes.append({"id": beat, "frames": (c * 60 + d - a * 60 - b) * 60, "tailFrames": 0, "cues": cues})
+        scene = {"id": beat, "frames": (c * 60 + d - a * 60 - b) * 60, "tailFrames": 0, **tags.pop(f"{a}:{b:02d}", {}), "cues": cues}
+        scenes.append(scene)
     if not scenes:
         sys.exit("error: no beats found in the plan")
+    if tags:
+        sys.exit(f"error: no beat starts at {', '.join(tags)}, fix the music map")
     return scenes
 
 
@@ -61,23 +78,14 @@ def main():
     parser.add_argument("plan", type=Path)
     parser.add_argument("--force", action="store_true", help="throw away hand edits to the scenes")
     args = parser.parse_args()
-    out = args.plan.with_name("timeline.json")
+    out = args.plan.with_name("cues.json")
     scenes = scenes_from(args.plan.read_text())
     old = json.loads(out.read_text()) if out.exists() else {}
     if old and not args.force and old.get("planStamp") != stamp(old["scenes"]):
         sys.exit(f"error: {out} was edited by hand. --force replaces its scenes")
-    voices = old.get("voices", {})
-    for scene in scenes:
-        for cue in scene["cues"]:
-            if "speaker" in cue:
-                voices.setdefault(cue["speaker"], {"voiceId": ""})
-    timeline = {
-        "episode": args.plan.resolve().parent.name, "fps": 60, "gapFrames": old.get("gapFrames", 9),
-        "voice": old.get("voice", {"modelId": "eleven_v3", "settings": {"stability": 0.5}, "wpm": 190}),
-        "voices": voices, "music": old.get("music"), "planStamp": stamp(scenes), "scenes": scenes,
-    }
-    out.write_text(json.dumps(timeline, indent=2, ensure_ascii=False) + "\n")
-    print(f"{len(scenes)} beats, {sum(s['frames'] for s in scenes) / 60:.0f}s planned, speakers: {', '.join(sorted(voices))}. wrote {out}")
+    sheet = {"fps": 60, "gapFrames": old.get("gapFrames", 9), "wpm": old.get("wpm", 190), "planStamp": stamp(scenes), "scenes": scenes}
+    out.write_text(json.dumps(sheet, indent=2, ensure_ascii=False) + "\n")
+    print(f"{len(scenes)} beats, {sum(s['frames'] for s in scenes) / 60:.0f}s planned. wrote {out}")
 
 
 if __name__ == "__main__":

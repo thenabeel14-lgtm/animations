@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""python3 scripts/test_build_timeline.py"""
+import array
+import json
+import random
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+import build_timeline
+from build_timeline import assign_files, check, join_ranges, layout, measure, music_plan, quiet_edges, recipe, seamless, segments
+from plan_to_cues import scenes_from
+
+
+CAST = {"model_id": "m", "cast": {n: {"voice_id": n[0], "stability": 0.5, "style": 0.1} for n in ("Max", "Tank", "Narrator")}}
+
+
+def sheet(*cues, **scene):
+    return {"fps": 60, "scenes": [{"id": "s", "frames": 60, "cues": list(cues), **scene}]}
+
+
+def clip(id, kind, at, frames, chain=False, bed=False):
+    return {"id": id, "kind": kind, "at": at, "frames": frames, "chain": chain, "bed": bed}
+
+
+class Layout(unittest.TestCase):
+    def test_split(self):
+        self.assertEqual(
+            segments({"text": "watch. [SFX: squeak, dry] see? [short pause] ok"}),
+            [("voice", "watch.", None), ("sfx", "squeak, dry", None), ("voice", "see? [short pause] ok", None)],
+        )
+
+    def test_voice_waits_for_a_hit(self):
+        placed, _, _ = layout([({"id": "a", "frames": 100}, [clip("v", "voice", 40, 50), clip("hit", "sfx", 60, 30)])])
+        by = {c["id"]: c["start"] for c in placed}
+        self.assertEqual(by, {"hit": 60, "v": 96})
+
+    def test_scene_grows_and_pushes_the_next(self):
+        _, spans, total = layout([
+            ({"id": "a", "frames": 100}, [clip("v", "voice", 80, 60)]), ({"id": "b", "frames": 50}, []),
+        ])
+        self.assertEqual([s["from"] for s in spans], [0, 158])
+        self.assertEqual(total, 208)
+
+    def test_never_overlaps(self):
+        r = random.Random(1)
+        for _ in range(500):
+            clips = [
+                clip(str(i), r.choice(["voice", "sfx"]), r.randrange(300), r.randrange(5, 120), chain=r.random() < 0.3)
+                for i in range(8)
+            ]
+            placed, spans, _ = layout([({"id": "a", "frames": 200}, clips)])
+            for a in placed:
+                self.assertLessEqual(a["start"] + a["frames"], spans[0]["frames"])
+                for b in placed:
+                    if a is not b and "voice" in (a["kind"], b["kind"]):
+                        self.assertFalse(a["start"] < b["start"] + b["frames"] and b["start"] < a["start"] + a["frames"])
+
+    def test_gap_tags_become_frames_and_leave_the_text(self):
+        self.assertEqual(segments({"text": "[PAUSE: 0.8s] it's vintage."}), [("voice", "it's vintage.", 48)])
+        self.assertEqual(segments({"text": "[TIGHT CUT: 0.05s] max, no!"}), [("voice", "max, no!", 3)])
+        self.assertEqual(segments({"text": "do nothing. [pause: 1s] really."}), [("voice", "do nothing.", None), ("voice", "really.", 60)])
+
+    def test_gaps_are_exact(self):
+        def at(gap):
+            clips = [clip("a", "voice", 0, 50), dict(clip("b", "voice", 0, 20), gap=gap)]
+            return layout([({"id": "s", "frames": 10}, clips)], gap=9)[0][1]["start"]
+        self.assertEqual([at(48), at(3), at(0), at(None)], [98, 53, 50, 59])
+
+    def test_a_pause_can_open_a_scene(self):
+        placed, _, _ = layout([({"id": "s", "frames": 10}, [dict(clip("a", "voice", 0, 20), gap=48)])])
+        self.assertEqual(placed[0]["start"], 48)
+
+    def test_broken_gap_tags_are_refused(self):
+        for text in ("[PAUSE 0.8s] hi", "[PAUSE: long] hi", "[TIGHT CUT] hi"):
+            with self.assertRaises(SystemExit, msg=text):
+                check(sheet({"id": "a", "text": text}), CAST)
+        check(sheet({"id": "a", "text": "hi [pause] there"}), CAST)
+
+    def test_quiet_edges(self):
+        log = "silence_start: 0\nsilence_end: 0.12 | x\nsilence_start: 0.9\nsilence_end: 1.0\nsilence_start: 1.7\nsilence_end: 2.0"
+        self.assertEqual(quiet_edges(log, 2.0), (0.12, 1.7))
+        self.assertEqual(quiet_edges("silence_start: 0.9\nsilence_end: 1.0", 2.0), (0.0, 2.0))
+        self.assertEqual(quiet_edges("", 2.0), (0.0, 2.0))
+        self.assertEqual(quiet_edges("silence_start: 0", 2.0), (0.0, 2.0))
+
+    def test_plan_rows_become_scenes(self):
+        plan = "| Timecode | x |\n| 0:03–0:08 | **Max:** In 2010.<br>`[TIGHT CUT: 0.05s]` **Bolt:** No. | a | [SFX: whistle] |\n| 0:08–0:12 | *(no words)* | b | [SFX: crash] |"
+        a, b = scenes_from(plan)
+        self.assertEqual((a["frames"], b["frames"]), (300, 240))
+        self.assertEqual([(c.get("speaker"), c["text"]) for c in a["cues"]],
+                         [("Max", "In twenty ten."), ("Bolt", "[TIGHT CUT: 0.05s] No."), (None, "[SFX: whistle]")])
+        self.assertTrue(a["cues"][-1]["under"])
+        self.assertNotIn("under", b["cues"][0])
+
+    def test_plan_music(self):
+        plan = ("| 0:00–0:03 | **Max:** Hi.<br>`[PAUSE: 0.8s]` **Tank:** No. | a | [SFX: x] |\n| 0:03–0:05 | *(no words)* | b | [SFX: y] |\n"
+                "## music map\n| 0:00 | max_capers | |\n| 0:03 | SILENCE | sad_trombone at end |\n")
+        a, b = scenes_from(plan)
+        self.assertEqual((a["music_track"], b["music_track"], b["stinger"]), ("max_capers", "SILENCE", {"name": "sad_trombone", "at": "end"}))
+        self.assertEqual([c.get("music_track") for c in a["cues"]], [None, "SILENCE", None])
+        check({"fps": 60, "scenes": [a, b]}, CAST)
+        with self.assertRaises(SystemExit):
+            scenes_from(plan.replace("| 0:03 | S", "| 0:04 | S"))
+
+    def test_wrong_names_are_refused(self):
+        line = {"id": "a", "text": "hi"}
+        for bad in (sheet(line, music_track="polka"), sheet(line, stinger="boing"), sheet({**line, "speaker": "Bob"}), sheet({**line, "music_track": "max_capers"})):
+            with self.assertRaises(SystemExit):
+                check(bad, CAST)
+        check(sheet({**line, "speaker": "Tank", "music_track": "SILENCE"}, music_track="heist_sneak", stinger="sad_trombone"), CAST)
+
+    def test_a_new_line_costs_one_new_clip(self):
+        r = [recipe("voice", t, {"speaker": "Max"}, CAST) for t in ("one", "two", "three")]
+        self.assertEqual(assign_files(r, {}), ["vo_001", "vo_002", "vo_003"])
+        # Saving out of order doesn't move the others.
+        self.assertEqual(assign_files(r, {"vo_002": r[1]}), ["vo_001", "vo_002", "vo_003"])
+        made = dict(zip(("vo_001", "vo_002", "vo_003"), r))
+        new = recipe("voice", "new", {"speaker": "Max"}, CAST)
+        self.assertEqual(assign_files([r[0], new, r[1], r[2], r[0]], made), ["vo_001", "vo_004", "vo_002", "vo_003", "vo_001"])
+
+    def test_music_segments_and_silences(self):
+        scenes = [{"music_track": "max_capers"}, {}, {"music_track": "SILENCE"}, {"music_track": "max_capers"}, {"music_track": "dark_horror"}]
+        spans = [{"from": i * 100, "frames": 100} for i in range(5)]
+        line = {"mute": True, "quiet": 20, "start": 68, "frames": 30}
+        segs, quiet = music_plan(scenes, spans, [line])
+        self.assertEqual(segs, [{"track": "max_capers", "from": 0, "to": 400}, {"track": "dark_horror", "from": 400, "to": 500}])
+        self.assertEqual(quiet, [[20, 98], [200, 300]])
+
+    def test_music_stops_where_the_pause_starts(self):
+        placed, _, _ = layout([({"id": "s", "frames": 10}, [clip("a", "voice", 0, 50), dict(clip("b", "voice", 0, 20), gap=48)])])
+        self.assertEqual((placed[1]["quiet"], placed[1]["start"]), (50, 98))
+
+    def test_measure_skips_the_quiet_ends(self):
+        """1s of tone with 0.3s of silence before and 0.5s after."""
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / "raw.mp3"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=d=1", "-af", "adelay=300,apad=pad_dur=0.5", str(raw)], check=True)
+            voice, effect = measure(raw, "voice"), measure(raw, "sfx")
+        self.assertAlmostEqual(voice["trim"], 18, delta=1)
+        self.assertAlmostEqual(voice["frames"], 60, delta=2)
+        self.assertEqual(effect["trim"], 0)
+        self.assertGreater(effect["ms"], 1750)
+
+    def test_saved_clips_replace_the_guess(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            project = Path(tmp) / "ep"
+            project.mkdir()
+            raw = Path(tmp) / "raw.mp3"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=d=1", str(raw)], check=True)
+            r = recipe("voice", "one", {"speaker": "Max"}, CAST)
+            build_timeline.save_clip(project, "vo_001", str(raw), {"vo_001": r})
+            self.assertEqual(json.loads((project / "audio" / "manifest.json").read_text()), {"vo_001": r})
+            for name, link in (("vo_009", str(raw)), ("vo_001", "https://example.com/a.mp3")):
+                with self.assertRaises(SystemExit):
+                    build_timeline.save_clip(project, name, link, {"vo_001": r})
+
+    def test_loops_have_no_seam_and_whole_frames(self):
+        ramp = array.array("h", [v for i in range(10000) for v in (i, -i)])
+        loop = seamless(ramp, fade=1000)
+        self.assertEqual(len(loop) // 2 % 800, 0)
+        self.assertGreater(len(loop), 0)
+        # The last sample of the loop is the one that came just before its first sample.
+        self.assertAlmostEqual(loop[-2], ramp[2 * 999], delta=30)
+        self.assertEqual(loop[0], ramp[2 * 1000])
+
+    def test_join(self):
+        self.assertEqual(join_ranges([(100, 150), (0, 60), (300, 320)]), [[0, 150], [300, 320]])
+
+
+if __name__ == "__main__":
+    unittest.main()

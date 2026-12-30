@@ -86,70 +86,91 @@ the references mostly **don't** use risers, they use a drop. so the drop is the 
 | voice | 0, the reference |
 | big hits | +3 to +6, never over a word |
 | small effects | -8 to -12 |
-| music, no voice | -8 |
-| **music under voice** | **duck by 12 dB** |
+| music, no voice | volume **0.38** |
+| **music under voice** | volume **0.12** |
 
-ducking: music volume times **0.251** (that's -12 dB)
+`renderer/src/engine/audioMix.ts` does all of this, don't rebuild it:
 
-```ts
-// f = frame, vo = [startFrame, endFrame][]. pure function, so it renders the same in any order.
-const duck = (f: number, vo: [number, number][]) => {
-  const amount = Math.max(0, ...vo.map(([a, b]) =>
-    f < a ? 1 - (a - f) / 9 : f > b ? 1 - (f - b) / 30 : 1));
-  return 10 ** ((-12 * amount) / 20);
-};
-```
-
-- down in 9 frames, starting **before** the first word. back up in 30
-- gaps under 45 frames between lines: stay down, or it pumps. join those ranges first
+- every theme is first matched to -16 LUFS, so 0.38 and 0.12 mean the same for all of them
+- music is down 9 frames before the first word and takes 30 to come back up
+- gaps under 60 frames between lines: stay down, or it pumps. a 0.8s joke pause is 48, so music stays low through it
+- theme to theme is a **15 frame crossfade**
+- `SILENCE` drops music to exactly 0 in **3 frames**, and it comes back in 15
 - duck music and beds only. never duck hits, just move them off the words
 - final: about **-14 LUFS**, peaks under **-1 dBTP**. that's what most mixing guides say for youtube `[ext]`, no official page was found
 - check on a phone speaker and on mute
 
-## 5. elevenlabs format
+## 5. making the audio
 
-check their docs before generating, models and tags change `[ext]`.
+**all elevenlabs audio is made with the elevenlabs mcp tools. never write a script that calls their api, and never ask for an api key.** `scripts/build_timeline.py` only measures and places finished files.
 
-- **v3 and v4 don't take `<break>` tags.** use tags like `[pause]`, `[short pause]`, `[long pause]`, plus punctuation and line breaks
-- older models: `<break time="0.4s" />`, up to 3s. too many makes the voice unstable
-- pauses from tags aren't frame exact. **generate line by line and place the gaps in the timeline.** all gaps in section 2 are made there, not in the voice
+there are two mcp servers. use whichever one is live, they take the same values:
+
+| | voice line | sound effect | music |
+|---|---|---|---|
+| signed-in connector `Elevenlabs MCP`, **the one we use** | `creative_generate_speech` | `creative_generate_in_flow`, `sfx` | `creative_generate_in_flow`, `music` |
+| local `elevenlabs-mcp` from `.mcp.json`, only starts if `ELEVENLABS_API_KEY` is set | `text_to_speech` | `text_to_sound_effects` | `compose_music` |
+
+### every episode, in this order
+
+1. `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` makes `cues.json`
+2. `python3 scripts/build_timeline.py projects/<slug> --todo` lists every clip to make, with its file name and exact values. `--scenes b001,b002` for a small test
+3. check the credits left, and tell the user if the job doesn't fit
+4. call the **text to speech tool once for every `vo_XXX` line** and the **sound effects tool once for every `sfx_XXX` line**. one take each
+5. store each one: `python3 scripts/build_timeline.py projects/<slug> --save vo_001 "<link>"`. it lands in `projects/<slug>/audio/`. if the main link is blocked, use the fallback link
+6. `python3 scripts/build_timeline.py projects/<slug>` measures every clip and writes `timeline.json`
+
+- **never repeat a call because it's slow, it charges again.** wait and check the status. if it says busy, stop and try later
+- with the connector, stability and style go in `model_parameters`: `{"voice_settings": {"stability": 0.9, "style": 0}}`
+- voices, `stability` and `style` live in `assets/audio_cast_config.json`. change them only there. a changed voice puts all its lines back on the todo list
+- only `eleven_multilingual_v2` takes `style`. v3 and v4 ignore it and use tags like `[whispering]`
+- pauses from tags aren't frame exact. all gaps are made in the timeline, not in the voice
 - write numbers as words: "nine point eight metres per second squared"
-- one voice and one settings block per speaker, saved per episode
-- get timestamps with the audio. captions and mouth moves read from them
-- api key comes from the environment. **never in a file or commit**
+- a clip is found by its content in `audio/manifest.json`, so adding one line costs one clip, not a full redo
+- free plan audio can't be used in a monetized video
 
-effects: length 0.5 to 30s, leave it out to let it pick. `prompt_influence` default is 0.3, use 0.5 to 0.7 for exact hits. `loop: true` only for steady beds `[ext]`
+effects: 0.5 to 30s. `prompt_influence` default is 0.3, use 0.5 to 0.7 for exact hits. loop only for steady beds `[ext]`
 
 prompt shape: `source, material, action, size, space, what to leave out`
 example: `heavy stone block hits concrete floor, one short low thud, dry room, no music, no echo`
 
-### cue sheet
+### signature music, `assets/music/`
 
-one per episode, `projects/<episode>/timeline.json`. `scripts/generate_audio.py` turns it into sound files and `timeline.built.json`, which the video reads.
+| `music_track` | use for |
+|---|---|
+| `max_capers` | normal comedy, max's plans |
+| `gizmo_lab` | gizmo, math, simulator |
+| `heist_sneak` | sneaking, temptation |
+| `danger_panic` | chases, crashes, deadlines |
+| `dark_horror` | the tone flip to scary |
+| `epic_payoff` | a real win |
+| `SILENCE` | right before a deadpan line or a big hit |
+
+stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute. reuse these files, don't make new ones per episode.
+
+### cue sheet, `projects/<slug>/cues.json`
 
 ```json
 {
-  "episode": "no-grip", "fps": 60,
-  "voice": { "voiceId": "...", "modelId": "eleven_v3", "settings": { "stability": 0.5 } },
-  "music": { "src": "audio/no-grip/music.mp3", "gainDb": -8 },
+  "fps": 60, "gapFrames": 9, "wpm": 190,
   "scenes": [
-    { "id": "slip", "frames": 330, "cues": [
-      { "id": "v01", "at": 20, "text": "no grip. [short pause] no control.", "wpm": 170 },
-      { "id": "s01", "at": 172, "text": "[SFX: body hits concrete wall, one dull thud, dry, no music]", "seconds": 0.8, "gainDb": 4 }
+    { "id": "b001", "frames": 330, "music_track": "max_capers", "stinger": { "name": "sad_trombone", "at": "end" }, "cues": [
+      { "id": "v1", "speaker": "Max", "text": "it's vintage." },
+      { "id": "v2", "speaker": "Tank", "text": "[PAUSE: 0.8s] it was warm air.", "music_track": "SILENCE" },
+      { "id": "s1", "at": 172, "text": "[SFX: body hits concrete wall, one dull thud, dry, no music]", "seconds": 0.8, "gainDb": 4 }
     ] }
   ]
 }
 ```
 
-- **several speakers:** add `"voices": { "max": { "voiceId": "..." }, ... }` and put `"speaker": "max"` on each cue. a speaker uses the shared `voice` block for anything it doesn't set
-- **exact gaps:** start a line with `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]`. it's silence on the timeline and never goes to the voice. without a tag the gap is `gapFrames`, 6 if you don't set it
-- a line with no `at` plays right after the line before it
+- **exact gaps:** start a line with `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]`. it's silence on the timeline and never goes to the voice. without a tag the gap is `gapFrames`
+- a line with no `at` plays right after the line before it. no `speaker` means narrator
+- a scene with no `music_track` keeps the last theme. `SILENCE` on a scene mutes all of it. on a line it mutes from the start of the pause until the line is said
+- `stinger` can be just a name, then it plays on the scene's first frame. `"at"` takes a frame or `"end"`, right after the last word
 - `"under": true` on an effect lets voices play over it. never use it on the 3 biggest hits
-- the silence elevenlabs leaves around a line is cut off, so gaps are exact
 - `at` counts from the start of the scene
 - an effect stays on its frame, always. a voice line waits until nothing else plays
 - a scene gets longer when its sound doesn't fit
-- `"loop": true` marks a bed that voice may play over
 - the script prints every line it moved. a moved line means the script is too tight, fix the words
 
 ## reject the mix if

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { rampWorld, slipWorld, throwWorld, THROW } from "../src/demo/worlds";
-import { DUCK_DB, duck } from "../src/engine/audioMix";
+import { duck, hush, musicVolume, SWELL, UNDER_VOICE, type MusicSegment } from "../src/engine/audioMix";
 import { CameraTrack, findSlot, SAFE, shakesFrom } from "../src/engine/cameraTrack";
 import { intersects, vec } from "../src/engine/core";
 import { MAX_PARTICLES, puffsAt, landingBursts, sparksAt, windLinesAt } from "../src/engine/particles";
@@ -73,16 +73,35 @@ test("wind goes around things, never through", () => {
   }
 });
 
-test("music ducks by exactly 12 dB under a voice", () => {
+test("music sits at 0.12 under a voice and swells to 0.38 without one", () => {
   const voice = [[100, 200]];
-  const db = (f: number) => 20 * Math.log10(duck(f, voice));
-  assert.ok(Math.abs(db(150) - DUCK_DB) < 1e-9 && Math.abs(db(100) - DUCK_DB) < 1e-9);
-  assert.equal(duck(80, voice), 1);
-  assert.equal(duck(240, voice), 1);
+  for (const f of [100, 150, 200]) assert.ok(Math.abs(duck(f, voice) - 0.12) < 1e-9, `frame ${f}`);
+  for (const f of [0, 91, 230, 999]) assert.ok(Math.abs(duck(f, voice) - 0.38) < 1e-9, `frame ${f}`);
+  assert.deepEqual([UNDER_VOICE, SWELL], [0.12, 0.38]);
+});
+
+test("a silence reaches exactly 0 in 3 frames and stays there", () => {
+  const quiet = [[100, 160]];
+  assert.equal(hush(100, quiet), 1);
+  assert.ok(hush(102, quiet) > 0);
+  for (let f = 103; f <= 160; f++) assert.equal(hush(f, quiet), 0);
+  assert.equal(hush(175, quiet), 1);
+});
+
+test("themes crossfade in 15 frames with steady power and no gap", () => {
+  const music: MusicSegment[] = [{ track: "a", src: "a", from: 0, to: 100 }, { track: "b", src: "b", from: 100, to: 200 }];
+  const mix = { music, voiceRanges: [], silences: [] };
+  for (let f = 0; f < 200; f++) {
+    const [a, b] = [musicVolume(f, 0, mix), musicVolume(f, 1, mix)];
+    assert.ok(Math.abs(Math.hypot(a, b) - SWELL) < 1e-9, `frame ${f}`);
+    assert.equal(a > 0, f < 115, `old theme on ${f}`);
+    assert.equal(b > 0, f > 100, `new theme on ${f}`);
+  }
+  assert.equal(musicVolume(0, 0, mix), SWELL);
 });
 
 test("demo sound effects sit on real contact frames", () => {
-  const timeline = JSON.parse(readFileSync(new URL("../../projects/engine-demo/timeline.json", import.meta.url), "utf8"));
+  const timeline = JSON.parse(readFileSync(new URL("../../projects/engine-demo/cues.json", import.meta.url), "utf8"));
   const cue = (id: string) => timeline.scenes.flatMap((s: { cues: { id: string; at: number }[] }) => s.cues).find((c: { id: string }) => c.id === id).at;
   const first = (w: DeterministicPhysicsWorld, a: string, b: string) => w.eventsUntil(330).find((e) => e.bodies.includes(a) && e.bodies.includes(b))!.frame;
   assert.equal(cue("s01"), first(slipWorld, "hero", "wall"));

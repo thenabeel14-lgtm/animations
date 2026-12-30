@@ -30,7 +30,7 @@
 | `[TIGHT CUT: 0.05s]` | 0.05s | 3 | an interruption |
 | no tag | 0.15s | 9 | normal reply |
 
-**these two tags are edit instructions, not elevenlabs commands.** `scripts/generate_audio.py` turns them into silence and never sends them to the voice. if you paste lines into elevenlabs by hand, take the tags out.
+**these two tags are edit instructions, not elevenlabs commands.** `scripts/build_timeline.py` turns them into silence and never sends them to the voice. if you paste lines into elevenlabs by hand, take the tags out.
 
 ## loop map
 
@@ -189,11 +189,56 @@
 
 **running jokes to keep consistent:** sandwich to crouton (first beat to last beat), tank's sneeze (mini-story 2 to 4), speed bump (hook to climax), zippy's shinier snowball.
 
+## music map
+
+a theme plays until the next row. `SILENCE` cuts the music and the row after it brings it back. it also cuts out before every paused tank line, that part is automatic.
+
+| from | theme | stinger |
+|---|---|---|
+| 0:00 | max_capers | |
+| 0:20 | gizmo_lab | |
+| 0:26 | max_capers | |
+| 1:10 | dark_horror | |
+| 1:31 | gizmo_lab | record_scratch |
+| 1:55 | epic_payoff | |
+| 1:59 | SILENCE | |
+| 2:03 | max_capers | |
+| 2:34 | danger_panic | |
+| 2:45 | SILENCE | |
+| 2:53 | danger_panic | |
+| 2:58 | max_capers | |
+| 3:25 | gizmo_lab | |
+| 3:45 | max_capers | |
+| 4:37 | epic_payoff | victory_fanfare at end |
+| 4:53 | max_capers | |
+| 5:07 | max_capers | sad_trombone at end |
+| 5:24 | SILENCE | |
+| 5:28 | dark_horror | |
+| 6:02 | SILENCE | |
+| 6:06 | heist_sneak | |
+| 6:19 | danger_panic | |
+| 6:31 | max_capers | |
+| 6:43 | epic_payoff | |
+| 6:56 | gizmo_lab | |
+| 7:12 | heist_sneak | |
+| 7:43 | SILENCE | |
+| 7:47 | gizmo_lab | |
+| 8:02 | heist_sneak | |
+| 8:28 | max_capers | |
+| 8:49 | danger_panic | |
+| 9:00 | gizmo_lab | |
+| 9:15 | epic_payoff | |
+| 9:29 | danger_panic | |
+| 9:34 | SILENCE | |
+| 9:38 | max_capers | |
+| 9:42 | SILENCE | |
+| 9:47 | max_capers | |
+
 ## audio
 
-- `python3 scripts/plan_to_timeline.py projects/ep01/plan.md` turns this sheet into `timeline.json`. run it again after changing lines here
-- `scripts/generate_audio.py` handles all 7 speakers and places both gap tags frame exact. it takes the tags out before the text goes to the voice
-- the voices in `timeline.json` are a first pick from stock voices, nobody has listened to them in these roles yet
+- `python3 scripts/plan_to_cues.py projects/ep01/plan.md` turns this sheet into `cues.json`. run it again after changing lines or music here
+- `python3 scripts/build_timeline.py projects/ep01 --todo` lists every clip still to make with the elevenlabs mcp, and without `--todo` it builds `timeline.json`
+- voices are set in `assets/audio_cast_config.json`. they're a first pick from descriptions, nobody has listened to them in these roles yet
 - every effect starts on frame 0 of its beat for now. move it to its contact frame when the shot exists
 
 ## rule check

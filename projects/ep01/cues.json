@@ -1,0 +1,2681 @@
+{
+  "fps": 60,
+  "gapFrames": 9,
+  "wpm": 190,
+  "planStamp": "57a00ceb722d",
+  "scenes": [
+    {
+      "id": "b001",
+      "frames": 180,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b001-v1",
+          "speaker": "Max",
+          "text": "I brought a sandwich. I'm basically rich now."
+        },
+        {
+          "id": "b001-s1",
+          "at": 0,
+          "text": "[SFX: sneaker squeal, tiny choir]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b002",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b002-v1",
+          "speaker": "Maya",
+          "text": "You saved five dollars."
+        },
+        {
+          "id": "b002-v2",
+          "speaker": "Bolt",
+          "text": "[TIGHT CUT: 0.05s] One million in thirty-five years, or you're my speed bump."
+        },
+        {
+          "id": "b002-s1",
+          "at": 0,
+          "text": "[SFX: whistle, paper slam]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b003",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b003-v1",
+          "speaker": "Narrator",
+          "text": "Max signed. He missed the tiny line at the bottom."
+        },
+        {
+          "id": "b003-s1",
+          "at": 0,
+          "text": "[SFX: pen scratch, low boom]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b004",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b004-v1",
+          "speaker": "Max",
+          "text": "What tiny line?"
+        },
+        {
+          "id": "b004-v2",
+          "speaker": "Maya",
+          "text": "The one that explains everything."
+        },
+        {
+          "id": "b004-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] So, boring stuff."
+        },
+        {
+          "id": "b004-v4",
+          "speaker": "Maya",
+          "text": "Correct. Ignore it. See what happens."
+        },
+        {
+          "id": "b004-s1",
+          "at": 0,
+          "text": "[SFX: paper thwap]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b005",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b005-v1",
+          "speaker": "Gizmo",
+          "text": "Into the life simulator! Five hundred dollars a month. Go!"
+        },
+        {
+          "id": "b005-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Wait, is this safe?"
+        },
+        {
+          "id": "b005-v3",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] No!"
+        },
+        {
+          "id": "b005-s1",
+          "at": 0,
+          "text": "[SFX: sheet whoosh, trapdoor, fading yell]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b006",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b006-v1",
+          "speaker": "Max",
+          "text": "Easy. I'll just never spend money again."
+        },
+        {
+          "id": "b006-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] You bought a hat for your lunch.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b006-s1",
+          "at": 0,
+          "text": "[SFX: spring boing]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b007",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b007-v1",
+          "speaker": "Zippy",
+          "text": "Bro, what about lights?"
+        },
+        {
+          "id": "b007-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Lights are for the weak."
+        },
+        {
+          "id": "b007-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] You're talking to a coat."
+        },
+        {
+          "id": "b007-s1",
+          "at": 0,
+          "text": "[SFX: light switch clunk]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b008",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b008-v1",
+          "speaker": "Maya",
+          "text": "Is that the same tea bag?"
+        },
+        {
+          "id": "b008-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] It's vintage."
+        },
+        {
+          "id": "b008-v3",
+          "speaker": "Maya",
+          "text": "It's from spring."
+        },
+        {
+          "id": "b008-s1",
+          "at": 0,
+          "text": "[SFX: single plip, dead air]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b009",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b009-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I drank it. It was warm air.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b009-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] That's the premium blend."
+        },
+        {
+          "id": "b009-s1",
+          "at": 0,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b010",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b010-v1",
+          "speaker": "Maya",
+          "text": "Why is the toilet paper numbered?"
+        },
+        {
+          "id": "b010-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Rationing."
+        },
+        {
+          "id": "b010-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I'm on square four.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b010-s1",
+          "at": 0,
+          "text": "[SFX: safe dial clicks]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b011",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b011-v1",
+          "speaker": "Zippy",
+          "text": "He billed me for breathing!"
+        },
+        {
+          "id": "b011-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] It's a subscription."
+        },
+        {
+          "id": "b011-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I cancelled mine.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b011-s1",
+          "at": 0,
+          "text": "[SFX: receipt printer, then no room tone at all]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b012",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b012-v1",
+          "speaker": "Narrator",
+          "text": "But the pile grew. Every single night, Max slept higher."
+        },
+        {
+          "id": "b012-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] I can smell the ceiling!"
+        },
+        {
+          "id": "b012-s1",
+          "at": 0,
+          "text": "[SFX: cash flutter, nose squeak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b013",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b013-v1",
+          "speaker": "Narrator",
+          "text": "Then, one night, something moved."
+        },
+        {
+          "id": "b013-s1",
+          "at": 0,
+          "text": "[SFX: floorboard creak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b014",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b014-v1",
+          "speaker": "Max",
+          "text": "Tank? Is that you?"
+        },
+        {
+          "id": "b014-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I'm in bed too.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b014-v3",
+          "speaker": "Max",
+          "text": "Then who's in the kitchen?"
+        },
+        {
+          "id": "b014-s1",
+          "at": 0,
+          "text": "[SFX: heartbeat, hard stop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b015",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b015-v1",
+          "speaker": "Narrator",
+          "text": "It didn't touch his money. It touched everything else."
+        },
+        {
+          "id": "b015-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Not the fridge. Take Zippy!"
+        },
+        {
+          "id": "b015-s1",
+          "at": 0,
+          "text": "[SFX: soft zwip]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b016",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b016-v1",
+          "speaker": "Max",
+          "text": "My sandwich! It's a crouton!"
+        },
+        {
+          "id": "b016-v2",
+          "speaker": "Max",
+          "text": "I raised that sandwich!"
+        },
+        {
+          "id": "b016-s1",
+          "at": 0,
+          "text": "[SFX: shrink pop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b017",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "stinger": "record_scratch",
+      "cues": [
+        {
+          "id": "b017-v1",
+          "speaker": "Max",
+          "text": "Show yourself, coward!"
+        },
+        {
+          "id": "b017-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Oh! Sorry. That's my inflation ray."
+        },
+        {
+          "id": "b017-v3",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] In my HOUSE?"
+        },
+        {
+          "id": "b017-s1",
+          "at": 0,
+          "text": "[SFX: record scratch]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b018",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b018-v1",
+          "speaker": "Bolt",
+          "text": "How long has that been on?"
+        },
+        {
+          "id": "b018-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Since forever, mostly."
+        },
+        {
+          "id": "b018-v3",
+          "speaker": "Bolt",
+          "text": "That's not even illegal. I hate that."
+        },
+        {
+          "id": "b018-s1",
+          "at": 0,
+          "text": "[SFX: tiny metal tink]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b019",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b019-v1",
+          "speaker": "Narrator",
+          "text": "American prices have climbed about three percent a year since nineteen twenty-eight."
+        },
+        {
+          "id": "b019-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] That's it? Three?"
+        },
+        {
+          "id": "b019-s1",
+          "at": 0,
+          "text": "[SFX: needle tick]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b020",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b020-v1",
+          "speaker": "Max",
+          "text": "Three? That's adorable."
+        },
+        {
+          "id": "b020-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Do seventeen years of adorable."
+        },
+        {
+          "id": "b020-s1",
+          "at": 0,
+          "text": "[SFX: page flutter, speeding up]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b021",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b021-v1",
+          "speaker": "Max",
+          "text": "A hundred grand! Bow to me!"
+        },
+        {
+          "id": "b021-s1",
+          "at": 0,
+          "text": "[SFX: party horn]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b022",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b022-s1",
+          "at": 0,
+          "text": "[SFX: 0.4s silence, then a huge crunch]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b023",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b023-v1",
+          "speaker": "Narrator",
+          "text": "Same bills. They now shop like sixty-one thousand."
+        },
+        {
+          "id": "b023-v2",
+          "speaker": "Max",
+          "text": "It's a wallet for ants!"
+        },
+        {
+          "id": "b023-s1",
+          "at": 0,
+          "text": "[SFX: ant-size squeak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b024",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b024-v1",
+          "speaker": "Maya",
+          "text": "Keep some cash for emergencies. Not your whole life."
+        },
+        {
+          "id": "b024-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] Speed bump practice starts Monday."
+        },
+        {
+          "id": "b024-v3",
+          "speaker": "Max",
+          "text": "Why do you know my width?"
+        },
+        {
+          "id": "b024-s1",
+          "at": 0,
+          "text": "[SFX: tape measure snap]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b025",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b025-v1",
+          "speaker": "Zippy",
+          "text": "Saving's for grandpas. I got a button."
+        },
+        {
+          "id": "b025-v2",
+          "speaker": "Max",
+          "text": "What does it do?"
+        },
+        {
+          "id": "b025-v3",
+          "speaker": "Zippy",
+          "text": "[PAUSE: 0.8s] More."
+        },
+        {
+          "id": "b025-s1",
+          "at": 0,
+          "text": "[SFX: tire screech, electric hum]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b026",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b026-v1",
+          "speaker": "Narrator",
+          "text": "Mattress? Dead. And that was the smart plan."
+        },
+        {
+          "id": "b026-v2",
+          "speaker": "Narrator",
+          "text": "Wait until you see the fast one."
+        },
+        {
+          "id": "b026-s1",
+          "at": 0,
+          "text": "[SFX: whistle squashed mid-blow]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b027",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b027-v1",
+          "speaker": "Maya",
+          "text": "Max, no."
+        },
+        {
+          "id": "b027-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Max, yes."
+        },
+        {
+          "id": "b027-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Goodbye, Max.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b027-s1",
+          "at": 0,
+          "text": "[SFX: rising whine]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b028",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b028-v1",
+          "speaker": "Zippy",
+          "text": "Ten grand! Times a hundred! Smash it!"
+        },
+        {
+          "id": "b028-v2",
+          "speaker": "Max",
+          "text": "What's the worst that could happen?"
+        },
+        {
+          "id": "b028-s1",
+          "at": 0,
+          "text": "[SFX: button slam, ignition]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b029",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b029-v1",
+          "speaker": "Max",
+          "text": "I'm rich! I'm buying the moon! I'm renaming it!"
+        },
+        {
+          "id": "b029-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Name it Zippy!"
+        },
+        {
+          "id": "b029-s1",
+          "at": 0,
+          "text": "[SFX: triumphant brass]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b030",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b030-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] There's a pebble.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b030-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] A what?"
+        },
+        {
+          "id": "b030-s1",
+          "at": 0,
+          "text": "[SFX: music cuts dead]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b031",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b031-s1",
+          "at": 0,
+          "text": "[SFX: silence, tiny tink, then a huge boom]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b032",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b032-v1",
+          "speaker": "Max",
+          "text": "It was a pebble! A baby pebble!"
+        },
+        {
+          "id": "b032-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Hold on tighter!"
+        },
+        {
+          "id": "b032-v3",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] TO WHAT?"
+        },
+        {
+          "id": "b032-s1",
+          "at": 0,
+          "text": "[SFX: slide whistle down]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b033",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b033-v1",
+          "speaker": "Maya",
+          "text": "At a hundred times, one percent down is everything."
+        },
+        {
+          "id": "b033-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] One? One is nothing!"
+        },
+        {
+          "id": "b033-s1",
+          "at": 0,
+          "text": "[SFX: counter spins down, clunk]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b034",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b034-v1",
+          "speaker": "Max",
+          "text": "Everything everything?"
+        },
+        {
+          "id": "b034-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Your shoes are his now."
+        },
+        {
+          "id": "b034-v3",
+          "speaker": "Zippy",
+          "text": "They smell like regret."
+        },
+        {
+          "id": "b034-s1",
+          "at": 0,
+          "text": "[SFX: wheels rolling by]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b035",
+      "frames": 540,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b035-v1",
+          "speaker": "Zippy",
+          "text": "Do a thousand times!"
+        },
+        {
+          "id": "b035-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Would that fix it?"
+        },
+        {
+          "id": "b035-v3",
+          "speaker": "Gizmo",
+          "text": "At a thousand, a tenth of a percent kills you."
+        },
+        {
+          "id": "b035-v4",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] So, a sneeze.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b035-s1",
+          "at": 0,
+          "text": "[SFX: marker squeak, fuse fizz]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b036",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b036-v1",
+          "speaker": "Max",
+          "text": "I still have one dollar!"
+        },
+        {
+          "id": "b036-v2",
+          "speaker": "Maya",
+          "text": "[TIGHT CUT: 0.05s] Max, don't."
+        },
+        {
+          "id": "b036-v3",
+          "speaker": "Zippy",
+          "text": "[PAUSE: 0.8s] Bless you."
+        },
+        {
+          "id": "b036-s1",
+          "at": 0,
+          "text": "[SFX: tiny ignition, giant sneeze, sad pop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b037",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b037-v1",
+          "speaker": "Narrator",
+          "text": "Researchers followed Brazilian day traders who lasted over three hundred days."
+        },
+        {
+          "id": "b037-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] My people! They got rich, right?"
+        },
+        {
+          "id": "b037-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b038",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b038-v1",
+          "speaker": "Narrator",
+          "text": "Ninety-seven percent lost money."
+        },
+        {
+          "id": "b038-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] So there's a chance!"
+        },
+        {
+          "id": "b038-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] For three of them.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b038-s1",
+          "at": 0,
+          "text": "[SFX: mass paper thud]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b039",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b039-v1",
+          "speaker": "Maya",
+          "text": "Try this. It owns bits of hundreds of big companies."
+        },
+        {
+          "id": "b039-v2",
+          "speaker": "Gizmo",
+          "text": "Five hundred companies, one grape!"
+        },
+        {
+          "id": "b039-v3",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Finally. Show me the beast."
+        },
+        {
+          "id": "b039-s1",
+          "at": 0,
+          "text": "[SFX: small roll, light bulb pop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b040",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b040-v1",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] It's a grape."
+        },
+        {
+          "id": "b040-v2",
+          "speaker": "Tank",
+          "text": "I've lost bigger in my beanie."
+        },
+        {
+          "id": "b040-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] I've eaten bigger off the floor."
+        },
+        {
+          "id": "b040-s1",
+          "at": 0,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b041",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b041-v1",
+          "speaker": "Narrator",
+          "text": "He pushed. Tank walked past with the groceries. Twice."
+        },
+        {
+          "id": "b041-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Nice marble.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b041-s1",
+          "at": 0,
+          "text": "[SFX: grunts, casual humming]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b042",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b042-v1",
+          "speaker": "Max",
+          "text": "One whole year! Pay me, grape!"
+        },
+        {
+          "id": "b042-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] It's not a vending machine, Max."
+        },
+        {
+          "id": "b042-s1",
+          "at": 0,
+          "text": "[SFX: sad clink]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b043",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b043-v1",
+          "speaker": "Narrator",
+          "text": "He put in six thousand. It earned one hundred ninety."
+        },
+        {
+          "id": "b043-s1",
+          "at": 0,
+          "text": "[SFX: tall stack thunk, tiny tick]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b044",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b044-v1",
+          "speaker": "Max",
+          "text": "That's a haircut!"
+        },
+        {
+          "id": "b044-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Not for you. You need the deluxe."
+        },
+        {
+          "id": "b044-v3",
+          "speaker": "Tank",
+          "text": "[TIGHT CUT: 0.05s] And a deposit."
+        },
+        {
+          "id": "b044-s1",
+          "at": 0,
+          "text": "[SFX: hair spring boing]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b045",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b045-v1",
+          "speaker": "Gizmo",
+          "text": "I'm using seven percent a year, after inflation. History's rough average."
+        },
+        {
+          "id": "b045-v2",
+          "speaker": "Max",
+          "text": "So it's guaranteed?"
+        },
+        {
+          "id": "b045-v3",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] Absolutely not!"
+        },
+        {
+          "id": "b045-s1",
+          "at": 0,
+          "text": "[SFX: skate roll, crash]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b046",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b046-v1",
+          "speaker": "Max",
+          "text": "Year five. I've named it. We don't talk."
+        },
+        {
+          "id": "b046-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Who gets the kids?"
+        },
+        {
+          "id": "b046-s1",
+          "at": 0,
+          "text": "[SFX: awkward violin]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b047",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b047-v1",
+          "speaker": "Maya",
+          "text": "Don't quit. Something flips around year ten."
+        },
+        {
+          "id": "b047-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Flips what? Flips me?"
+        },
+        {
+          "id": "b047-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Just push."
+        },
+        {
+          "id": "b047-s1",
+          "at": 0,
+          "text": "[SFX: distant rumble]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b048",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "epic_payoff",
+      "stinger": {
+        "name": "victory_fanfare",
+        "at": "end"
+      },
+      "cues": [
+        {
+          "id": "b048-v1",
+          "speaker": "Narrator",
+          "text": "Year eleven. A hundred thousand dollars."
+        },
+        {
+          "id": "b048-v2",
+          "speaker": "Max",
+          "text": "I'm going to throw up. Happily."
+        },
+        {
+          "id": "b048-s1",
+          "at": 0,
+          "text": "[SFX: ice crack]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b049",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b049-v1",
+          "speaker": "Max",
+          "text": "Why am I not pushing? WHY AM I NOT PUSHING?"
+        },
+        {
+          "id": "b049-v2",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] It's working! Probably!"
+        },
+        {
+          "id": "b049-s1",
+          "at": 0,
+          "text": "[SFX: freight train rumble]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b050",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b050-v1",
+          "speaker": "Narrator",
+          "text": "First hundred grand, eleven years. The tenth takes seventeen months."
+        },
+        {
+          "id": "b050-v2",
+          "speaker": "Max",
+          "text": "Same me! Same money!"
+        },
+        {
+          "id": "b050-s1",
+          "at": 0,
+          "text": "[SFX: deep roll, car alarms]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b051",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b051-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] It's heading for me. I'll allow it.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b051-v2",
+          "speaker": "Narrator",
+          "text": "Think that hurt? The sky hadn't fallen yet."
+        },
+        {
+          "id": "b051-s1",
+          "at": 0,
+          "text": "[SFX: enormous soft fwump]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b052",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b052-v1",
+          "speaker": "Max",
+          "text": "I did it! A million! Eat that, Bolt!"
+        },
+        {
+          "id": "b052-v2",
+          "speaker": "Bolt",
+          "text": "[TIGHT CUT: 0.05s] Check the clock, son."
+        },
+        {
+          "id": "b052-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Clocks are an opinion."
+        },
+        {
+          "id": "b052-s1",
+          "at": 0,
+          "text": "[SFX: whistle]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b053",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "stinger": {
+        "name": "sad_trombone",
+        "at": "end"
+      },
+      "cues": [
+        {
+          "id": "b053-v1",
+          "speaker": "Narrator",
+          "text": "He took thirty-seven years. He had thirty-five."
+        },
+        {
+          "id": "b053-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] Lie down. Face the traffic."
+        },
+        {
+          "id": "b053-s1",
+          "at": 0,
+          "text": "[SFX: buzzer]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b054",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b054-v1",
+          "speaker": "Maya",
+          "text": "And that was with perfect weather."
+        },
+        {
+          "id": "b054-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] There's weather?"
+        },
+        {
+          "id": "b054-v3",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] There is now!"
+        },
+        {
+          "id": "b054-s1",
+          "at": 0,
+          "text": "[SFX: lever clunk]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b055",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b055-v1",
+          "speaker": "Narrator",
+          "text": "Back to year eleven. One quiet, sunny morning."
+        },
+        {
+          "id": "b055-v2",
+          "speaker": "Max",
+          "text": "Nothing can go wrong. I checked."
+        },
+        {
+          "id": "b055-s1",
+          "at": 0,
+          "text": "[SFX: tape squeal, birdsong]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b056",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b056-v1",
+          "speaker": "Narrator",
+          "text": "[PAUSE: 0.8s] Then the birds stopped."
+        },
+        {
+          "id": "b056-s1",
+          "at": 0,
+          "text": "[SFX: birdsong cut, 1.2s silence]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b057",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b057-v1",
+          "speaker": "Max",
+          "text": "It's melting. Guys? Why is it melting?"
+        },
+        {
+          "id": "b057-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] That's not sweat.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b057-s1",
+          "at": 0,
+          "text": "[SFX: rushing water]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b058",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b058-v1",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] I'll save it!"
+        },
+        {
+          "id": "b058-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Zippy, that's a hair dryer."
+        },
+        {
+          "id": "b058-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] It's helping it dry!"
+        },
+        {
+          "id": "b058-s1",
+          "at": 0,
+          "text": "[SFX: hair dryer roar, plug pop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b059",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b059-v1",
+          "speaker": "Narrator",
+          "text": "You check your balance once. Everybody does."
+        },
+        {
+          "id": "b059-v2",
+          "speaker": "Max",
+          "text": "Just a peek."
+        },
+        {
+          "id": "b059-s1",
+          "at": 0,
+          "text": "[SFX: one soft ping]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b060",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b060-v1",
+          "speaker": "Narrator",
+          "text": "Max checked it four hundred times. Before breakfast."
+        },
+        {
+          "id": "b060-v2",
+          "speaker": "Max",
+          "text": "What if it's better now? No. Now?"
+        },
+        {
+          "id": "b060-s1",
+          "at": 0,
+          "text": "[SFX: ping ping ping]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b061",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b061-v1",
+          "speaker": "Narrator",
+          "text": "This storm was real. From two thousand seven, stocks fell fifty-seven percent."
+        },
+        {
+          "id": "b061-v2",
+          "speaker": "Max",
+          "text": "Real people lived through this?"
+        },
+        {
+          "id": "b061-s1",
+          "at": 0,
+          "text": "[SFX: thunder crack]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b062",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b062-v1",
+          "speaker": "Narrator",
+          "text": "His hundred thousand sank to about fifty-six."
+        },
+        {
+          "id": "b062-v2",
+          "speaker": "Max",
+          "text": "Eleven years. I missed birthdays for this."
+        },
+        {
+          "id": "b062-s1",
+          "at": 0,
+          "text": "[SFX: slow drip]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b063",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b063-v1",
+          "speaker": "Max",
+          "text": "Make it stop. Please make it stop."
+        },
+        {
+          "id": "b063-s1",
+          "at": 0,
+          "text": "[SFX: rain only]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b064",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b064-v1",
+          "speaker": "Narrator",
+          "text": "And on the wall, a friendly red lever."
+        },
+        {
+          "id": "b064-v2",
+          "speaker": "Zippy",
+          "text": "[PAUSE: 0.8s] Ooh. Shiny."
+        },
+        {
+          "id": "b064-s1",
+          "at": 0,
+          "text": "[SFX: angelic choir]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b065",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b065-v1",
+          "speaker": "Maya",
+          "text": "Don't touch it."
+        },
+        {
+          "id": "b065-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I'm looking at it. With my hand."
+        },
+        {
+          "id": "b065-v3",
+          "speaker": "Maya",
+          "text": "[TIGHT CUT: 0.05s] That's touching, Max."
+        },
+        {
+          "id": "b065-s1",
+          "at": 0,
+          "text": "[SFX: heartbeat]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b066",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b066-v1",
+          "speaker": "Bolt",
+          "text": "[TIGHT CUT: 0.05s] FREEZE! Hands off the retirement account!"
+        },
+        {
+          "id": "b066-v2",
+          "speaker": "Max",
+          "text": "How long were you out there?"
+        },
+        {
+          "id": "b066-v3",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] Since Thursday."
+        },
+        {
+          "id": "b066-s1",
+          "at": 0,
+          "text": "[SFX: door smash, whistle, splash]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b067",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b067-v1",
+          "speaker": "Bolt",
+          "text": "Pull early and I take ten percent. Then income tax eats."
+        },
+        {
+          "id": "b067-s1",
+          "at": 0,
+          "text": "[SFX: stamp thud, bigger stamp thud]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b068",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b068-v1",
+          "speaker": "Max",
+          "text": "So I'd sell at the bottom, then tip you?"
+        },
+        {
+          "id": "b068-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] I accept cards."
+        },
+        {
+          "id": "b068-s1",
+          "at": 0,
+          "text": "[SFX: card reader beep]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b069",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b069-v1",
+          "speaker": "Maya",
+          "text": "Do the hardest thing in finance. Nothing."
+        },
+        {
+          "id": "b069-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I trained for this."
+        },
+        {
+          "id": "b069-v3",
+          "speaker": "Tank",
+          "text": "[TIGHT CUT: 0.05s] I'll hold the lever."
+        },
+        {
+          "id": "b069-s1",
+          "at": 0,
+          "text": "[SFX: chip crunch]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b070",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b070-v1",
+          "speaker": "Narrator",
+          "text": "He kept adding. By November twenty ten, he was back."
+        },
+        {
+          "id": "b070-v2",
+          "speaker": "Max",
+          "text": "I did nothing! I'm a genius!"
+        },
+        {
+          "id": "b070-s1",
+          "at": 0,
+          "text": "[SFX: warm swell, birds return]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b071",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b071-v1",
+          "speaker": "Maya",
+          "text": "Let go for a second."
+        },
+        {
+          "id": "b071-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I haven't pushed since Tuesday."
+        },
+        {
+          "id": "b071-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Haunted! It's haunted!"
+        },
+        {
+          "id": "b071-s1",
+          "at": 0,
+          "text": "[SFX: low hum]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b072",
+      "frames": 480,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b072-v1",
+          "speaker": "Maya",
+          "text": "Near eighty-six thousand, it earns what you put in."
+        },
+        {
+          "id": "b072-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] My snowball has a job?"
+        },
+        {
+          "id": "b072-s1",
+          "at": 0,
+          "text": "[SFX: three soft clicks, one per piece]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b073",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b073-v1",
+          "speaker": "Max",
+          "text": "So a hundred grand is the magic number!"
+        },
+        {
+          "id": "b073-v2",
+          "speaker": "Maya",
+          "text": "[TIGHT CUT: 0.05s] Nope. Read your contract."
+        },
+        {
+          "id": "b073-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] It has words in it."
+        },
+        {
+          "id": "b073-s1",
+          "at": 0,
+          "text": "[SFX: low boom]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b074",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b074-v1",
+          "speaker": "Max",
+          "text": "Later! I've got two years to steal back."
+        },
+        {
+          "id": "b074-v2",
+          "speaker": "Maya",
+          "text": "[TIGHT CUT: 0.05s] Quiet. This is a heist."
+        },
+        {
+          "id": "b074-s1",
+          "at": 0,
+          "text": "[SFX: heist bass line]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b075",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b075-v1",
+          "speaker": "Zippy",
+          "text": "Can I be the getaway driver?"
+        },
+        {
+          "id": "b075-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] You're three apples tall.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b075-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Four, with the hat."
+        },
+        {
+          "id": "b075-s1",
+          "at": 0,
+          "text": "[SFX: mouth-made engine noises]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b076",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b076-v1",
+          "speaker": "Max",
+          "text": "Go! Go! Why am I not going?"
+        },
+        {
+          "id": "b076-v2",
+          "speaker": "Maya",
+          "text": "Max. What's on your leg?"
+        },
+        {
+          "id": "b076-s1",
+          "at": 0,
+          "text": "[SFX: chain clang]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b077",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b077-v1",
+          "speaker": "Max",
+          "text": "It's fine. I pay the minimum. Like everyone."
+        },
+        {
+          "id": "b077-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] It's growling.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b077-s1",
+          "at": 0,
+          "text": "[SFX: metal growl]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b078",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b078-v1",
+          "speaker": "Maya",
+          "text": "Pay it with what?"
+        },
+        {
+          "id": "b078-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] The other card."
+        },
+        {
+          "id": "b078-v3",
+          "speaker": "Tank",
+          "text": "How many cards?"
+        },
+        {
+          "id": "b078-v4",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Yes."
+        },
+        {
+          "id": "b078-s1",
+          "at": 0,
+          "text": "[SFX: accordion wheeze]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b079",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b079-s1",
+          "at": 0,
+          "text": "[SFX: crash ×4, one plate spinning]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b080",
+      "frames": 480,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b080-v1",
+          "speaker": "Narrator",
+          "text": "Card debt now averages over twenty-two percent. Stocks averaged about ten."
+        },
+        {
+          "id": "b080-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] So the ball's faster?"
+        },
+        {
+          "id": "b080-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Way faster."
+        },
+        {
+          "id": "b080-s1",
+          "at": 0,
+          "text": "[SFX: branding-iron sizzle]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b081",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b081-v1",
+          "speaker": "Maya",
+          "text": "Almost nothing beats killing that. Except one thing."
+        },
+        {
+          "id": "b081-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Violence?"
+        },
+        {
+          "id": "b081-v3",
+          "speaker": "Maya",
+          "text": "Later. Look over there."
+        },
+        {
+          "id": "b081-s1",
+          "at": 0,
+          "text": "[SFX: metal snip]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b082",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b082-v1",
+          "speaker": "Narrator",
+          "text": "The vault. Lasers. Guards. Forty years of secrets."
+        },
+        {
+          "id": "b082-v2",
+          "speaker": "Max",
+          "text": "I was born for this."
+        },
+        {
+          "id": "b082-s1",
+          "at": 0,
+          "text": "[SFX: laser hum, choir stab]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b083",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b083-v1",
+          "speaker": "Max",
+          "text": "Lower me, Tank. Gently."
+        },
+        {
+          "id": "b083-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Can I hold the rope?"
+        },
+        {
+          "id": "b083-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] No.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b083-s1",
+          "at": 0,
+          "text": "[SFX: rope creak]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b084",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b084-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I have to sneeze.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b084-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Don't you dare."
+        },
+        {
+          "id": "b084-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Bless you."
+        },
+        {
+          "id": "b084-s1",
+          "at": 0,
+          "text": "[SFX: giant sneeze, rope zing, 40 fast blips, silence]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b085",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b085-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] It says your name.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b085-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Why's my name on the vault?"
+        },
+        {
+          "id": "b085-v3",
+          "speaker": "Maya",
+          "text": "Open it."
+        },
+        {
+          "id": "b085-s1",
+          "at": 0,
+          "text": "[SFX: disco sting]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b086",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b086-v1",
+          "speaker": "Maya",
+          "text": "It's your employer match. You never signed the form."
+        },
+        {
+          "id": "b086-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I thought that was spam!"
+        },
+        {
+          "id": "b086-s1",
+          "at": 0,
+          "text": "[SFX: vault creak, one cough of dust]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b087",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b087-v1",
+          "speaker": "Narrator",
+          "text": "A common one adds fifty cents per dollar, up to six percent."
+        },
+        {
+          "id": "b087-v2",
+          "speaker": "Max",
+          "text": "That's a free sandwich every day!"
+        },
+        {
+          "id": "b087-s1",
+          "at": 0,
+          "text": "[SFX: coin, coin, brighter coin]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b088",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b088-v1",
+          "speaker": "Max",
+          "text": "I broke into my own paycheck?"
+        },
+        {
+          "id": "b088-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] That's still a ticket."
+        },
+        {
+          "id": "b088-v3",
+          "speaker": "Max",
+          "text": "You're upside down."
+        },
+        {
+          "id": "b088-s1",
+          "at": 0,
+          "text": "[SFX: whistle, muffled]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b089",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b089-v1",
+          "speaker": "Max",
+          "text": "Match first. Then the chain. Now RUN IT!"
+        },
+        {
+          "id": "b089-v2",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] Final run! No refunds!"
+        },
+        {
+          "id": "b089-s1",
+          "at": 0,
+          "text": "[SFX: chain snap, ball roll, crunch]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b090",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b090-v1",
+          "speaker": "Zippy",
+          "text": "Or just get double the returns!"
+        },
+        {
+          "id": "b090-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Race you, then."
+        },
+        {
+          "id": "b090-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Easy. Mine's shinier."
+        },
+        {
+          "id": "b090-s1",
+          "at": 0,
+          "text": "[SFX: starting beeps, squeaky polish]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b091",
+      "frames": 480,
+      "tailFrames": 0,
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b091-v1",
+          "speaker": "Narrator",
+          "text": "Double returns, nine years. Double savings, under seven. Early on, shoving wins."
+        },
+        {
+          "id": "b091-v2",
+          "speaker": "Zippy",
+          "text": "[PAUSE: 0.8s] But mine was shinier!"
+        },
+        {
+          "id": "b091-s1",
+          "at": 0,
+          "text": "[SFX: tape snap, crowd pop]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b092",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b092-v1",
+          "speaker": "Gizmo",
+          "text": "And real history? I ran seven hundred fifty-six starting months."
+        },
+        {
+          "id": "b092-v2",
+          "speaker": "Maya",
+          "text": "When did you sleep?"
+        },
+        {
+          "id": "b092-v3",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] What's sleep?"
+        },
+        {
+          "id": "b092-s1",
+          "at": 0,
+          "text": "[SFX: thousand-marble rumble]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b093",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b093-v1",
+          "speaker": "Narrator",
+          "text": "The second hundred came faster ninety-one percent of the time."
+        },
+        {
+          "id": "b093-v2",
+          "speaker": "Max",
+          "text": "So it's not just me!"
+        },
+        {
+          "id": "b093-s1",
+          "at": 0,
+          "text": "[SFX: rising chime wave]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b094",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b094-v1",
+          "speaker": "Narrator",
+          "text": "The unluckiest one took almost eighteen years."
+        },
+        {
+          "id": "b094-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Respect.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b094-v3",
+          "speaker": "Maya",
+          "text": "Luck gets a vote. It isn't the boss."
+        },
+        {
+          "id": "b094-s1",
+          "at": 0,
+          "text": "[SFX: tiny squeaky roll]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b095",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b095-v1",
+          "speaker": "Bolt",
+          "text": "Clock's nearly out, son. Lie down."
+        },
+        {
+          "id": "b095-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Not today, moustache!"
+        },
+        {
+          "id": "b095-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Run, Max.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "b095-s1",
+          "at": 0,
+          "text": "[SFX: riser, 90 frames]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b096",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b096-s1",
+          "at": 0,
+          "text": "[SFX: silence, then the loudest hit of the episode]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b097",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b097-v1",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Speed bump!"
+        },
+        {
+          "id": "b097-s1",
+          "at": 0,
+          "text": "[SFX: ba-dump]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b098",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b098-v1",
+          "speaker": "Maya",
+          "text": "Years one to ten, you work. After that, the money works harder."
+        },
+        {
+          "id": "b098-s1",
+          "at": 0,
+          "text": "[SFX: one clean bell]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    },
+    {
+      "id": "b099",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b099-v1",
+          "speaker": "Max",
+          "text": "Lunch is on me!"
+        },
+        {
+          "id": "b099-v2",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] Sandwiches are thirteen fifty now."
+        },
+        {
+          "id": "b099-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] ...I brought one."
+        },
+        {
+          "id": "b099-s1",
+          "at": 0,
+          "text": "[SFX: one tiny crunch]",
+          "seconds": 1.5,
+          "under": true,
+          "gainDb": -6
+        }
+      ]
+    }
+  ]
+}

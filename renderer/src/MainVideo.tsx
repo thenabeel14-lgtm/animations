@@ -1,6 +1,6 @@
 import type { ComponentType } from "react";
 import { Sequence } from "remotion";
-import timelineJson from "../../projects/engine-demo/timeline.built.json";
+import timelineJson from "../../projects/engine-demo/timeline.json";
 import { RampScene } from "./demo/RampScene";
 import { SlipScene } from "./demo/SlipScene";
 import { ThrowScene } from "./demo/ThrowScene";
