@@ -233,7 +233,7 @@ best clean shake recipe of all the videos so far. **shake goes the same directio
 the file is 30 fps but the art only changes **16 times a second**. checked on pixels: 16.0 changes a second in nearly every busy second. the program's own timeline on screen says `16.0 fps` too.
 
 - everything steps together: figure, cursor, props, camera
-- that's why it feels solid and not jittery, even at 16. **one clock for the whole picture**, same rule as our `motion.md`
+- that's why it feels solid and not jittery, even at 16. **one clock for the whole picture**, same rule as our `03-motion-speed-and-smoothness.md`
 - while it wakes up (10 to 11s) it's half that, about 8 changes a second
 
 #### speed contrast
