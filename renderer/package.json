@@ -13,6 +13,7 @@
     "still": "remotion still StickmanPhysics ../renders/stickman-physics.png",
     "cast:board": "remotion still CastBiblePreview ../renders/cast_board_preview.png",
     "cast:page": "node tools/build-cast-preview.mjs",
+    "storyboard:ep02": "NODE_ENV=production tsx src/scenes/ep02_friction/build.tsx",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts* && python3 ../scripts/test_build_timeline.py && python3 ../scripts/sfx_library.py check"
   },

@@ -1,0 +1,482 @@
+{
+  "episode": "ep02_demo30s",
+  "fps": 60,
+  "totalFrames": 1800,
+  "clipsMissing": 3,
+  "scenes": [
+    {
+      "id": "run",
+      "from": 0,
+      "frames": 139,
+      "planned": 60,
+      "music_track": "max_capers",
+      "mood": "smug",
+      "stinger": null
+    },
+    {
+      "id": "off",
+      "from": 139,
+      "frames": 180,
+      "planned": 60,
+      "music_track": null,
+      "mood": null,
+      "stinger": null
+    },
+    {
+      "id": "glide",
+      "from": 319,
+      "frames": 347,
+      "planned": 60,
+      "music_track": "max_capers",
+      "mood": "playful",
+      "stinger": null
+    },
+    {
+      "id": "rules",
+      "from": 666,
+      "frames": 391,
+      "planned": 60,
+      "music_track": "gizmo_lab",
+      "mood": "curious",
+      "stinger": null
+    },
+    {
+      "id": "ask",
+      "from": 1057,
+      "frames": 257,
+      "planned": 60,
+      "music_track": "max_capers",
+      "mood": "playful",
+      "stinger": null
+    },
+    {
+      "id": "bump",
+      "from": 1314,
+      "frames": 125,
+      "planned": 125,
+      "music_track": "SILENCE",
+      "mood": null,
+      "stinger": null
+    },
+    {
+      "id": "leave",
+      "from": 1439,
+      "frames": 260,
+      "planned": 60,
+      "music_track": "max_capers",
+      "mood": "playful",
+      "stinger": null
+    },
+    {
+      "id": "end",
+      "from": 1699,
+      "frames": 101,
+      "planned": 90,
+      "music_track": "SILENCE",
+      "mood": null,
+      "stinger": null
+    }
+  ],
+  "clips": [
+    {
+      "id": "run-steps",
+      "kind": "sfx",
+      "scene": "run",
+      "from": 0,
+      "frames": 29,
+      "trim": 3,
+      "ms": 522,
+      "src": "audio/sfx/foley/footstep_run_sneaker.wav",
+      "asset": "assets/sfx/foley/footstep_run_sneaker.mp3",
+      "gainDb": -3.5,
+      "text": "running footsteps",
+      "steps": "hero"
+    },
+    {
+      "id": "run-v1",
+      "kind": "voice",
+      "scene": "run",
+      "from": 8,
+      "frames": 129,
+      "trim": 3,
+      "ms": 2586,
+      "src": "audio/ep02_demo30s/vo_001.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_001.mp3",
+      "gainDb": 0,
+      "text": "Door in ten seconds. Watch a professional.",
+      "speaker": "Max"
+    },
+    {
+      "id": "off-steps",
+      "kind": "sfx",
+      "scene": "off",
+      "from": 139,
+      "frames": 29,
+      "trim": 3,
+      "ms": 522,
+      "src": "audio/sfx/foley/footstep_run_sneaker.wav",
+      "asset": "assets/sfx/foley/footstep_run_sneaker.mp3",
+      "gainDb": -4,
+      "text": "running footsteps",
+      "steps": "hero"
+    },
+    {
+      "id": "off-v1",
+      "kind": "voice",
+      "scene": "off",
+      "from": 143,
+      "frames": 83,
+      "trim": 0,
+      "ms": 1489,
+      "src": "audio/ep02_demo30s/vo_002.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_002.mp3",
+      "gainDb": 0,
+      "text": "Ooh. What's this one do?",
+      "speaker": "Zippy"
+    },
+    {
+      "id": "off-clunk",
+      "kind": "sfx",
+      "scene": "off",
+      "from": 223,
+      "frames": 32,
+      "trim": 0,
+      "ms": 522,
+      "src": "audio/sfx/ui_money/slider_clunk-pan10.wav",
+      "asset": "assets/sfx/ui_money/slider_clunk.mp3",
+      "gainDb": -12,
+      "text": "slider clunk"
+    },
+    {
+      "id": "off-snap",
+      "kind": "sfx",
+      "scene": "off",
+      "from": 227,
+      "frames": 29,
+      "trim": 3,
+      "ms": 522,
+      "src": "audio/sfx/impacts/plastic_snap-pan10.wav",
+      "asset": "assets/sfx/impacts/plastic_snap.mp3",
+      "gainDb": -12,
+      "text": "plastic snap"
+    },
+    {
+      "id": "off-v2",
+      "kind": "voice",
+      "scene": "off",
+      "from": 274,
+      "frames": 39,
+      "trim": 0,
+      "ms": 1019,
+      "src": "audio/ep02_demo30s/vo_003.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_003.mp3",
+      "gainDb": 0,
+      "text": "Friction.",
+      "speaker": "Gizmo"
+    },
+    {
+      "id": "glide-air",
+      "kind": "sfx",
+      "scene": "glide",
+      "from": 319,
+      "frames": 99,
+      "trim": 24,
+      "ms": 2038,
+      "src": "audio/sfx/ambience/soft_air_glide.wav",
+      "asset": "assets/sfx/ambience/soft_air_glide.mp3",
+      "gainDb": -4,
+      "text": "soft air glide"
+    },
+    {
+      "id": "glide-v1",
+      "kind": "voice",
+      "scene": "glide",
+      "from": 333,
+      "frames": 53,
+      "trim": 6,
+      "ms": 1384,
+      "src": "audio/ep02_demo30s/vo_004.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_004.mp3",
+      "gainDb": 0,
+      "text": "Why can't I stop?",
+      "speaker": "Max"
+    },
+    {
+      "id": "glide-v2",
+      "kind": "voice",
+      "scene": "glide",
+      "from": 394,
+      "frames": 111,
+      "trim": 1,
+      "ms": 1855,
+      "src": "audio/ep02_demo30s/vo_005.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_005.mp3",
+      "gainDb": 0,
+      "text": "Because stopping needs friction.",
+      "speaker": "Maya"
+    },
+    {
+      "id": "glide-pass",
+      "kind": "sfx",
+      "scene": "glide",
+      "from": 431,
+      "frames": 30,
+      "trim": 14,
+      "ms": 731,
+      "src": "audio/sfx/whooshes/body_swoosh_by-pan20.wav",
+      "asset": "assets/sfx/whooshes/body_swoosh_by.mp3",
+      "gainDb": -12,
+      "text": "body swoosh by"
+    },
+    {
+      "id": "glide-v3",
+      "kind": "voice",
+      "scene": "glide",
+      "from": 513,
+      "frames": 50,
+      "trim": 4,
+      "ms": 1149,
+      "src": "audio/ep02_demo30s/vo_006.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_006.mp3",
+      "gainDb": 0,
+      "text": "Then I'll brake!",
+      "speaker": "Max"
+    },
+    {
+      "id": "glide-miss",
+      "kind": "sfx",
+      "scene": "glide",
+      "from": 569,
+      "frames": 30,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": 0,
+      "text": "hand swipe miss"
+    },
+    {
+      "id": "glide-v4",
+      "kind": "voice",
+      "scene": "glide",
+      "from": 611,
+      "frames": 47,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": 0,
+      "text": "With what?",
+      "speaker": "Tank"
+    },
+    {
+      "id": "rules-v1",
+      "kind": "voice",
+      "scene": "rules",
+      "from": 672,
+      "frames": 226,
+      "trim": 5,
+      "ms": 4127,
+      "src": "audio/ep02_demo30s/vo_008.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_008.mp3",
+      "gainDb": 0,
+      "text": "The slider snapped off. Friction comes back by itself in ten minutes.",
+      "speaker": "Narrator"
+    },
+    {
+      "id": "rules-clock",
+      "kind": "sfx",
+      "scene": "rules",
+      "from": 866,
+      "frames": 32,
+      "trim": 0,
+      "ms": 522,
+      "src": "audio/sfx/ui_money/clock_stamp.wav",
+      "asset": "assets/sfx/ui_money/clock_stamp.mp3",
+      "gainDb": -12,
+      "text": "clock stamp"
+    },
+    {
+      "id": "rules-v2",
+      "kind": "voice",
+      "scene": "rules",
+      "from": 901,
+      "frames": 152,
+      "trim": 4,
+      "ms": 2926,
+      "src": "audio/ep02_demo30s/vo_009.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_009.mp3",
+      "gainDb": 0,
+      "text": "Whatever you do, don't be moving when it does.",
+      "speaker": "Gizmo"
+    },
+    {
+      "id": "ask-v1",
+      "kind": "voice",
+      "scene": "ask",
+      "from": 1067,
+      "frames": 123,
+      "trim": 2,
+      "ms": 2456,
+      "src": "audio/ep02_demo30s/vo_010.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_010.mp3",
+      "gainDb": 0,
+      "text": "Why? What happens if I'm moving?",
+      "speaker": "Max"
+    },
+    {
+      "id": "ask-v2",
+      "kind": "voice",
+      "scene": "ask",
+      "from": 1238,
+      "frames": 70,
+      "trim": 2,
+      "ms": 1515,
+      "src": "audio/ep02_demo30s/vo_011.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_011.mp3",
+      "gainDb": 0,
+      "text": "Oh look. Tank.",
+      "speaker": "Gizmo"
+    },
+    {
+      "id": "bump-hit",
+      "kind": "sfx",
+      "scene": "bump",
+      "from": 1364,
+      "frames": 42,
+      "trim": 0,
+      "ms": null,
+      "src": null,
+      "asset": null,
+      "gainDb": 0,
+      "text": "belly bump"
+    },
+    {
+      "id": "leave-v1",
+      "kind": "voice",
+      "scene": "leave",
+      "from": 1459,
+      "frames": 68,
+      "trim": 2,
+      "ms": 1515,
+      "src": "audio/ep02_demo30s/vo_012.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_012.mp3",
+      "gainDb": 0,
+      "text": "I'm leaving now, apparently.",
+      "speaker": "Tank"
+    },
+    {
+      "id": "leave-v2",
+      "kind": "voice",
+      "scene": "leave",
+      "from": 1535,
+      "frames": 32,
+      "trim": 4,
+      "ms": 914,
+      "src": "audio/ep02_demo30s/vo_013.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_013.mp3",
+      "gainDb": 0,
+      "text": "Come back!",
+      "speaker": "Max"
+    },
+    {
+      "id": "leave-v3",
+      "kind": "voice",
+      "scene": "leave",
+      "from": 1575,
+      "frames": 120,
+      "trim": 2,
+      "ms": 2351,
+      "src": "audio/ep02_demo30s/vo_014.wav",
+      "asset": "projects/ep02_demo30s/audio/vo_014.mp3",
+      "gainDb": 0,
+      "text": "I can't. That's the whole thing.",
+      "speaker": "Tank"
+    },
+    {
+      "id": "end-cricket",
+      "kind": "sfx",
+      "scene": "end",
+      "from": 1717,
+      "frames": 83,
+      "trim": 8,
+      "ms": 1515,
+      "src": "audio/sfx/comedy/cricket_chirp.wav",
+      "asset": "assets/sfx/comedy/cricket_chirp.mp3",
+      "gainDb": 0,
+      "text": "cricket chirp"
+    }
+  ],
+  "voiceRanges": [
+    [
+      8,
+      1308
+    ],
+    [
+      1459,
+      1695
+    ]
+  ],
+  "music": [
+    {
+      "track": "max_capers",
+      "from": 0,
+      "to": 660,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
+    },
+    {
+      "track": "gizmo_lab",
+      "from": 660,
+      "to": 1051,
+      "loop": true,
+      "asset": "assets/music/02_theme_gizmo_lab.mp3",
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
+    },
+    {
+      "track": "max_capers",
+      "from": 1051,
+      "to": 1800,
+      "loop": true,
+      "asset": "assets/music/01_theme_max_capers.mp3",
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
+    }
+  ],
+  "tones": [
+    {
+      "sound": "room_tone_indoor",
+      "src": "audio/tones/room_tone_indoor.wav",
+      "from": 0,
+      "to": 1800
+    }
+  ],
+  "silences": [
+    [
+      253,
+      313
+    ],
+    [
+      590,
+      658
+    ],
+    [
+      1217,
+      1308
+    ],
+    [
+      1314,
+      1439
+    ],
+    [
+      1699,
+      1800
+    ]
+  ]
+}

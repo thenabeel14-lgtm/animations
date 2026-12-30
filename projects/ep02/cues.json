@@ -1,0 +1,2805 @@
+{
+  "fps": 60,
+  "gapFrames": 9,
+  "wpm": 190,
+  "planStamp": "bff28a30b153",
+  "custom_music": {},
+  "scenes": [
+    {
+      "id": "b001",
+      "frames": 180,
+      "tailFrames": 0,
+      "mood": "smug",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b001-v1",
+          "speaker": "Max",
+          "text": "Door in ten seconds. Watch a professional."
+        },
+        {
+          "id": "b001-s1",
+          "at": 0,
+          "text": "[SFX: running footsteps]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b001-s2",
+          "at": 30,
+          "text": "[SFX: sneaker squeak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b002",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b002-v1",
+          "speaker": "Zippy",
+          "text": "Ooh. What's this one do?"
+        },
+        {
+          "id": "b002-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Friction."
+        },
+        {
+          "id": "b002-s1",
+          "at": 0,
+          "text": "[SFX: slider clunk]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b002-s2",
+          "at": 30,
+          "text": "[SFX: plastic snap]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b003",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b003-v1",
+          "speaker": "Max",
+          "text": "Why can't I stop?"
+        },
+        {
+          "id": "b003-v2",
+          "speaker": "Maya",
+          "text": "Because stopping needs friction."
+        },
+        {
+          "id": "b003-v3",
+          "speaker": "Max",
+          "text": "Then I'll brake!"
+        },
+        {
+          "id": "b003-v4",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] With what?"
+        },
+        {
+          "id": "b003-s1",
+          "at": 0,
+          "text": "[SFX: tiny breeze]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b004",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b004-v1",
+          "speaker": "Narrator",
+          "text": "The slider snapped off. Friction comes back by itself in ten minutes."
+        },
+        {
+          "id": "b004-v2",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] Whatever you do, don't be moving when it does."
+        },
+        {
+          "id": "b004-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b005",
+      "frames": 300,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b005-v1",
+          "speaker": "Max",
+          "text": "Why? What happens if I'm moving?"
+        },
+        {
+          "id": "b005-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Oh look. Tank."
+        },
+        {
+          "id": "b005-s1",
+          "at": 0,
+          "text": "[SFX: soft whoosh]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b006",
+      "frames": 180,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b006-s1",
+          "at": 0,
+          "text": "[SFX: belly bump]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b007",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b007-v1",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I'm leaving now, apparently."
+        },
+        {
+          "id": "b007-v2",
+          "speaker": "Max",
+          "text": "Come back!"
+        },
+        {
+          "id": "b007-v3",
+          "speaker": "Tank",
+          "text": "I can't. That's the whole thing."
+        },
+        {
+          "id": "b007-s1",
+          "at": 0,
+          "text": "[SFX: gentle breeze]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b008",
+      "frames": 480,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b008-v1",
+          "speaker": "Max",
+          "text": "Hang on. I stopped. I beat physics!"
+        },
+        {
+          "id": "b008-v2",
+          "speaker": "Maya",
+          "text": "You stopped in the middle of the floor."
+        },
+        {
+          "id": "b008-v3",
+          "speaker": "Max",
+          "text": "So?"
+        },
+        {
+          "id": "b008-v4",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Now walk."
+        },
+        {
+          "id": "b008-s1",
+          "at": 0,
+          "text": "[SFX: tiny fanfare toot]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b009",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b009-v1",
+          "speaker": "Narrator",
+          "text": "Walking is just your foot shoving the floor backwards."
+        },
+        {
+          "id": "b009-v2",
+          "speaker": "Zippy",
+          "text": "Max is moonwalking!"
+        },
+        {
+          "id": "b009-s1",
+          "at": 0,
+          "text": "[SFX: pop groove finger snap]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b010",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b010-v1",
+          "speaker": "Max",
+          "text": "My legs are leaving without me!"
+        },
+        {
+          "id": "b010-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Which one do you like more?"
+        },
+        {
+          "id": "b010-s1",
+          "at": 0,
+          "text": "[SFX: rubber stretch]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b010-s2",
+          "at": 30,
+          "text": "[SFX: tiny pop]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b011",
+      "frames": 480,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b011-v1",
+          "speaker": "Gizmo",
+          "text": "New rules! Solids can't grip solids. Air still works. Glue still works."
+        },
+        {
+          "id": "b011-v2",
+          "speaker": "Max",
+          "text": "So why are my shorts still on?"
+        },
+        {
+          "id": "b011-v3",
+          "speaker": "Gizmo",
+          "text": "Glue."
+        },
+        {
+          "id": "b011-s1",
+          "at": 0,
+          "text": "[SFX: card flick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b012",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b012-v1",
+          "speaker": "Max",
+          "text": "You glued my shorts? When?"
+        },
+        {
+          "id": "b012-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] You're a very deep sleeper."
+        },
+        {
+          "id": "b012-s1",
+          "at": 0,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b013",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b013-v1",
+          "speaker": "Max",
+          "text": "Fine. The sofa's right there. I'll grab it."
+        },
+        {
+          "id": "b013-v2",
+          "speaker": "Maya",
+          "text": "It's five metres away."
+        },
+        {
+          "id": "b013-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I have long arms."
+        },
+        {
+          "id": "b013-s1",
+          "at": 0,
+          "text": "[SFX: straining creak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b014",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b014-v1",
+          "speaker": "Narrator",
+          "text": "So he tried swimming."
+        },
+        {
+          "id": "b014-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Nice form."
+        },
+        {
+          "id": "b014-s1",
+          "at": 0,
+          "text": "[SFX: swimming splash]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b015",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b015-v1",
+          "speaker": "Zippy",
+          "text": "Blow harder!"
+        },
+        {
+          "id": "b015-v2",
+          "speaker": "Max",
+          "text": "I'm a jet engine!"
+        },
+        {
+          "id": "b015-v3",
+          "speaker": "Maya",
+          "text": "You're a hair dryer."
+        },
+        {
+          "id": "b015-s1",
+          "at": 0,
+          "text": "[SFX: long puff]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b016",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b016-v1",
+          "speaker": "Gizmo",
+          "text": "Allow me some sad music."
+        },
+        {
+          "id": "b016-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Nothing's coming out."
+        },
+        {
+          "id": "b016-v3",
+          "speaker": "Gizmo",
+          "text": "Of course! The bow can't grab the string!"
+        }
+      ]
+    },
+    {
+      "id": "b017",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b017-v1",
+          "speaker": "Zippy",
+          "text": "So no squeaks either?"
+        },
+        {
+          "id": "b017-v2",
+          "speaker": "Narrator",
+          "text": "No squeaks. No scrapes. Everything slides in silence."
+        },
+        {
+          "id": "b017-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I hate that."
+        }
+      ]
+    },
+    {
+      "id": "b018",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b018-v1",
+          "speaker": "Maya",
+          "text": "Max. The blanket's leaving."
+        },
+        {
+          "id": "b018-v2",
+          "speaker": "Max",
+          "text": "Leaving where?"
+        },
+        {
+          "id": "b018-v3",
+          "speaker": "Maya",
+          "text": "Into string."
+        },
+        {
+          "id": "b018-s1",
+          "at": 0,
+          "text": "[SFX: soft flump]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b019",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "smug",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b019-v1",
+          "speaker": "Maya",
+          "text": "Didn't you build that shelf?"
+        },
+        {
+          "id": "b019-v2",
+          "speaker": "Max",
+          "text": "One screw. Screws don't go anywhere."
+        },
+        {
+          "id": "b019-s1",
+          "at": 0,
+          "text": "[SFX: tiny metal tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b020",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "scary",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b020-v1",
+          "speaker": "Narrator",
+          "text": "A screw is a tiny ramp, wrapped around a stick."
+        },
+        {
+          "id": "b020-v2",
+          "speaker": "Narrator",
+          "text": "Guess what keeps things on a ramp."
+        },
+        {
+          "id": "b020-s1",
+          "at": 0,
+          "text": "[SFX: slow metal ticking]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b021",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b021-s1",
+          "at": 30,
+          "text": "[SFX: huge crash]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b022",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "scary",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b022-v1",
+          "speaker": "Max",
+          "text": "That was one shelf."
+        },
+        {
+          "id": "b022-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Max. How many screws are in this house?"
+        },
+        {
+          "id": "b022-v3",
+          "speaker": "Max",
+          "text": "Fewer."
+        },
+        {
+          "id": "b022-s1",
+          "at": 0,
+          "text": "[SFX: distant tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b023",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b023-v1",
+          "speaker": "Gizmo",
+          "text": "Good news! Walls are heavy. Heavy things stay put."
+        },
+        {
+          "id": "b023-v2",
+          "speaker": "Gizmo",
+          "text": "Bad news. That lamp isn't a wall."
+        },
+        {
+          "id": "b023-s1",
+          "at": 0,
+          "text": "[SFX: lamp creak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b024",
+      "frames": 480,
+      "tailFrames": 0,
+      "mood": "sneaky",
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b024-v1",
+          "speaker": "Narrator",
+          "text": "So Max can't walk, can't swim, and the house is getting undressed."
+        },
+        {
+          "id": "b024-v2",
+          "speaker": "Narrator",
+          "text": "And the answer's been behind Max the whole time."
+        },
+        {
+          "id": "b024-s1",
+          "at": 0,
+          "text": "[SFX: low hum]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b025",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b025-v1",
+          "speaker": "Max",
+          "text": "What do I own? Shirt. Cap. Sandwich."
+        },
+        {
+          "id": "b025-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Throw the sandwich."
+        },
+        {
+          "id": "b025-v3",
+          "speaker": "Max",
+          "text": "That's my breakfast!"
+        },
+        {
+          "id": "b025-s1",
+          "at": 0,
+          "text": "[SFX: stomach rumble]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b026",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "triumphant",
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b026-v1",
+          "speaker": "Narrator",
+          "text": "Throw something left, and you go right. Always."
+        },
+        {
+          "id": "b026-v2",
+          "speaker": "Max",
+          "text": "Goodbye, beautiful."
+        },
+        {
+          "id": "b026-s1",
+          "at": 0,
+          "text": "[SFX: whoosh]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b027",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b027-v1",
+          "speaker": "Max",
+          "text": "Am I moving?"
+        },
+        {
+          "id": "b027-v2",
+          "speaker": "Maya",
+          "text": "Two centimetres a second."
+        },
+        {
+          "id": "b027-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] So fast."
+        },
+        {
+          "id": "b027-s1",
+          "at": 0,
+          "text": "[SFX: one cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b028",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b028-v1",
+          "speaker": "Narrator",
+          "text": "Light sandwich, thrown fast. Heavy Max, moving slow. Same push, both ways."
+        },
+        {
+          "id": "b028-s1",
+          "at": 0,
+          "text": "[SFX: small tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b029",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "panic",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b029-v1",
+          "speaker": "Max",
+          "text": "When do I reach the sofa?"
+        },
+        {
+          "id": "b029-v2",
+          "speaker": "Maya",
+          "text": "In about four minutes."
+        },
+        {
+          "id": "b029-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] The lamp says no."
+        },
+        {
+          "id": "b029-s1",
+          "at": 0,
+          "text": "[SFX: metal tick]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b029-s2",
+          "at": 30,
+          "text": "[SFX: metal tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b030",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b030-v1",
+          "speaker": "Zippy",
+          "text": "Behind you!"
+        },
+        {
+          "id": "b030-v2",
+          "speaker": "Max",
+          "text": "What?"
+        },
+        {
+          "id": "b030-v3",
+          "speaker": "Zippy",
+          "text": "[TIGHT CUT: 0.05s] BEHIND YOU!"
+        },
+        {
+          "id": "b030-v4",
+          "speaker": "Max",
+          "text": "Oh. Hello."
+        },
+        {
+          "id": "b030-s1",
+          "at": 0,
+          "text": "[SFX: magic shimmer]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b031",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b031-v1",
+          "speaker": "Maya",
+          "text": "You can't grip it. Hook it."
+        },
+        {
+          "id": "b031-v2",
+          "speaker": "Max",
+          "text": "My hands are useless?"
+        },
+        {
+          "id": "b031-v3",
+          "speaker": "Maya",
+          "text": "Hands hook. Fingers don't grip."
+        },
+        {
+          "id": "b031-s1",
+          "at": 0,
+          "text": "[SFX: soft slip]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b031-s2",
+          "at": 30,
+          "text": "[SFX: wooden knock]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b032",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b032-v1",
+          "speaker": "Max",
+          "text": "This weighs more than my future."
+        },
+        {
+          "id": "b032-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] That's Brenda."
+        },
+        {
+          "id": "b032-s1",
+          "at": 0,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b033",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b033-s1",
+          "at": 18,
+          "text": "[SFX: huge glass smash]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b034",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b034-v1",
+          "speaker": "Narrator",
+          "text": "Fifty kilos one way. Seventy the other. The push is equal. The speeds aren't."
+        },
+        {
+          "id": "b034-s1",
+          "at": 0,
+          "text": "[SFX: small tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b035",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "triumphant",
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b035-v1",
+          "speaker": "Max",
+          "text": "One metre a second! I'm a rocket!"
+        },
+        {
+          "id": "b035-v2",
+          "speaker": "Maya",
+          "text": "That's a slow walk."
+        },
+        {
+          "id": "b035-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] A slow ROCKET."
+        },
+        {
+          "id": "b035-s1",
+          "at": 0,
+          "text": "[SFX: tiny brass hit]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b036",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "nerdy",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b036-v1",
+          "speaker": "Gizmo",
+          "text": "It IS a rocket! They throw gas. You threw Brenda."
+        },
+        {
+          "id": "b036-v2",
+          "speaker": "Tank",
+          "text": "Put her back."
+        },
+        {
+          "id": "b036-s1",
+          "at": 0,
+          "text": "[SFX: pen scribble]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b037",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b037-v1",
+          "speaker": "Max",
+          "text": "The door! Freedom!"
+        },
+        {
+          "id": "b037-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] It's round."
+        },
+        {
+          "id": "b037-s1",
+          "at": 0,
+          "text": "[SFX: soft bump]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b037-s2",
+          "at": 30,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b038",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b038-v1",
+          "speaker": "Narrator",
+          "text": "A round knob turns because your hand drags it."
+        },
+        {
+          "id": "b038-v2",
+          "speaker": "Max",
+          "text": "Come on, you shiny little meatball!"
+        },
+        {
+          "id": "b038-s1",
+          "at": 0,
+          "text": "[SFX: fast slipping]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b038-s2",
+          "at": 30,
+          "text": "[SFX: grunting]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b039",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "sneaky",
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b039-v1",
+          "speaker": "Zippy",
+          "text": "Use the window!"
+        },
+        {
+          "id": "b039-v2",
+          "speaker": "Max",
+          "text": "It's got a latch."
+        },
+        {
+          "id": "b039-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I've got a corner."
+        },
+        {
+          "id": "b039-s1",
+          "at": 0,
+          "text": "[SFX: low hum]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b040",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b040-v1",
+          "speaker": "Zippy",
+          "text": "Tank's gonna hit the corner!"
+        },
+        {
+          "id": "b040-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] NOOO!"
+        },
+        {
+          "id": "b040-s1",
+          "at": 0,
+          "text": "[SFX: crowd groan]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b041",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b041-v1",
+          "speaker": "Maya",
+          "text": "Back door. Lever handle."
+        },
+        {
+          "id": "b041-v2",
+          "speaker": "Max",
+          "text": "Why's that different?"
+        },
+        {
+          "id": "b041-v3",
+          "speaker": "Maya",
+          "text": "You push it down. No grip needed."
+        },
+        {
+          "id": "b041-s1",
+          "at": 0,
+          "text": "[SFX: tablet beep]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b042",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "cheerful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b042-v1",
+          "speaker": "Narrator",
+          "text": "So he shoved the wall. Walls are very good at shoving back."
+        },
+        {
+          "id": "b042-s1",
+          "at": 0,
+          "text": "[SFX: wall thump]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b042-s2",
+          "at": 30,
+          "text": "[SFX: whoosh]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b043",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b043-v1",
+          "speaker": "Narrator",
+          "text": "Nails slid out. Chairs did the splits. Every knot in the house gave up."
+        },
+        {
+          "id": "b043-s1",
+          "at": 0,
+          "text": "[SFX: wood clatter]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b043-s2",
+          "at": 30,
+          "text": "[SFX: picture frame drop]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b043-s3",
+          "at": 60,
+          "text": "[SFX: fabric flop]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b044",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "scary",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b044-v1",
+          "speaker": "Max",
+          "text": "Who turned the lights off?"
+        },
+        {
+          "id": "b044-v2",
+          "speaker": "Gizmo",
+          "text": "The bulb unscrewed itself."
+        },
+        {
+          "id": "b044-s1",
+          "at": 0,
+          "text": "[SFX: light bulb pop]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b045",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b045-v1",
+          "speaker": "Narrator",
+          "text": "Then, in the dark, four hundred screws started turning."
+        },
+        {
+          "id": "b045-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Maya?"
+        },
+        {
+          "id": "b045-v3",
+          "speaker": "Maya",
+          "text": "Run."
+        },
+        {
+          "id": "b045-v4",
+          "speaker": "Max",
+          "text": "HOW?"
+        },
+        {
+          "id": "b045-s1",
+          "at": 0,
+          "text": "[SFX: hundreds of tiny metal ticks]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b046",
+      "frames": 300,
+      "tailFrames": 0,
+      "mood": "chase",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b046-v1",
+          "speaker": "Max",
+          "text": "Shove! Wall! Shove! Wall!"
+        },
+        {
+          "id": "b046-s1",
+          "at": 0,
+          "text": "[SFX: wall thump]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b046-s2",
+          "at": 30,
+          "text": "[SFX: wood crash]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b047",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "cheerful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b047-v1",
+          "speaker": "Max",
+          "text": "We made it. Nothing out here has screws."
+        },
+        {
+          "id": "b047-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] MAAAX!"
+        },
+        {
+          "id": "b047-s1",
+          "at": 0,
+          "text": "[SFX: birds]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b047-s2",
+          "at": 30,
+          "text": "[SFX: distant shout]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b048",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b048-v1",
+          "speaker": "Narrator",
+          "text": "You think the house was bad? Outside, everything had brakes."
+        },
+        {
+          "id": "b048-v2",
+          "speaker": "Narrator",
+          "text": "[PAUSE: 0.8s] Had."
+        },
+        {
+          "id": "b048-s1",
+          "at": 0,
+          "text": "[SFX: wind]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b049",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b049-v1",
+          "speaker": "Bolt",
+          "text": "Forty-one cars! All speeding! No drivers!"
+        },
+        {
+          "id": "b049-v2",
+          "speaker": "Max",
+          "text": "Who gets the ticket?"
+        },
+        {
+          "id": "b049-v3",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] The hill."
+        },
+        {
+          "id": "b049-s1",
+          "at": 0,
+          "text": "[SFX: whistle blow]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b050",
+      "frames": 180,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b050-s1",
+          "at": 12,
+          "text": "[SFX: huge tyre screech]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b051",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b051-v1",
+          "speaker": "Max",
+          "text": "What was THAT?"
+        },
+        {
+          "id": "b051-v2",
+          "speaker": "Gizmo",
+          "text": "A hiccup! Always at halfway."
+        },
+        {
+          "id": "b051-v3",
+          "speaker": "Maya",
+          "text": "Will it do it again?"
+        },
+        {
+          "id": "b051-v4",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Define again."
+        },
+        {
+          "id": "b051-s1",
+          "at": 0,
+          "text": "[SFX: small electric burp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b052",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b052-v1",
+          "speaker": "Narrator",
+          "text": "The van stopped. The ice cream didn't."
+        },
+        {
+          "id": "b052-v2",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] Vanilla."
+        },
+        {
+          "id": "b052-v3",
+          "speaker": "Tank",
+          "text": "Bit of chocolate."
+        },
+        {
+          "id": "b052-s1",
+          "at": 0,
+          "text": "[SFX: wet splat]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b052-s2",
+          "at": 30,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b053",
+      "frames": 480,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b053-v1",
+          "speaker": "Gizmo",
+          "text": "When it comes back, your feet stop. The rest of you doesn't."
+        },
+        {
+          "id": "b053-v2",
+          "speaker": "Max",
+          "text": "So just don't be moving."
+        },
+        {
+          "id": "b053-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] You. Not moving."
+        },
+        {
+          "id": "b053-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b054",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b054-v1",
+          "speaker": "Zippy",
+          "text": "How fast does the hill make you?"
+        },
+        {
+          "id": "b054-v2",
+          "speaker": "Maya",
+          "text": "Fifty at the bottom. Fourteen seconds."
+        },
+        {
+          "id": "b054-s1",
+          "at": 0,
+          "text": "[SFX: tablet beep]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b055",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b055-v1",
+          "speaker": "Maya",
+          "text": "Hook the railing. Sit. Wait."
+        },
+        {
+          "id": "b055-v2",
+          "speaker": "Max",
+          "text": "That's the whole plan?"
+        },
+        {
+          "id": "b055-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I like it."
+        },
+        {
+          "id": "b055-s1",
+          "at": 0,
+          "text": "[SFX: metal clink]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b056",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b056-v1",
+          "speaker": "Narrator",
+          "text": "Max lasted eleven seconds."
+        },
+        {
+          "id": "b056-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] I'm bored."
+        },
+        {
+          "id": "b056-s1",
+          "at": 0,
+          "text": "[SFX: finger drumming]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b057",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b057-v1",
+          "speaker": "Zippy",
+          "text": "The sand's turning into a puddle!"
+        },
+        {
+          "id": "b057-v2",
+          "speaker": "Narrator",
+          "text": "A sand pile is just grains leaning on each other."
+        },
+        {
+          "id": "b057-s1",
+          "at": 0,
+          "text": "[SFX: soft sand hiss]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b058",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b058-v1",
+          "speaker": "Max",
+          "text": "Beach day! Wait, I'm sinking!"
+        },
+        {
+          "id": "b058-v2",
+          "speaker": "Maya",
+          "text": "Sand's heavier than you. You'll float."
+        },
+        {
+          "id": "b058-s1",
+          "at": 0,
+          "text": "[SFX: sand plop]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b058-s2",
+          "at": 30,
+          "text": "[SFX: rubber duck squeak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b059",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b059-v1",
+          "speaker": "Tank",
+          "text": "Found Brenda. She was in the hedge."
+        },
+        {
+          "id": "b059-v2",
+          "speaker": "Max",
+          "text": "How'd you even get there?"
+        },
+        {
+          "id": "b059-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] I asked nicely."
+        },
+        {
+          "id": "b059-s1",
+          "at": 0,
+          "text": "[SFX: leaves rustle]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b060",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "tempting",
+      "music_track": "heist_sneak",
+      "cues": [
+        {
+          "id": "b060-v1",
+          "speaker": "Zippy",
+          "text": "Bet you can't ride the garage ramp."
+        },
+        {
+          "id": "b060-v2",
+          "speaker": "Maya",
+          "text": "Max, no."
+        },
+        {
+          "id": "b060-v3",
+          "speaker": "Max",
+          "text": "How tall is it?"
+        },
+        {
+          "id": "b060-s1",
+          "at": 0,
+          "text": "[SFX: sly whistle]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b061",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b061-v1",
+          "speaker": "Narrator",
+          "text": "Going up needs friction. Going down never does."
+        },
+        {
+          "id": "b061-s1",
+          "at": 0,
+          "text": "[SFX: three soft bumps]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b062",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "cheerful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b062-v1",
+          "speaker": "Zippy",
+          "text": "Use the ladder! Hook the rungs!"
+        },
+        {
+          "id": "b062-v2",
+          "speaker": "Max",
+          "text": "I'm a genius."
+        },
+        {
+          "id": "b062-v3",
+          "speaker": "Maya",
+          "text": "You're a coat hanger."
+        },
+        {
+          "id": "b062-s1",
+          "at": 0,
+          "text": "[SFX: metal clank]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b063",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "b063-v1",
+          "speaker": "Max",
+          "text": "It's just two metres."
+        },
+        {
+          "id": "b063-v2",
+          "speaker": "Narrator",
+          "text": "Two metres is plenty. Steep or gentle, same top speed."
+        },
+        {
+          "id": "b063-s1",
+          "at": 0,
+          "text": "[SFX: small tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b064",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b064-v1",
+          "speaker": "Gizmo",
+          "text": "Three and a half minutes left!"
+        },
+        {
+          "id": "b064-v2",
+          "speaker": "Max",
+          "text": "Loads of time."
+        },
+        {
+          "id": "b064-v3",
+          "speaker": "Narrator",
+          "text": "[PAUSE: 0.8s] It was not."
+        },
+        {
+          "id": "b064-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b065",
+      "frames": 300,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b065-s1",
+          "at": 0,
+          "text": "[SFX: wind rush]",
+          "seconds": 1.5
+        },
+        {
+          "id": "b065-s2",
+          "at": 30,
+          "text": "[SFX: big leafy crunch]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b066",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "cheerful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b066-v1",
+          "speaker": "Max",
+          "text": "I didn't even have to do anything!"
+        },
+        {
+          "id": "b066-v2",
+          "speaker": "Narrator",
+          "text": "Nothing slows you down but air."
+        },
+        {
+          "id": "b066-v3",
+          "speaker": "Zippy",
+          "text": "AGAIN!"
+        },
+        {
+          "id": "b066-s1",
+          "at": 0,
+          "text": "[SFX: leaf pop]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b067",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b067-v1",
+          "speaker": "Max",
+          "text": "Nailed it."
+        },
+        {
+          "id": "b067-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] The hedge stopped you."
+        },
+        {
+          "id": "b067-v3",
+          "speaker": "Max",
+          "text": "We're a team."
+        },
+        {
+          "id": "b067-s1",
+          "at": 0,
+          "text": "[SFX: branch snap]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b068",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b068-v1",
+          "speaker": "Narrator",
+          "text": "Second ride. Less hedge."
+        },
+        {
+          "id": "b068-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] That was a nice hedge."
+        },
+        {
+          "id": "b068-s1",
+          "at": 0,
+          "text": "[SFX: leafy crunch]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b069",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b069-v1",
+          "speaker": "Bolt",
+          "text": "That's reckless sliding!"
+        },
+        {
+          "id": "b069-v2",
+          "speaker": "Max",
+          "text": "Catch me, then!"
+        },
+        {
+          "id": "b069-v3",
+          "speaker": "Bolt",
+          "text": "[PAUSE: 0.8s] I've let go of the post."
+        },
+        {
+          "id": "b069-s1",
+          "at": 0,
+          "text": "[SFX: whistle blow]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b070",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b070-v1",
+          "speaker": "Bolt",
+          "text": "I'm arresting ALL of you!"
+        },
+        {
+          "id": "b070-s1",
+          "at": 0,
+          "text": "[SFX: fading whistle]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b071",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b071-v1",
+          "speaker": "Narrator",
+          "text": "Bolt got lucky. He hit the mattress truck."
+        },
+        {
+          "id": "b071-v2",
+          "speaker": "Narrator",
+          "text": "Max was about to learn what unlucky looks like."
+        },
+        {
+          "id": "b071-s1",
+          "at": 0,
+          "text": "[SFX: soft mattress flump]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b072",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b072-v1",
+          "speaker": "Maya",
+          "text": "Two and a half minutes. Get down. Please."
+        },
+        {
+          "id": "b072-v2",
+          "speaker": "Max",
+          "text": "One more."
+        },
+        {
+          "id": "b072-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] That's what he said last time."
+        },
+        {
+          "id": "b072-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b073",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "doom",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b073-v1",
+          "speaker": "Zippy",
+          "text": "There's no hedge left!"
+        },
+        {
+          "id": "b073-v2",
+          "speaker": "Max",
+          "text": "Then I'll go further!"
+        },
+        {
+          "id": "b073-v3",
+          "speaker": "Maya",
+          "text": "Max. What's at the end of the street?"
+        },
+        {
+          "id": "b073-s1",
+          "at": 0,
+          "text": "[SFX: low rumble]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b074",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b074-v1",
+          "speaker": "Max",
+          "text": "The hill's miles away."
+        },
+        {
+          "id": "b074-v2",
+          "speaker": "Maya",
+          "text": "It's a hundred metres."
+        },
+        {
+          "id": "b074-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Tiny miles."
+        },
+        {
+          "id": "b074-s1",
+          "at": 0,
+          "text": "[SFX: cricket chirp]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b075",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "sneaky",
+      "music_track": "heist_sneak",
+      "stinger": "record_scratch",
+      "cues": [
+        {
+          "id": "b075-v1",
+          "speaker": "Gizmo",
+          "text": "Small thing! It hiccups again."
+        },
+        {
+          "id": "b075-v2",
+          "speaker": "Maya",
+          "text": "When?"
+        },
+        {
+          "id": "b075-v3",
+          "speaker": "Gizmo",
+          "text": "The label's in German."
+        },
+        {
+          "id": "b075-s1",
+          "at": 0,
+          "text": "[SFX: record scratch]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b076",
+      "frames": 420,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b076-v1",
+          "speaker": "Narrator",
+          "text": "The ladder gave Max time to think."
+        },
+        {
+          "id": "b076-v2",
+          "speaker": "Narrator",
+          "text": "[PAUSE: 0.8s] Max didn't use it."
+        },
+        {
+          "id": "b076-s1",
+          "at": 0,
+          "text": "[SFX: metal clank]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b076-s2",
+          "at": 30,
+          "text": "[SFX: humming]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b077",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "triumphant",
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b077-v1",
+          "speaker": "Max",
+          "text": "For science!"
+        },
+        {
+          "id": "b077-v2",
+          "speaker": "Maya",
+          "text": "MAX, NO!"
+        },
+        {
+          "id": "b077-v3",
+          "speaker": "Max",
+          "text": "Max, yes."
+        },
+        {
+          "id": "b077-s1",
+          "at": 0,
+          "text": "[SFX: wind]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b078",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b078-v1",
+          "speaker": "Zippy",
+          "text": "Three! Two!"
+        },
+        {
+          "id": "b078-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] ONE!"
+        },
+        {
+          "id": "b078-s1",
+          "at": 0,
+          "text": "[SFX: pan clang]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b079",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b079-v1",
+          "speaker": "Max",
+          "text": "Actually, maybe I should"
+        },
+        {
+          "id": "b079-s1",
+          "at": 0,
+          "text": "[SFX: tiny slip]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b079-s2",
+          "at": 30,
+          "text": "[SFX: stomach drop]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b080",
+      "frames": 180,
+      "tailFrames": 0,
+      "mood": "panic",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b080-s1",
+          "at": 0,
+          "text": "[SFX: wind rush]",
+          "seconds": 1.5
+        },
+        {
+          "id": "b080-s2",
+          "at": 30,
+          "text": "[SFX: tiny twig snap]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b081",
+      "frames": 240,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b081-s1",
+          "at": 12,
+          "text": "[SFX: huge fabric screech]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b082",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b082-v1",
+          "speaker": "Max",
+          "text": "My shorts! They're toast!"
+        },
+        {
+          "id": "b082-v2",
+          "speaker": "Narrator",
+          "text": "One point four kilojoules. All of it into his shorts."
+        },
+        {
+          "id": "b082-s1",
+          "at": 0,
+          "text": "[SFX: sizzle]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b082-s2",
+          "at": 30,
+          "text": "[SFX: frantic patting]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b083",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b083-v1",
+          "speaker": "Max",
+          "text": "It's fine. I stopped."
+        },
+        {
+          "id": "b083-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.8s] Look down."
+        }
+      ]
+    },
+    {
+      "id": "b084",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "doom",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b084-v1",
+          "speaker": "Narrator",
+          "text": "Seventy-five metres of street. Then the hill. Then friction, at thirty an hour."
+        },
+        {
+          "id": "b084-s1",
+          "at": 0,
+          "text": "[SFX: pencil line]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b085",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "chase",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b085-v1",
+          "speaker": "Max",
+          "text": "Somebody stop me!"
+        },
+        {
+          "id": "b085-v2",
+          "speaker": "Zippy",
+          "text": "But you're so slow!"
+        },
+        {
+          "id": "b085-v3",
+          "speaker": "Max",
+          "text": "I KNOW!"
+        },
+        {
+          "id": "b085-s1",
+          "at": 0,
+          "text": "[SFX: drum hit]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b086",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b086-v1",
+          "speaker": "Max",
+          "text": "Almost!"
+        },
+        {
+          "id": "b086-v2",
+          "speaker": "Narrator",
+          "text": "Two centimetres short."
+        },
+        {
+          "id": "b086-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] The sandwich would've covered that!"
+        },
+        {
+          "id": "b086-s1",
+          "at": 0,
+          "text": "[SFX: tiny swish]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b087",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "panic",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b087-v1",
+          "speaker": "Max",
+          "text": "I'll throw my cap!"
+        },
+        {
+          "id": "b087-v2",
+          "speaker": "Maya",
+          "text": "It weighs a hundred grams!"
+        },
+        {
+          "id": "b087-v3",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] It's a heavy cap!"
+        },
+        {
+          "id": "b087-s1",
+          "at": 0,
+          "text": "[SFX: small whoosh]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b088",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b088-v1",
+          "speaker": "Narrator",
+          "text": "A leaf overtook him."
+        },
+        {
+          "id": "b088-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Don't you dare feel sorry for me."
+        },
+        {
+          "id": "b088-s1",
+          "at": 0,
+          "text": "[SFX: gentle breeze]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b089",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "panic",
+      "music_track": "danger_panic",
+      "cues": [
+        {
+          "id": "b089-v1",
+          "speaker": "Gizmo",
+          "text": "Fifty seconds!"
+        },
+        {
+          "id": "b089-v2",
+          "speaker": "Max",
+          "text": "How far's the hill?"
+        },
+        {
+          "id": "b089-v3",
+          "speaker": "Maya",
+          "text": "Thirty-two metres."
+        },
+        {
+          "id": "b089-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b090",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "doom",
+      "music_track": "dark_horror",
+      "cues": [
+        {
+          "id": "b090-v1",
+          "speaker": "Narrator",
+          "text": "At this speed, he reaches the edge with twenty seconds left."
+        },
+        {
+          "id": "b090-v2",
+          "speaker": "Narrator",
+          "text": "Then the hill does the rest."
+        },
+        {
+          "id": "b090-s1",
+          "at": 0,
+          "text": "[SFX: deep heartbeat]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b091",
+      "frames": 420,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b091-v1",
+          "speaker": "Max",
+          "text": "TANK! Grab me!"
+        },
+        {
+          "id": "b091-v2",
+          "speaker": "Tank",
+          "text": "With what?"
+        },
+        {
+          "id": "b091-v3",
+          "speaker": "Max",
+          "text": "Then give me something heavy!"
+        },
+        {
+          "id": "b091-v4",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] Hm."
+        },
+        {
+          "id": "b091-s1",
+          "at": 0,
+          "text": "[SFX: low hum]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b092",
+      "frames": 300,
+      "tailFrames": 0,
+      "mood": "triumphant",
+      "music_track": "epic_payoff",
+      "cues": [
+        {
+          "id": "b092-v1",
+          "speaker": "Tank",
+          "text": "Be nice to her."
+        },
+        {
+          "id": "b092-s1",
+          "at": 0,
+          "text": "[SFX: metal clink]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b093",
+      "frames": 360,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b093-v1",
+          "speaker": "Maya",
+          "text": "Which way do you throw?"
+        },
+        {
+          "id": "b093-v2",
+          "speaker": "Max",
+          "text": "I always go the other way. So, at the hill!"
+        },
+        {
+          "id": "b093-s1",
+          "at": 0,
+          "text": "[SFX: deep swing whoosh]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b094",
+      "frames": 180,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b094-s1",
+          "at": 24,
+          "text": "[SFX: huge deep boom]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b095",
+      "frames": 420,
+      "tailFrames": 0,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b095-v1",
+          "speaker": "Max",
+          "text": "I'm not moving."
+        },
+        {
+          "id": "b095-v2",
+          "speaker": "Maya",
+          "text": "Nobody touch him."
+        },
+        {
+          "id": "b095-v3",
+          "speaker": "Tank",
+          "text": "Goodbye, Brenda."
+        },
+        {
+          "id": "b095-s1",
+          "at": 0,
+          "text": "[SFX: soft wind]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b096",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b096-v1",
+          "speaker": "Bolt",
+          "text": "Finally. Everything's calm."
+        },
+        {
+          "id": "b096-s1",
+          "at": 0,
+          "text": "[SFX: birds]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b096-s2",
+          "at": 30,
+          "text": "[SFX: speed gun beep]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b097",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b097-v1",
+          "speaker": "Gizmo",
+          "text": "Three. Two. One."
+        },
+        {
+          "id": "b097-s1",
+          "at": 0,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b097-s2",
+          "at": 30,
+          "text": "[SFX: clock tick]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b098",
+      "frames": 240,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b098-s1",
+          "at": 12,
+          "text": "[SFX: huge metal grind]",
+          "seconds": 1.5
+        },
+        {
+          "id": "b098-s2",
+          "at": 42,
+          "text": "[SFX: tiny tink]",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "b099",
+      "frames": 360,
+      "tailFrames": 0,
+      "mood": "cheerful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "b099-v1",
+          "speaker": "Bolt",
+          "text": "Fifty in a thirty."
+        },
+        {
+          "id": "b099-v2",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] She gets that from me."
+        },
+        {
+          "id": "b099-s1",
+          "at": 0,
+          "text": "[SFX: ticket rip]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b099-s2",
+          "at": 30,
+          "text": "[SFX: paper slap]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b100",
+      "frames": 300,
+      "tailFrames": 0,
+      "cues": [
+        {
+          "id": "b100-v1",
+          "speaker": "Max",
+          "text": "Floor! Beautiful, grippy floor!"
+        },
+        {
+          "id": "b100-v2",
+          "speaker": "Max",
+          "text": "See? Everything's back to normal."
+        },
+        {
+          "id": "b100-s1",
+          "at": 0,
+          "text": "[SFX: footsteps]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b100-s2",
+          "at": 30,
+          "text": "[SFX: sneaker squeak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "b101",
+      "frames": 360,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "b101-v1",
+          "speaker": "Max",
+          "text": "Screws don't go anywhere."
+        },
+        {
+          "id": "b101-v2",
+          "speaker": "Max",
+          "text": "[PAUSE: 0.8s] Where's this one from?"
+        },
+        {
+          "id": "b101-v3",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] The house."
+        },
+        {
+          "id": "b101-s1",
+          "at": 0,
+          "text": "[SFX: tiny metal roll]",
+          "seconds": 1.5,
+          "under": true
+        },
+        {
+          "id": "b101-s2",
+          "at": 30,
+          "text": "[SFX: one long wooden creak]",
+          "seconds": 1.5,
+          "under": true
+        }
+      ]
+    }
+  ]
+}

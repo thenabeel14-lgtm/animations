@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Friction storyboard</title>
+<meta name="claude:search" content="A full storyboard for a ten minute animated video about friction disappearing. Play the panels in real time with captions and a countdown, jump between story loops, or read all 101 beats with dialogue, camera, action and sound. Also known as an animatic, shot list or beat sheet. Paper, ink and teal cartoon look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f5ef,#17191f);--ink:light-dark(#17171a,#f3f0e6);--soft:light-dark(#55565c,#b5b4ad);--line:light-dark(#d5d0c1,#383b44);--a:light-dark(#0b7a75,#4fc4bc);--b:light-dark(#c01c33,#ff7385);--stage:#0b5f5b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,50px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:21px}
+p{margin:0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+.stage{background:var(--stage);color:#fff}
+.stage p{margin-top:8px;color:#dcefed}
+.play{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:20px;max-width:1080px}
+.play img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px 14px 0 0;background:#dedbd0}
+#cap{background:#17171a;min-height:92px;padding:12px 18px;display:grid;align-content:center;text-align:center;font:700 clamp(17px,2.2vw,23px)/1.3 "Baloo 2",sans-serif}
+#cap small{display:block;font:400 14px/1.4 "Nunito Sans",sans-serif;color:#c6c7cc}
+.bar{background:#17171a;border-radius:0 0 14px 14px;padding:8px 14px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:700 16px "Nunito Sans",sans-serif;min-height:44px;min-width:44px;padding:0 16px;border:2px solid #fff;border-radius:10px;background:transparent;color:#fff;cursor:pointer}
+#go{background:#fff;color:#17171a;min-width:92px}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+input[type=range]{flex:1 1 100%;height:44px;margin:0;accent-color:#4fc4bc}
+#now{margin-left:auto;font-variant-numeric:tabular-nums}
+.loops{margin-top:22px;max-width:1080px;display:grid;gap:4px}
+.loops button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:4px 14px;align-items:center;min-height:44px}
+.loops button:focus-visible{outline:3px solid #ffb703}
+.loops i{position:relative;height:16px;background:#0a4b48;border-radius:8px;display:block}
+.loops b{position:absolute;inset-block:0;background:#fff;border-radius:8px}.loops button:first-child b{background:#ffb3bd}
+.loops u{position:absolute;inset-block:-3px;width:3px;background:#ffb703;left:0}
+nav{display:flex;gap:8px;overflow-x:auto;margin-top:18px}
+nav a{flex:none;display:grid;place-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:700}
+.act{margin-top:44px}.act>p{color:var(--soft);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px 22px;margin-top:18px}
+.beat button{all:unset;display:block;width:100%;cursor:pointer;border-radius:10px;overflow:hidden;border:2px solid var(--ink)}
+.beat button:focus-visible{outline:3px solid var(--b)}
+.beat img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.beat.on button{border-color:var(--b);box-shadow:0 0 0 2px var(--b)}
+.beat time{font:800 18px "Baloo 2",sans-serif;font-variant-numeric:tabular-nums}
+.beat .m{font-weight:700;color:var(--a);font-size:15px}
+.beat .say{margin:6px 0}.beat .d{font-size:15px;color:var(--soft)}
+.beat p+p{margin-top:4px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;margin-top:18px}
+.three p{margin-top:6px}.pick{color:var(--a);font-weight:700}
+.scroll{overflow-x:auto;margin-top:16px}table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rule{border-top:2px solid var(--ink)}
+a{color:var(--a)}ul{margin:8px 0 0;padding-left:20px}
+@media(max-width:600px){table{font-size:14px}.loops button{grid-template-columns:minmax(0,1fr);padding-block:4px}#now{flex:1 1 100%;margin:0}}
+</style></head><body>
+<header class="band stage"><div class="in">
+<h1>What if friction suddenly disappeared for 10 minutes?</h1>
+<p>Friction goes off at 0:03 and comes back at 10:03. The clock on screen is the video's own clock. Max has to be standing still when it hits zero.</p>
+<section class="play" id="player" aria-label="Storyboard player">
+<img id="pic" src="panels/001.webp" alt="" width="1280" height="720">
+<div id="cap"></div>
+<div class="bar"><input type="range" id="seek" min="0" max="623.9" step="0.1" value="0" aria-label="Position in the video">
+<button id="go">Play</button><button id="prev" aria-label="Previous beat">Back</button><button id="next" aria-label="Next beat">Next</button><button id="rate" aria-label="Playback speed">1x</button><span id="now"></span></div>
+</section>
+<p>Real timing, no sound yet. Tap a loop to jump to where it opens.</p>
+<div class="loops" id="loops"></div>
+</div></header>
+<main class="band"><div class="in">
+<h2>All 101 beats</h2>
+<nav id="nav" aria-label="Mini-stories"></nav>
+<div id="acts"></div>
+</div></main>
+<section class="band rule"><div class="in"><h2>Three ways to open it</h2><div class="three">
+<div><h3>The door</h3><p class="pick">Winner</p><p>Max sprints for the door. Zippy pulls the slider mid stride. His legs keep running, his speed never changes, and he sails right past it. "Then I'll brake!" "With what?"</p><p>It works on mute, and that last question is what the ending answers.</p></div>
+<div><h3>The lamppost</h3><p>Max glides down the street at walking speed, screaming. "Somebody stop me!" "But you're so slow!" "I KNOW!"</p><p>Funniest picture, but it needs the hill explained first. It's better at 8:45.</p></div>
+<div><h3>The smoking shorts</h3><p>Friction comes back for one second and Max grinds down the road on his own shorts. "Look down." "Why am I still moving?"</p><p>Biggest hit, but it gives away the second hiccup at 8:21.</p></div>
+</div></div></section>
+<section class="band rule"><div class="in"><h2>Set-ups that pay off</h2><div class="scroll"><table><thead><tr><th>Planted</th><th>What</th><th>Pays off</th></tr></thead><tbody id="plants"></tbody></table></div></div></section>
+<section class="band rule"><div class="in"><h2>The numbers on screen</h2><p>Two inputs are estimates: Max's drag area (0.6 m²) and how well shorts grip tarmac (0.5).</p><div class="scroll"><table><thead><tr><th>When</th><th>On screen</th><th>Where it comes from</th></tr></thead><tbody id="nums"></tbody></table></div>
+<p style="margin-top:16px">If Max doesn't throw Brenda, he goes over the edge with 19.7 seconds left and is doing about 31 km/h when friction comes back.</p></div></section>
+<section class="band rule"><div class="in"><h2>Still open</h2><ul><li>No voices, sound or music exist yet, and no shot has been animated.</li><li>Beats average 6.2 seconds. Our own rule wants a reset every 5, the storyteller skill asks for 4 to 8, so the skill wins here.</li><li>Max is off screen for 6 to 7 seconds in 13 beats. Those need a cutaway of him.</li><li>Nobody has watched it, so whether the jokes land is a guess.</li></ul></div></section>
+<script>{
+/*DATA*/
+const LOOPS=[["What if you're moving at zero?",14,603],["Can Max move at all?",35,197],["What's holding the house up?",123,283],["What did the hill do?",290,440],["Can he stop?",369,586]];
+const PLANTS=[["0:08","\"With what?\"","9:25, Max works it out himself"],["0:21","The kettlebell in the back of the shot","2:58, 3:17 and 9:32"],["1:45","\"Screws don't go anywhere\"","10:18, the last joke"],["2:32","The sandwich he throws away","8:51, two centimetres short"],["3:04","Hook, don't grip","4:05 lever, 6:22 ladder, 9:32 Brenda"],["3:21","The sum that gets him moving","9:43, the same sum stops him"],["5:06","\"Define again\"","8:21, the second hiccup"],["6:55","The hedge is his only brake","7:34, it's one twig"]];
+const NUMS=[["0:26","Max 0.0, Tank 1.05 m/s","70 kg at 3 m/s into 200 kg, bounce 0.35"],["2:38","Max 0.02 m/s","0.2 kg × 7 m/s ÷ 70 kg"],["3:21","50 × 1.4 = 70 × 1.0","Both sides are 70 kg m/s"],["5:28","14 s, 50 km/h","100 m at 10%, with air drag"],["5:48","Pile 1.2 m to 0.2 m","Frictionless grains still hold about 5.8° (<a href='https://arxiv.org/abs/0802.1502'>Peyneau and Roux</a>)"],["6:29","6.7 m/s","√(2 × 9.81 × 2.3 m)"],["8:21","6.5 to 1.6 m/s","One second of braking at half of g"],["8:25","1.4 kJ","The motion energy that went into his shorts"],["8:58","1.23 to 1.21 m/s","A 0.1 kg cap thrown at 10 m/s"],["9:32","1.0 to 0.58 m/s","70 ÷ 120 of the speed"],["9:43","Max 0.0, Brenda 1.4 m/s","120 × 0.57 ÷ 50"],["9:53","Brenda 50 km/h","She reaches the bottom at 9:58.8"]];
+const $=i=>document.getElementById(i),END=624,mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),src=i=>'panels/'+String(i+1).padStart(3,'0')+'.webp';
+const md=s=>s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const rows=r=>r.map(x=>'<tr>'+x.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
+$('plants').innerHTML=rows(PLANTS);$('nums').innerHTML=rows(NUMS);
+$('loops').innerHTML=LOOPS.map(([q,a,b])=>`<button data-t="${a}"><span>${q} ${mm(a)} to ${mm(b)}</span><i><b style="left:${a/END*100}%;width:${(b-a)/END*100}%"></b><u></u></i></button>`).join('');
+const short=t=>t.replace(/^Mini-Story \d: /,'');
+$('nav').innerHTML=ACTS.map(([s,t],i)=>`<a href="#story-${i+1}">${mm(s)} ${short(t)}</a>`).join('');
+$('acts').innerHTML=ACTS.map(([s,t],k)=>{const e=ACTS[k+1]?.[0]??END;return `<section class="act" id="story-${k+1}"><h2>${short(t)}</h2><p>${mm(s)} to ${mm(e)}</p><div class="grid">`+BEATS.map((b,i)=>b.t<s||b.t>=e?'':`<article class="beat" id="beat-${i+1}"><button data-t="${b.t}" aria-label="Play from ${mm(b.t)}"><img loading="lazy" src="${src(i)}" width="1280" height="720" alt="${b.a.replace(/\*\*/g,'').replace(/"/g,'&quot;')}"></button><p><time>${mm(b.t)}</time> <span class="m">${md(b.m.replace(/^\[\w\] /,''))}</span></p><div class="say">${b.l.length?b.l.map(l=>`<p><strong>${l[0]}:</strong> ${l[1]}</p>`).join(''):'<p>No words.</p>'}</div><p class="d">${md(b.a)}</p><p class="d"><strong>Camera:</strong> ${b.c}</p><p class="d"><strong>Sound:</strong> ${b.s}</p></article>`).join('')+'</div></section>'}).join('');
+/* line start times: 190 words a minute, 0.15s between lines, 0.8s before a marked punchline */
+for(const b of BEATS){let t=0;b.k=b.l.map((l,j)=>{t+=l[2]?.8:j?.15:0;const s=t;t+=l[1].split(/\s+/).length/190*60;return s})}
+let t=0,on=false,last=0,rate=1,cur=-1,line='';
+const at=x=>{let i=BEATS.length-1;while(i&&BEATS[i].t>x+1e-6)i--;return i};
+const draw=()=>{const i=at(t),b=BEATS[i];
+ if(i!==cur){document.querySelector('.beat.on')?.classList.remove('on');$('beat-'+(i+1)).classList.add('on');cur=i;$('pic').src=src(i);$('pic').alt=b.a.replace(/\*\*/g,'');for(const n of[1,2])if(i+n<BEATS.length)new Image().src=src(i+n)}
+ let j=b.k.length-1;while(j>=0&&b.k[j]>t-b.t+1e-6)j--;
+ const h=j<0?`<small>${b.a.replace(/\*\*/g,'')}</small>`:`<span><small>${b.l[j][0]}</small>${b.l[j][1]}</span>`;
+ if(h!==line)$('cap').innerHTML=line=h;
+ $('seek').value=t;$('seek').setAttribute('aria-valuetext',mm(t));$('now').textContent=`${mm(t)} of 10:24, beat ${i+1}`;
+ for(const u of document.querySelectorAll('.loops u'))u.style.left=t/END*100+'%'};
+const tick=n=>{if(!on)return;t=Math.min(END-.1,t+(n-last)/1000*rate);last=n;draw();t>=END-.1?play(false):requestAnimationFrame(tick)};
+const play=v=>{if(v&&t>=END-.2)t=0;on=v;$('go').textContent=v?'Pause':'Play';if(v)requestAnimationFrame(n=>{last=n;tick(n)})};
+const jump=x=>{t=Math.max(0,Math.min(END-.1,x));draw()};
+$('go').onclick=()=>play(!on);
+$('prev').onclick=()=>jump(BEATS[Math.max(0,t-BEATS[cur].t>1?cur:cur-1)].t);
+$('next').onclick=()=>jump(BEATS[Math.min(BEATS.length-1,cur+1)].t);
+$('rate').onclick=()=>{rate=rate===1?1.5:rate===1.5?2:1;$('rate').textContent=rate+'x'};
+$('seek').oninput=e=>jump(+e.target.value);
+$('loops').onclick=e=>{const b=e.target.closest('button');if(b)jump(+b.dataset.t)};
+$('acts').onclick=e=>{const b=e.target.closest('button');if(b){jump(+b.dataset.t);play(true);$('player').scrollIntoView({block:'start'})}};
+draw();
+}</script></body></html>

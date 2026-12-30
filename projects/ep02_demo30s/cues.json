@@ -1,0 +1,223 @@
+{
+  "fps": 60,
+  "gapFrames": 8,
+  "wpm": 190,
+  "scenes": [
+    {
+      "id": "run",
+      "frames": 60,
+      "tailFrames": 2,
+      "mood": "smug",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "run-v1",
+          "speaker": "Max",
+          "text": "Door in ten seconds. Watch a professional.",
+          "at": 8
+        },
+        {
+          "id": "run-steps",
+          "at": 0,
+          "text": "[SFX: running footsteps]",
+          "steps": "hero"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "frames": 60,
+      "tailFrames": 6,
+      "cues": [
+        {
+          "id": "off-v1",
+          "speaker": "Zippy",
+          "text": "Ooh. What's this one do?",
+          "at": 4
+        },
+        {
+          "id": "off-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Friction.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "off-clunk",
+          "at": 84,
+          "text": "[SFX: slider clunk]",
+          "seconds": 0.5,
+          "under": true,
+          "pan": 0.1
+        },
+        {
+          "id": "off-snap",
+          "at": 88,
+          "text": "[SFX: plastic snap]",
+          "seconds": 0.5,
+          "under": true,
+          "pan": 0.1
+        },
+        {
+          "id": "off-steps",
+          "at": 0,
+          "text": "[SFX: running footsteps]",
+          "steps": "hero",
+          "gainDb": -4
+        }
+      ]
+    },
+    {
+      "id": "glide",
+      "frames": 60,
+      "tailFrames": 8,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "glide-v1",
+          "speaker": "Max",
+          "text": "Why can't I stop?",
+          "at": 14
+        },
+        {
+          "id": "glide-v2",
+          "speaker": "Maya",
+          "text": "Because stopping needs friction."
+        },
+        {
+          "id": "glide-v3",
+          "speaker": "Max",
+          "text": "Then I'll brake!"
+        },
+        {
+          "id": "glide-v4",
+          "speaker": "Tank",
+          "text": "[PAUSE: 0.8s] With what?",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "glide-air",
+          "at": 0,
+          "text": "[SFX: soft air glide]",
+          "seconds": 2,
+          "under": true,
+          "gainDb": -4
+        },
+        {
+          "id": "glide-pass",
+          "at": 112,
+          "text": "[SFX: body swoosh by]",
+          "seconds": 0.7,
+          "under": true,
+          "pan": 0.2
+        },
+        {
+          "id": "glide-miss",
+          "at": 250,
+          "text": "[SFX: hand swipe miss]",
+          "seconds": 0.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "frames": 60,
+      "tailFrames": 4,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "rules-v1",
+          "text": "The slider snapped off. Friction comes back by itself in ten minutes.",
+          "at": 6
+        },
+        {
+          "id": "rules-v2",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] Whatever you do, don't be moving when it does."
+        },
+        {
+          "id": "rules-clock",
+          "at": 200,
+          "text": "[SFX: clock stamp]",
+          "seconds": 0.5,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "frames": 60,
+      "tailFrames": 6,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "ask-v1",
+          "speaker": "Max",
+          "text": "Why? What happens if I'm moving?",
+          "at": 10
+        },
+        {
+          "id": "ask-v2",
+          "speaker": "Gizmo",
+          "text": "[PAUSE: 0.8s] Oh look. Tank.",
+          "music_track": "SILENCE"
+        }
+      ]
+    },
+    {
+      "id": "bump",
+      "frames": 125,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "bump-hit",
+          "at": 50,
+          "text": "[SFX: belly bump]",
+          "seconds": 0.7
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "frames": 60,
+      "tailFrames": 4,
+      "mood": "playful",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "leave-v1",
+          "speaker": "Tank",
+          "text": "I'm leaving now, apparently.",
+          "at": 20
+        },
+        {
+          "id": "leave-v2",
+          "speaker": "Max",
+          "text": "Come back!"
+        },
+        {
+          "id": "leave-v3",
+          "speaker": "Tank",
+          "text": "I can't. That's the whole thing."
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "frames": 90,
+      "tailFrames": 0,
+      "music_track": "SILENCE",
+      "cues": [
+        {
+          "id": "end-cricket",
+          "at": 18,
+          "text": "[SFX: cricket chirp]"
+        }
+      ]
+    }
+  ]
+}

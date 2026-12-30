@@ -8,6 +8,26 @@
     "ambience"
   ],
   "sounds": {
+    "body_swoosh_by": {
+      "file": "assets/sfx/whooshes/body_swoosh_by.mp3",
+      "category": "whooshes",
+      "tags": [
+        "body swoosh by",
+        "soft whoosh"
+      ],
+      "ms": 731,
+      "prompt": "a person sliding quickly past the microphone, one soft airy swoosh passing by, medium size, dry room, no footsteps, no music"
+    },
+    "clock_stamp": {
+      "file": "assets/sfx/ui_money/clock_stamp.mp3",
+      "category": "ui_money",
+      "tags": [
+        "clock stamp",
+        "rubber stamp"
+      ],
+      "ms": 522,
+      "prompt": "heavy office rubber stamp hitting a desk with a tiny bell tick inside, one short thunk, medium size, dry room, no music, no echo"
+    },
     "cricket_chirp": {
       "file": "assets/sfx/comedy/cricket_chirp.mp3",
       "category": "comedy",
@@ -29,6 +49,16 @@
       "ms": 522,
       "prompt": "single running footstep, rubber sneaker sole on concrete, one short tap with a tiny scuff, close, dry room, only one step, no music, no echo"
     },
+    "plastic_snap": {
+      "file": "assets/sfx/impacts/plastic_snap.mp3",
+      "category": "impacts",
+      "tags": [
+        "plastic snap",
+        "knob snaps off"
+      ],
+      "ms": 522,
+      "prompt": "hard plastic knob snapping off, one short sharp crack, small, dry room, close mic, no music, no echo"
+    },
     "room_tone_indoor": {
       "file": "assets/sfx/ambience/room_tone_indoor.mp3",
       "category": "ambience",
@@ -38,6 +68,27 @@
       ],
       "ms": 10031,
       "prompt": "quiet indoor room tone, soft steady air and a very faint low hum, completely even from start to end, no music, no voices, no clicks, no events"
+    },
+    "slider_clunk": {
+      "file": "assets/sfx/ui_money/slider_clunk.mp3",
+      "category": "ui_money",
+      "tags": [
+        "slider clunk",
+        "switch clunk"
+      ],
+      "ms": 522,
+      "prompt": "chunky plastic slider on a machine slammed to its end stop, one solid mechanical clunk, medium size, dry room, close mic, no music, no echo"
+    },
+    "soft_air_glide": {
+      "file": "assets/sfx/ambience/soft_air_glide.mp3",
+      "category": "ambience",
+      "tags": [
+        "soft air glide",
+        "tiny breeze",
+        "gentle breeze"
+      ],
+      "ms": 2038,
+      "prompt": "soft quiet air rushing past a body gliding slowly indoors, smooth gentle whoosh, no footsteps, no music, no echo"
     }
   }
 }
