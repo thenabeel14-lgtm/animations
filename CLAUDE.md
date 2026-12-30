@@ -46,9 +46,25 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 
 ## what exists right now
 
-- `renderer/`: remotion 4, react, matter-js, katex. one 4s test scene, `StickmanPhysics`
-- the scene is older than these rules and **breaks several**: plain lines, no shadow, no camera, gravity of about 5.9 m/s². don't copy it as a style example. `simulate.ts` is the right pattern for deterministic physics
-- not built yet: camera rig, ik, face, tapered limbs, particles, force arrows, audio. if a shot needs one, build it or say it's missing. don't fake it quietly
+**the engine, `renderer/src/engine/`.** use it, don't rebuild it.
+
+| file | gives you |
+|---|---|
+| `DeterministicPhysicsWorld.ts` | bodies, ramps, pendulums, throws, drag, exact friction, forces in newtons, contact events. `snapshot(frame)` works in any order |
+| `rigPose.ts` + `StudioCharacterRig.tsx` | poses, ik, planted feet, faces. svg rig by default, rive if a `.riv` is in `assets/rigs/` |
+| `cameraTrack.ts` + `VirtualCamera2D.tsx` | follow, zoom, tilt, shake, `findSlot` for text that never covers the action |
+| `ParallaxStage25D.tsx` | 4 layers, floor, boxes, blur on the layers behind and in front in a close-up |
+| `particles.ts` + `EnvironmentFXLayer.tsx` | shadows, dust, sparks, rings, wind |
+| `VectorAndFormulaHUD.tsx` | live arrows, dotted paths, equations |
+| `StudioPostProcessing.tsx` | motion blur, grain, vignette |
+| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.built.json`, ducks music |
+| `theme.ts` | the only place for colours |
+
+- `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
+- `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
+- engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
+- rive mode was tested with one sample file, not with a character of ours
+- the elevenlabs calls follow their official python package but have never been run with a real key
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
 ## commands
@@ -56,14 +72,21 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 run from `renderer/`:
 
 - `npm run typecheck`
-- `npm run still` for one frame
-- `npm run render` for the video. goes to `renders/`
+- `npm test` for physics, joints, camera, effects and audio timing. **run it after every engine change**
 - `npm run studio` to preview
+- `npm run render:4k` for `MainVideo`. goes to `renders/`
+- `npm run still` and `npm run render` are for the old test scene
+
+sound, from the repo root:
+
+- `python3 scripts/generate_audio.py projects/<episode>/timeline.json` needs `ELEVENLABS_API_KEY` in `.env`
+- add `--placeholder` for beeps with no key, `--dry-run` for timing only
+- it writes `timeline.built.json`, and scenes get longer if the sound needs it. never edit that file by hand
 
 fresh machine: `bash scripts/setup_env.sh`
 
 ## git
 
-- never commit `.venv/`, `raw-refs/`, renders, api keys
+- never commit `.venv/`, `raw-refs/`, renders, `.env`, api keys
 - docs are lowercase, short and plain
 - never copy characters, scenes, audio or the colour plus topic combo from the reference videos

@@ -1,0 +1,31 @@
+import type { ComponentType } from "react";
+import { Sequence } from "remotion";
+import timelineJson from "../../projects/engine-demo/timeline.built.json";
+import { RampScene } from "./demo/RampScene";
+import { SlipScene } from "./demo/SlipScene";
+import { ThrowScene } from "./demo/ThrowScene";
+import type { BuiltTimeline } from "./engine/audioMix";
+import { AudioSyncTrack } from "./engine/AudioSyncTrack";
+import { StudioPostProcessing } from "./engine/StudioPostProcessing";
+
+export const timeline: BuiltTimeline = timelineJson;
+
+const SCENES: Record<string, ComponentType<{ frames: number }>> = { slip: SlipScene, ramp: RampScene, throw: ThrowScene };
+
+/** Scene lengths come from the built timeline, so the picture always fits the sound. */
+export const MainVideo = () => (
+  <>
+    <StudioPostProcessing>
+      {timeline.scenes.map(({ id, from, frames }) => {
+        const Scene = SCENES[id];
+        if (!Scene) throw new Error(`no component for scene "${id}"`);
+        return (
+          <Sequence key={id} from={from} durationInFrames={frames} name={id}>
+            <Scene frames={frames} />
+          </Sequence>
+        );
+      })}
+    </StudioPostProcessing>
+    <AudioSyncTrack timeline={timeline} />
+  </>
+);

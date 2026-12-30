@@ -12,3 +12,12 @@ Config.setOverwriteOutput(true);
 if (process.env.REMOTION_BROWSER) {
   Config.setBrowserExecutable(process.env.REMOTION_BROWSER);
 }
+
+// Rive files and the rive player are plain files to copy, not code to parse.
+Config.overrideWebpackConfig((config) => ({
+  ...config,
+  module: {
+    ...config.module,
+    rules: [...(config.module?.rules ?? []), { test: /\.(wasm|riv)$/, type: "asset/resource" }],
+  },
+}));

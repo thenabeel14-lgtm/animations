@@ -1,0 +1,85 @@
+{
+  "episode": "engine-demo",
+  "fps": 60,
+  "voice": {
+    "voiceId": "",
+    "modelId": "eleven_v3",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    }
+  },
+  "music": null,
+  "scenes": [
+    {
+      "id": "slip",
+      "frames": 330,
+      "cues": [
+        {
+          "id": "v01",
+          "at": 20,
+          "text": "he needs one thing to stop.",
+          "wpm": 185
+        },
+        {
+          "id": "v02",
+          "at": 235,
+          "text": "grip.",
+          "wpm": 140
+        },
+        {
+          "id": "s01",
+          "at": 172,
+          "text": "[SFX: person runs into a concrete wall, one dull body thud, dry, no music]",
+          "seconds": 0.8,
+          "gainDb": 4
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "frames": 290,
+      "cues": [
+        {
+          "id": "v03",
+          "at": 24,
+          "text": "same slider. bigger problem.",
+          "wpm": 175
+        },
+        {
+          "id": "s02",
+          "at": 218,
+          "text": "[SFX: heavy stone block slams into a wooden stop, one low thud with short stone crack, no music]",
+          "seconds": 1.0,
+          "gainDb": 6
+        }
+      ]
+    },
+    {
+      "id": "throw",
+      "frames": 330,
+      "cues": [
+        {
+          "id": "v04",
+          "at": 240,
+          "text": "the wind gets a vote.",
+          "wpm": 170
+        },
+        {
+          "id": "s03",
+          "at": 116,
+          "text": "[SFX: small ball thrown fast, one short whoosh, dry, no music]",
+          "seconds": 0.5,
+          "gainDb": -8
+        },
+        {
+          "id": "s04",
+          "at": 201,
+          "text": "[SFX: rubber ball bounces once on concrete, dry, no music]",
+          "seconds": 0.5,
+          "gainDb": -2
+        }
+      ]
+    }
+  ]
+}

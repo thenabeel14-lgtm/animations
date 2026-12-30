@@ -97,7 +97,7 @@ in the direction of the hit. floor hit = up and down, side hit = left and right.
 |---|---|---|
 | light | none | `[03]` `[04]` |
 | normal | `36 * 0.76 ** f`, one way push, 8 frames | `[01]` |
-| heavy | 30, flips every 3 frames, fades over 12 to 20 | `[02]` |
+| heavy | 30, damped swing that flips every 3 frames, fades over 12 to 20 | `[02]` |
 | huge, max 2 per episode | 54, -54, 27, -27, 0, new value every 4 frames | `[04]` |
 | explosion | random 30 to 60, fades over 36 | `[01]` |
 | main weapon | rumble 6 to 36, flips every 3 frames, 30 frames | `[03]` |
@@ -112,11 +112,12 @@ not found in any audited video. ours, `[own]`:
 
 | layer | speed against the camera |
 |---|---|
-| front blur objects | 1.25 |
-| hero, floor, props, maths | **1.0, always** |
-| near back | 0.6 |
-| far back | 0.3 |
-| sky, paper texture | 0.05 |
+| front blur objects | 1.35 |
+| hero, floor, props | **1.0, always** |
+| far grid and skyline | 0.35 |
+| sky | 0.1 |
+
+these four live in `DEPTH` in `ParallaxStage25D.tsx`. text and maths aren't in any layer, they sit on the screen.
 
 max 4 layers. off during any shot where a distance or speed is being measured.
 
