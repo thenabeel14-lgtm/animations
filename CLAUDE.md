@@ -83,6 +83,16 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 - the 6 themes, 3 stingers and the first library sounds are real elevenlabs files. no voice line or custom track has been made yet
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
+## where we stopped (30 dec 2026)
+
+- ep01 is written and planned in `projects/ep01/plan.md`. nothing is voiced or animated yet
+- **next step, waiting for the user's yes:** voice the cold open, about 176 credits, and send a mastered mix to listen to
+- making all of ep01 still needs 226 voice lines, 2 custom tracks and about 122 sounds, roughly 7,800 elevenlabs credits. about 6,200 were left this month on the free plan, which doesn't allow commercial use
+- not checked yet: the de-esser on real voices (listen to max and zippy), and if a music cut before all 58 punchlines feels choppy. `KEEP` on a line stops its cut
+- one room tone test render froze, cause unknown. if a render sits still, restart it
+- the storyteller skill's example "apr doubles every month" is wrong maths. don't use it as a fact
+- update or remove this part when it's no longer true
+
 ## commands
 
 run from `renderer/`:
