@@ -16,6 +16,10 @@ there are 7 rule files. **read all 7 in full before planning, scripting, storybo
 | `.claude/rules/06-voice-and-sfx-design.md` | voice, silence, effects, mix, cue sheet |
 | `.claude/rules/07-character-cast-bible.md` | the 6 locked characters: colours, sizes, faces, personality |
 
+### story scripts use the skill
+
+**before writing any story, episode script, outline or beat sheet, load `.claude/skills/high-retention-storyteller/SKILL.md`.** it owns the hook, story structure, banter and output format for finance and wealth episodes. where it differs from 01 on those, the skill wins. everything else in the 7 rule files still applies, above all right numbers (05) and the locked cast (07).
+
 ### the cast is locked
 
 **every video uses only the 6 approved rigs in `renderer/src/engine/cast/`: max, gizmo, maya, tank, zippy, bolt.** no other characters, no changed colours, outfits or proportions, no redrawn or simplified versions. the old plain hero in `StudioCharacterRig.tsx` is for the engine demo only. any change needs the user's clear yes first, the steps are in 07.
