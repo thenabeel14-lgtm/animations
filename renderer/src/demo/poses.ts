@@ -1,6 +1,6 @@
 import { add, clamp, lerp, PX_PER_M, settle, smoothstep, vec } from "../engine/core";
 import {
-  blendFace, blendPose, brakePose, FACES, keepAboveGround, plant, runPose, sitPose, splatPose, standPose, windmillPose,
+  blendFace, blendPose, brakePose, FACES, footfalls, keepAboveGround, plant, runPose, sitPose, splatPose, standPose, windmillPose,
   type RigPose,
 } from "../engine/rigPose";
 import {
@@ -82,3 +82,6 @@ export const throwPose = (frame: number): RigPose => {
     gaze: vec(0.9, lerp(0.1, -0.7, smoothstep(40, 45, frame))),
   };
 };
+
+/** Dust and footstep sounds both read these. */
+export const slipSteps = footfalls(heroX, 0, SLIP.brake, SLIP.stride);

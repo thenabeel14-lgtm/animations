@@ -1,0 +1,43 @@
+{
+  "categories": [
+    "foley",
+    "impacts",
+    "whooshes",
+    "ui_money",
+    "comedy",
+    "ambience"
+  ],
+  "sounds": {
+    "cricket_chirp": {
+      "file": "assets/sfx/comedy/cricket_chirp.mp3",
+      "category": "comedy",
+      "tags": [
+        "crickets",
+        "awkward crickets"
+      ],
+      "ms": 1515,
+      "prompt": "one cricket chirping twice in dead silence, comedic awkward pause, close, dry, no music, no wind, no other insects"
+    },
+    "footstep_run_sneaker": {
+      "file": "assets/sfx/foley/footstep_run_sneaker.mp3",
+      "category": "foley",
+      "tags": [
+        "running footstep",
+        "running footsteps",
+        "sneaker step"
+      ],
+      "ms": 522,
+      "prompt": "single running footstep, rubber sneaker sole on concrete, one short tap with a tiny scuff, close, dry room, only one step, no music, no echo"
+    },
+    "room_tone_indoor": {
+      "file": "assets/sfx/ambience/room_tone_indoor.mp3",
+      "category": "ambience",
+      "tags": [
+        "room tone",
+        "lab room tone"
+      ],
+      "ms": 10031,
+      "prompt": "quiet indoor room tone, soft steady air and a very faint low hum, completely even from start to end, no music, no voices, no clicks, no events"
+    }
+  }
+}

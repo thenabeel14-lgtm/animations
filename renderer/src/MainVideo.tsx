@@ -1,16 +1,20 @@
 import type { ComponentType } from "react";
 import { Sequence } from "remotion";
-import timelineJson from "../../projects/engine-demo/timeline.built.json";
+import timelineJson from "../../projects/engine-demo/timeline.json";
 import { RampScene } from "./demo/RampScene";
-import { SlipScene } from "./demo/SlipScene";
+import { slipSteps } from "./demo/poses";
+import { SlipScene, slipSetup } from "./demo/SlipScene";
 import { ThrowScene } from "./demo/ThrowScene";
-import type { BuiltTimeline } from "./engine/audioMix";
+import { sceneSpan, type BuiltTimeline } from "./engine/audioMix";
 import { AudioSyncTrack } from "./engine/AudioSyncTrack";
 import { StudioPostProcessing } from "./engine/StudioPostProcessing";
 
 export const timeline: BuiltTimeline = timelineJson;
 
 const SCENES: Record<string, ComponentType<{ frames: number }>> = { slip: SlipScene, ramp: RampScene, throw: ThrowScene };
+
+const slipCamera = slipSetup(sceneSpan(timeline, "slip").frames).track;
+const strides = { "slip/hero": slipSteps.map(({ frame }) => ({ frame, zoom: slipCamera.at(frame).zoom })) };
 
 /** Scene lengths come from the built timeline, so the picture always fits the sound. */
 export const MainVideo = () => (
@@ -26,6 +30,6 @@ export const MainVideo = () => (
         );
       })}
     </StudioPostProcessing>
-    <AudioSyncTrack timeline={timeline} />
+    <AudioSyncTrack timeline={timeline} strides={strides} />
   </>
 );
