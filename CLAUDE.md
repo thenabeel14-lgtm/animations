@@ -76,18 +76,19 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 
 - `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
 - `CastBiblePreview` is the approved cast sheet. `assets/rigs/cast_preview.html` is the same with controls
-- the old run, brake and slam poses don't drive the cast yet. connect them before the first episode
+- `cast/motion.ts` moves the cast: pose blends, a run with planted feet, hand positions. the old brake and slam poses in `rigPose.ts` still only drive the old hero
 - `StickmanPhysics` is the old test scene. breaks the rules, don't copy it
 - engine limits: friction acts at the centre of a body, so blocks don't tip from it. a body under a stack doesn't feel the extra weight in its friction. a rolling ball is treated as a solid cylinder. no ragdoll yet
 - rive mode was tested with one sample file, not with a character of ours
-- the 6 themes, 3 stingers and the first library sounds are real elevenlabs files. no voice line or custom track has been made yet
+- the 6 themes, 3 stingers and the first library sounds are real elevenlabs files. 7 voice lines exist, all in the demo. no custom track yet
 - `reference-analysis/`: 5 audits. 05 is a slice of 03, so don't count it as extra proof
 
 ## where we stopped (30 dec 2026)
 
-- ep01 is written and planned in `projects/ep01/plan.md`. nothing is voiced or animated yet
+- ep01 is written and planned in `projects/ep01/plan.md`. the full episode isn't voiced or animated yet
+- `projects/ep01_demo30s/` is a 30 second test of its opening, scenes in `renderer/src/scenes/ep01_demo30s/`, composition `Ep01Demo30s`. the picture is done. 4 of max's lines and 13 sounds still have to be made (`--todo` lists them), then `--final`, both renders and mastering
 - **next step, waiting for the user's yes:** voice the cold open, about 176 credits, and send a mastered mix to listen to
-- making all of ep01 still needs 226 voice lines, 2 custom tracks and about 122 sounds, roughly 7,800 elevenlabs credits. about 6,200 were left this month on the free plan, which doesn't allow commercial use
+- making all of ep01 still needs 226 voice lines, 2 custom tracks and about 122 sounds, roughly 7,800 elevenlabs credits. about 6,000 were left this month on the free plan, which doesn't allow commercial use
 - not checked yet: the de-esser on real voices (listen to max and zippy), and if a music cut before all 58 punchlines feels choppy. `KEEP` on a line stops its cut
 - one room tone test render froze, cause unknown. if a render sits still, restart it
 - the storyteller skill's example "apr doubles every month" is wrong maths. don't use it as a fact

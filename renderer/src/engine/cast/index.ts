@@ -15,6 +15,7 @@ export { TankRig } from "./TankRig";
 export { ZippyRig } from "./ZippyRig";
 export { CastRig, type Character, type Pose, type RigProps } from "./body";
 export { CastDefs, Silhouette } from "./shape";
+export * from "./motion";
 
 /** The whole cast. Locked: see .claude/rules/07-character-cast-bible.md */
 export const CAST = { max, gizmo, maya, tank, zippy, bolt } satisfies Record<string, Character>;

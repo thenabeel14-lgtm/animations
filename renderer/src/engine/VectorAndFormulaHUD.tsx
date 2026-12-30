@@ -7,7 +7,7 @@ import { LABEL_FONT, THEME } from "./theme";
 import { useCameraTrack } from "./VirtualCamera2D";
 
 const FONTS = [
-  "72px KaTeX_Main", "bold 72px KaTeX_Main", "italic 72px KaTeX_Math", "72px KaTeX_SansSerif", "72px KaTeX_Size1",
+  "72px KaTeX_Main", "bold 72px KaTeX_Main", "italic 72px KaTeX_Math", "72px KaTeX_SansSerif", "bold 72px KaTeX_SansSerif", "72px KaTeX_Size1",
   "72px KaTeX_Size2",
 ];
 

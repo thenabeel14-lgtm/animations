@@ -116,7 +116,7 @@ all 6 rigs take the same props: `expression`, `pose`, `squash`, `hatOffset`, `fa
 
 ### what's not there yet
 
-- the run, brake, slam and sit moves in `rigPose.ts` belong to the old plain hero in `StudioCharacterRig.tsx`. **they don't drive the cast yet.** connect them before the first episode, don't fall back to the old hero
+- run, pose blending and hand positions for the cast are in `cast/motion.ts`. the brake, slam and sit moves in `rigPose.ts` still belong to the old plain hero. don't fall back to him
 - faces switch, they don't blend. hide the switch in a blink or on an impact
 - the camera is framed for max's height. check shots with bolt, tank or zippy by eye
 

@@ -1,0 +1,269 @@
+{
+  "fps": 60,
+  "gapFrames": 8,
+  "wpm": 190,
+  "scenes": [
+    {
+      "id": "hook",
+      "frames": 60,
+      "tailFrames": 6,
+      "mood": "smug",
+      "music_track": "max_capers",
+      "cues": [
+        {
+          "id": "hook-v1",
+          "speaker": "Max",
+          "text": "I brought a sandwich. I'm basically rich now."
+        },
+        {
+          "id": "hook-v2",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.35s] You saved five dollars.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "hook-v3",
+          "speaker": "Bolt",
+          "text": "[TIGHT CUT: 0.05s] One million in thirty-five years, or you're my speed bump."
+        },
+        {
+          "id": "hook-slide",
+          "at": 0,
+          "text": "[SFX: sneaker squeal]",
+          "seconds": 0.7,
+          "under": true
+        },
+        {
+          "id": "hook-glow",
+          "at": 62,
+          "text": "[SFX: tiny choir]",
+          "seconds": 1.4,
+          "under": true,
+          "gainDb": -4
+        },
+        {
+          "id": "hook-whip",
+          "at": 86,
+          "text": "[SFX: fast whoosh]",
+          "seconds": 0.5,
+          "under": true
+        },
+        {
+          "id": "hook-slam",
+          "at": 274,
+          "text": "[SFX: paper slam]",
+          "seconds": 0.6,
+          "pan": 0.2
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "frames": 60,
+      "tailFrames": 6,
+      "mood": "playful",
+      "cues": [
+        {
+          "id": "trap-v1",
+          "text": "Max signed. He missed the tiny line at the bottom."
+        },
+        {
+          "id": "trap-v2",
+          "speaker": "Max",
+          "text": "What tiny line?"
+        },
+        {
+          "id": "trap-v3",
+          "speaker": "Maya",
+          "text": "[PAUSE: 0.35s] The one that explains everything.",
+          "music_track": "SILENCE"
+        },
+        {
+          "id": "trap-v4",
+          "speaker": "Max",
+          "text": "So, boring stuff."
+        },
+        {
+          "id": "trap-v5",
+          "speaker": "Bolt",
+          "text": "[TIGHT CUT: 0.05s] No refunds."
+        },
+        {
+          "id": "trap-pen",
+          "at": 20,
+          "text": "[SFX: pen scratch]",
+          "seconds": 0.7,
+          "under": true
+        },
+        {
+          "id": "trap-dive",
+          "at": 62,
+          "text": "[SFX: fast whoosh]",
+          "seconds": 0.5,
+          "under": true
+        },
+        {
+          "id": "trap-splat",
+          "at": 116,
+          "text": "[SFX: wet splat]",
+          "seconds": 0.4,
+          "under": true
+        }
+      ]
+    },
+    {
+      "id": "sim",
+      "frames": 834,
+      "tailFrames": 6,
+      "mood": "curious",
+      "music_track": "gizmo_lab",
+      "cues": [
+        {
+          "id": "sim-v1",
+          "speaker": "Gizmo",
+          "text": "Into the life simulator! Five hundred dollars a month. Go!",
+          "at": 26
+        },
+        {
+          "id": "sim-v2",
+          "speaker": "Max",
+          "text": "[TIGHT CUT: 0.05s] Wait, is this safe?"
+        },
+        {
+          "id": "sim-v3",
+          "speaker": "Gizmo",
+          "text": "[TIGHT CUT: 0.05s] No!"
+        },
+        {
+          "id": "sim-lever",
+          "at": 14,
+          "text": "[SFX: lever clunk]",
+          "seconds": 0.5,
+          "under": true,
+          "pan": -0.2
+        },
+        {
+          "id": "sim-power",
+          "at": 18,
+          "text": "[SFX: machine power up]",
+          "seconds": 2,
+          "under": true
+        },
+        {
+          "id": "sim-launch",
+          "at": 376,
+          "text": "[SFX: spring launch]",
+          "seconds": 0.6
+        },
+        {
+          "id": "sim-crash",
+          "at": 412,
+          "text": "[SFX: cash tower crash]",
+          "seconds": 1
+        },
+        {
+          "id": "sim-flutter",
+          "at": 420,
+          "text": "[SFX: cash flutter]",
+          "seconds": 1.6,
+          "gainDb": -6
+        },
+        {
+          "id": "sim-land",
+          "at": 456,
+          "text": "[SFX: body landing thud]",
+          "seconds": 0.5
+        },
+        {
+          "id": "sim-steps",
+          "at": 0,
+          "text": "[SFX: running footsteps]",
+          "steps": "hero"
+        },
+        {
+          "id": "sim-tick-01",
+          "at": 500,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-02",
+          "at": 515,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-03",
+          "at": 530,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-04",
+          "at": 545,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-05",
+          "at": 560,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-06",
+          "at": 575,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-07",
+          "at": 590,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-08",
+          "at": 605,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-09",
+          "at": 620,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-10",
+          "at": 635,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-tick-11",
+          "at": 650,
+          "text": "[SFX: cash register tick]",
+          "seconds": 0.3,
+          "gainDb": -3
+        },
+        {
+          "id": "sim-bonk",
+          "at": 712,
+          "text": "[SFX: cartoon bonk]",
+          "seconds": 0.6
+        }
+      ]
+    }
+  ]
+}

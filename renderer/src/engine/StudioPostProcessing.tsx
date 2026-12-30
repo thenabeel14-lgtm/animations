@@ -98,3 +98,32 @@ export const MotionBlur = ({ positionAt, render, samples = 10 }: MotionBlurProps
     </g>
   );
 };
+
+/**
+ * Blur for a whip pan or whip zoom: the whole stage smears along the way the camera moves.
+ * Slow moves stay sharp. `cuts` are frames where the camera jumps, a jump isn't a move.
+ */
+export const WhipBlur = ({ cuts = [], children }: { cuts?: readonly number[]; children: ReactNode }) => {
+  const frame = useCurrentFrame();
+  const track = useCameraTrack();
+  const now = track.at(frame);
+  const old = track.at(Math.max(0, frame - 1));
+  const jump = frame === 0 || cuts.includes(frame);
+  const pan = jump ? { x: 0, y: 0 } : mul(sub(now.position, old.position), now.zoom);
+  // A zoom moves the edges of the picture and leaves the middle alone, so it counts for an eighth of the frame.
+  const push = jump ? 0 : Math.abs(now.zoom / old.zoom - 1) * VIEW.width * 0.125;
+  // 180 degree shutter: a box as long as half the move has a standard deviation of 0.29 times that.
+  const smear = (v: number) => Math.min(26, 0.145 * v * smoothstep(60, 130, v));
+  const [x, y] = [smear(Math.hypot(pan.x, push)), smear(Math.hypot(pan.y, push))];
+  const on = x + y > 1;
+  return (
+    <AbsoluteFill style={on ? { filter: "url(#whip-blur)" } : undefined}>
+      {on ? (
+        <svg width={0} height={0} style={{ position: "absolute" }}>
+          <filter id="whip-blur" x="0" y="0" width="1" height="1" colorInterpolationFilters="sRGB"><feGaussianBlur stdDeviation={`${n(x)} ${n(y)}`} edgeMode="duplicate" /></filter>
+        </svg>
+      ) : null}
+      {children}
+    </AbsoluteFill>
+  );
+};

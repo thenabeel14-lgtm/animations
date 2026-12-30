@@ -1,0 +1,65 @@
+{
+  "vo_002": {
+    "kind": "voice",
+    "speaker": "Maya",
+    "text": "You saved five dollars.",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.65,
+    "style": 0.15
+  },
+  "vo_003": {
+    "kind": "voice",
+    "speaker": "Bolt",
+    "text": "One million in thirty-five years, or you're my speed bump.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.5,
+    "style": 0.4
+  },
+  "vo_004": {
+    "kind": "voice",
+    "speaker": "Narrator",
+    "text": "Max signed. He missed the tiny line at the bottom.",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "style": 0.2
+  },
+  "vo_006": {
+    "kind": "voice",
+    "speaker": "Maya",
+    "text": "The one that explains everything.",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.65,
+    "style": 0.15
+  },
+  "vo_008": {
+    "kind": "voice",
+    "speaker": "Bolt",
+    "text": "No refunds.",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.5,
+    "style": 0.4
+  },
+  "vo_009": {
+    "kind": "voice",
+    "speaker": "Gizmo",
+    "text": "Into the life simulator! Five hundred dollars a month. Go!",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.35,
+    "style": 0.5
+  },
+  "vo_011": {
+    "kind": "voice",
+    "speaker": "Gizmo",
+    "text": "No!",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.35,
+    "style": 0.5
+  }
+}

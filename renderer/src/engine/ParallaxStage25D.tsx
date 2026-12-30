@@ -53,12 +53,15 @@ export interface ParallaxStage25DProps {
   children: ReactNode;
   /** Replaces the default blurred framing. `null` turns it off. */
   foreground?: ReactNode;
+  /** An indoor set instead of the default sky and skyline. Same depths, same blur. */
+  sky?: (view: Rect) => ReactNode;
+  far?: (view: Rect) => ReactNode;
 }
 
-export const ParallaxStage25D = ({ anchor, seed, floorY = 0, children, foreground }: ParallaxStage25DProps) => (
+export const ParallaxStage25D = ({ anchor, seed, floorY = 0, children, foreground, sky, far }: ParallaxStage25DProps) => (
   <>
-    <StageLayer layer="sky" anchor={anchor}>{(view) => <Sky view={view} />}</StageLayer>
-    <StageLayer layer="far" anchor={anchor}>{(view) => <Skyline view={view} seed={seed} floorY={floorY} />}</StageLayer>
+    <StageLayer layer="sky" anchor={anchor}>{(view) => sky?.(view) ?? <Sky view={view} />}</StageLayer>
+    <StageLayer layer="far" anchor={anchor}>{(view) => far?.(view) ?? <Skyline view={view} seed={seed} floorY={floorY} />}</StageLayer>
     <StageLayer layer="main" anchor={anchor}>{() => children}</StageLayer>
     {foreground === null ? null : (
       <StageLayer layer="front" anchor={anchor}>

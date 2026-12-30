@@ -500,8 +500,8 @@ def main():
     parser.add_argument("--final", action="store_true")
     args = parser.parse_args()
     project = args.project.resolve()
-    if not re.fullmatch(r"[a-z0-9-]+", project.name):
-        fail("the project folder must be lowercase letters, numbers and dashes")
+    if not re.fullmatch(r"[a-z0-9_-]+", project.name):
+        fail("the project folder must be lowercase letters, numbers, dashes and underscores")
     episode = Episode(project)
     if args.save:
         episode.save(*args.save)

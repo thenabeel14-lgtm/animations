@@ -90,7 +90,7 @@ const dot3 = (a: V3, b: V3) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const unit3 = (a: V3): V3 => mul3(a, 1 / Math.max(1e-6, Math.hypot(...a)));
 
 /** Two bones in 3d. The joint bends towards `pole`. */
-const reach = (root: V3, target: V3, bone: number, pole: V3) => {
+export const reach = (root: V3, target: V3, bone: number, pole: V3) => {
   const to = add3(target, mul3(root, -1));
   const dir = unit3(to);
   const d = Math.min(Math.hypot(...to), bone * 2 * 0.998);
