@@ -15,17 +15,14 @@ Writes   projects/<slug>/timeline.json, and render copies in renderer/public/aud
 A clip that isn't made yet gets a guessed length and stays silent, so the build always works.
 """
 import argparse
-import array
 import json
 import math
 import re
-import shutil
-import subprocess
 import sys
-import wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from mix_bus import MAX_PAN, STEP_ROOM, TUCK, bus_copy, music_copies, tone_copy
 from sfx_library import Library, duration_ms, fail, fetch, words
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,103 +43,20 @@ SILENCE = "SILENCE"
 KEEP = "KEEP"        # on a paused line: don't cut the music before it
 CUSTOM = "bgm:"      # music_track "bgm:sad_violin" plays the episode's own track of that name
 PUNCH_GAP = 30       # a pause this long means a punchline follows, so the music cuts out
-CUT_EARLY = 18       # 0.3s: how long before the punchline the music is cut
+CUT_EARLY = 21       # 3 frames to fade out plus 0.3s of real silence before the punchline
 LONG_MOOD = 12 * 60  # a new mood longer than this has to get its own track
+PRE_LAP = 6          # new music starts this many frames before the cut (J-cut)
+MAX_LEAD = 8         # an effect may start at most this many frames before its scene
+STINGER_WAIT = 6     # 0.1s between the last word and a stinger "at end"
+REPEAT = 120         # the same sound again within 2s gets its own speed and volume
+ROOM_TONE = "room_tone_indoor"  # plays under everything, "ambience" on a scene changes it
 BGM_SPARE = 0.5      # seconds of custom music past the end of its scenes, for the crossfade
 SFX = re.compile(r"\[SFX:\s*([^\]]+)\]", re.IGNORECASE)
 GAP_TAG = re.compile(r"\[(?:PAUSE|TIGHT CUT):\s*(\d+(?:\.\d+)?)\s*s\]", re.IGNORECASE)
 BAD_GAP = re.compile(r"\[\s*(?:PAUSE\s*[:\d]|TIGHT)[^\]]*\]?", re.IGNORECASE)
 GAP = 6          # frames between two voice lines, "gapFrames" in cues.json changes it
 TAIL = 18        # frames kept after the last sound of a scene
-EDGE_DB = -45    # quieter than this at the ends of a voice clip is skipped, so gaps are exact
 JOIN = 60        # voice gaps shorter than this keep the music down. a 0.8s joke pause is 48
-VOICE_LUFS = -16.0
-MUSIC_LUFS = -16.0
-SFX_PEAK = -7.0
-VOICE_PEAK = -3.0
-LOOP_FADE = 0.4  # seconds of a stem's end mixed into its start, so the loop has no seam
-
-
-# ---------- measuring ----------
-
-def ffmpeg(*args):
-    return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-y", *map(str, args)], check=True, capture_output=True, text=True).stderr
-
-
-def quiet_edges(log, seconds, shortest=0.02, slack=0.06):
-    """Reads ffmpeg silencedetect output. Returns where the voice really starts and ends."""
-    starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", log)]
-    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
-    head = ends[0] if starts and ends and starts[0] <= shortest else 0.0
-    # A silence still open at the end, or one that closes there. An mp3 says it's up to
-    # 2 frames (0.05s) longer than what it decodes to, so "there" needs some slack.
-    open_end = len(starts) > len(ends) or (ends and ends[-1] >= seconds - slack)
-    tail = starts[-1] if starts and open_end else seconds
-    return (head, tail) if tail - head > shortest else (0.0, seconds)
-
-
-def measure(path, kind):
-    """Length in ms, the frames to skip at the front, the frames to play, and the level fix in dB."""
-    ms = duration_ms(path)
-    log = ffmpeg("-i", path, "-af", f"silencedetect=n={EDGE_DB}dB:d=0.02,volumedetect,ebur128", "-f", "null", "-")
-    head, tail = quiet_edges(log, ms / 1000)
-    if kind != "voice":
-        tail = ms / 1000  # an effect keeps its tail, but its first sound must land on the contact frame
-    peak = float(re.search(r"max_volume: (-?[\d.]+|-inf) dB", log)[1])
-    if math.isinf(peak):
-        fail(f"{path} is silent")
-    if kind == "voice":
-        loudness = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
-        fix = min(VOICE_LUFS - loudness, VOICE_PEAK - peak)
-    else:
-        fix = SFX_PEAK - peak
-    trim = math.floor(head * 60)
-    return {"ms": ms, "trim": trim, "frames": math.ceil(tail * 60) - trim, "fixDb": round(fix, 2)}
-
-
-def render_copy(source, name):
-    target = PUBLIC / "audio" / name
-    if not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
-        target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, target)
-    return target.relative_to(PUBLIC).as_posix()
-
-
-def seamless(pcm, fade=round(LOOP_FADE * 48000), step=800):
-    """
-    Stereo samples in, the same music as a loop out: the last bit fades into the first bit,
-    and the loop starts right after that first bit. The length is a whole number of video frames.
-    """
-    length = (len(pcm) // 2 - fade) // step * step
-    if length <= fade:
-        fail("a music stem is too short to loop")
-    loop = pcm[2 * fade:2 * (fade + length)]
-    for i in range(fade):
-        up, down = math.sin(i / fade * math.pi / 2), math.cos(i / fade * math.pi / 2)
-        for c in (0, 1):
-            k = 2 * (length - fade + i) + c
-            loop[k] = max(-32768, min(32767, round(loop[k] * down + pcm[2 * i + c] * up)))
-    return loop
-
-
-def music_copy(source, name, loop):
-    """A level-matched copy of a music file, so volume 0.38 means the same for all of them."""
-    target = PUBLIC / "audio" / f"{name}.wav"
-    if not target.exists() or target.stat().st_mtime < max(source.stat().st_mtime, Path(__file__).stat().st_mtime):
-        target.parent.mkdir(parents=True, exist_ok=True)
-        log = ffmpeg("-i", source, "-af", f"silencedetect=n={EDGE_DB}dB:d=0.1,volumedetect,ebur128", "-f", "null", "-")
-        head, tail = quiet_edges(log, duration_ms(source) / 1000)
-        loudness = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
-        peak = float(re.search(r"max_volume: (-?[\d.]+) dB", log)[1])
-        gain = min(MUSIC_LUFS - loudness, -1 - peak)
-        raw = subprocess.run(
-            ["ffmpeg", "-v", "error", "-i", str(source), "-af", f"atrim={head}:{tail},volume={gain}dB", "-ac", "2", "-ar", "48000", "-f", "s16le", "-"],
-            check=True, capture_output=True,
-        ).stdout
-        with wave.open(str(target), "wb") as out:
-            out.setparams((2, 2, 48000, 0, "NONE", "none"))
-            out.writeframes(seamless(array.array("h", raw)).tobytes() if loop else raw)
-    return target.relative_to(PUBLIC).as_posix()
 
 
 # ---------- cues ----------
@@ -212,8 +126,11 @@ def check(sheet, cast):
             parts = segments(cue)
             if not parts:
                 fail(f"{name} has nothing to play")
-            if cue.get("at", 0) < 0:
-                fail(f"{name} has an 'at' before the scene starts")
+            lone = len(parts) == 1 and parts[0][0] == "sfx"
+            if cue.get("at", 0) < 0 and not (lone and not cue.get("steps") and cue["at"] >= -MAX_LEAD and scene is not sheet["scenes"][0]):
+                fail(f"{name}: only an effect may start before its scene, by {MAX_LEAD} frames at most, and not in the first scene")
+            if cue.get("pan", 0) and not (lone and abs(cue["pan"]) <= MAX_PAN):
+                fail(f"{name}: only effects can be panned, {MAX_PAN} at most. voices stay in the middle")
             if "at" not in cue and len(parts) == 1 and parts[0][0] == "sfx":
                 fail(f"{name} is an effect, it needs an 'at' frame")
             if cue.get("speaker", "Narrator") not in cast["cast"]:
@@ -329,6 +246,9 @@ def music_plan(scenes, spans, placed):
             segs.append({"track": track, "from": a, "to": b})
     # Before a punchline the music is cut 0.3s early, and returns when it's been said.
     quiet += [(c["quiet"], c["start"] + c["frames"]) for c in placed if c.get("mute")]
+    for old, new in zip(segs, segs[1:]):
+        if old["to"] == new["from"]:
+            old["to"] = new["from"] = new["from"] - PRE_LAP
     return segs, join_ranges(quiet, 1)
 
 
@@ -364,10 +284,12 @@ class Episode:
         for sound in sounds.values():
             if sound and sound not in self.library.sounds:
                 fail(f"no sound called {sound} in the library")
-        files = {n: (self.file(n), "voice") for n in names if n in self.manifest}
-        files |= {f"sfx:{n}": (self.library.file(n), "sfx") for n in sounds.values() if n}
+        # Every clip goes through its bus. A panned effect is its own copy.
+        files = {f"{self.project.name}/{n}.wav": (self.file(n), "voice", 0) for n in names if n in self.manifest}
+        files |= {self.sound_copy(sounds[text], cue): (self.library.file(sounds[text]), self.bus(sounds[text]), cue.get("pan", 0))
+                  for _, cue, _, kind, text, _ in rows if kind == "sfx" and sounds[text]}
         with ThreadPoolExecutor(4) as pool:
-            measured = dict(zip(files, pool.map(lambda f: measure(*f), files.values())))
+            measured = dict(zip(files, pool.map(lambda f: bus_copy(f[1][0], PUBLIC / "audio" / f[0], *f[1][1:]), files.items())))
 
         self.new_sounds, by_scene, queue = {}, {scene["id"]: [] for scene in self.sheet["scenes"]}, iter(names)
         for scene, cue, i, kind, text, gap in rows:
@@ -375,29 +297,48 @@ class Episode:
             if kind == "voice":
                 name = next(queue)
                 self.voice_scenes.setdefault(name, set()).add(scene["id"])
-                size, asset = measured.get(name), f"projects/{self.project.name}/audio/{name}.mp3"
-                src = f"{self.project.name}/{name}.mp3"
+                src, asset = f"{self.project.name}/{name}.wav", f"projects/{self.project.name}/audio/{name}.mp3"
+                gain = 0
                 guess = guess_frames(text, cue.get("wpm", self.sheet.get("wpm", 170)))
             else:
                 sound = sounds[text]
-                size, asset = measured.get(f"sfx:{sound}"), self.library.sounds[sound]["file"] if sound else None
-                src = f"sfx/{self.library.sounds[sound]['category']}/{sound}.mp3" if sound else None
+                src, asset = (self.sound_copy(sound, cue), self.library.sounds[sound]["file"]) if sound else (None, None)
+                # Big effects belong in the gaps. One that has to play under a voice is turned down.
+                gain = cue.get("gainDb", 0) + (TUCK if sound and self.bus(sound) == "primary" and (cue.get("under") or cue.get("loop")) else 0)
                 guess = math.ceil(cue.get("seconds", 1.0) * 60)
                 if not sound:
                     todo = self.new_sounds.setdefault(words(text), {"text": text, "seconds": cue.get("seconds"), "loop": bool(cue.get("loop")), "scenes": set()})
                     todo["scenes"].add(scene["id"])
+            size = measured.get(src)
+            if size:
+                gain = min(gain, size["room"] - (STEP_ROOM if cue.get("steps") else 0))
             by_scene[scene["id"]].append({
                 # An effect alone sits exactly on its frame. One inside a sentence plays in turn.
                 "id": cue["id"] + (f"-{i + 1}" if chain else ""), "kind": kind, "text": text, "chain": chain,
-                "src": render_copy(ROOT / asset, src) if size else None, "asset": asset if size else None,
+                "src": f"audio/{src}" if size else None, "asset": asset if size else None,
                 # No "at" means: right after the line before it.
                 "at": cue.get("at", 0), "flow": "at" not in cue, "gap": gap, "bed": bool(cue.get("loop") or cue.get("under") or cue.get("steps")),
                 "mute": kind == "voice" and mutes(cue, i == 0, gap), "steps": cue.get("steps"),
-                "gainDb": round(cue.get("gainDb", 0) + (size["fixDb"] if size else 0), 2),
+                "gainDb": round(gain, 2),
                 "ms": size and size["ms"], "trim": size["trim"] if size else 0, "frames": size["frames"] if size else guess,
                 "speaker": cue.get("speaker", "Narrator") if kind == "voice" else None,
             })
         self.placed, self.spans, self.total = layout([(s, by_scene[s["id"]]) for s in self.sheet["scenes"]], self.sheet.get("gapFrames", GAP))
+        last = {}
+        for c in sorted(self.placed, key=lambda c: c["start"]):
+            if c["kind"] == "sfx" and c["asset"] and not c["steps"]:
+                before, n = last.get(c["asset"], (-REPEAT, 0))
+                n = n + 1 if c["start"] - before < REPEAT else 0
+                last[c["asset"]] = c["start"], n
+                c["repeat"] = n
+
+    def bus(self, sound):
+        category = self.library.sounds[sound]["category"]
+        return category if category in ("foley", "ambience") else "primary"
+
+    def sound_copy(self, sound, cue):
+        side = f"-pan{round(cue['pan'] * 100)}" if cue.get("pan") else ""
+        return f"sfx/{self.library.sounds[sound]['category']}/{sound}{side}.wav"
 
     def place_music(self):
         """Stingers, signature themes, and custom tracks cut to the measured length of their scenes."""
@@ -410,12 +351,14 @@ class Episode:
             if not source.exists():
                 self.no_file.add(stinger["name"])
                 continue
-            size = measure(source, "sfx")
+            src = f"music/{source.stem}.wav"
+            size = bus_copy(source, PUBLIC / "audio" / src, "primary")
             spoken = [c["start"] + c["frames"] for c in self.placed if c["scene"] == scene["id"] and c["kind"] == "voice"]
-            at = max(spoken, default=span["from"]) if stinger["at"] == "end" else span["from"] + stinger["at"]
+            at = max(spoken) + STINGER_WAIT if stinger["at"] == "end" and spoken else span["from"] + (0 if stinger["at"] == "end" else stinger["at"])
+            at = min(at, self.total - 1)
             self.placed.append({
                 "id": f"{scene['id']}-stinger", "kind": "stinger", "scene": scene["id"], "start": at, "late": 0, "text": stinger["name"],
-                "src": render_copy(source, f"music/{source.name}"), "asset": source.relative_to(ROOT).as_posix(), "gainDb": size["fixDb"],
+                "src": f"audio/{src}", "asset": source.relative_to(ROOT).as_posix(), "gainDb": 0,
                 "ms": size["ms"], "trim": size["trim"], "frames": min(size["frames"], self.total - at), "speaker": None, "steps": None,
             })
 
@@ -428,7 +371,7 @@ class Episode:
             scenes = {s["id"] for s in self.spans if seg["from"] <= s["from"] < seg["to"]}
             made = name in self.manifest
             # The clip has to reach the end of the crossfade. A longer one is just cut off.
-            if made and duration_ms(self.file(name)) < (seg["to"] - seg["from"]) / 60 * 1000 + 250:
+            if made and duration_ms(self.file(name)) < (seg["to"] - seg["from"]) / 60 * 1000 + 400:
                 made = False
                 print(f"{name} is too short for its scenes now, it has to be made again", file=sys.stderr)
             if not made:
@@ -436,7 +379,7 @@ class Episode:
                 self.new_music[name] = {"recipe": r, "seconds": max(3.0, seconds), "scenes": scenes, "waits": waits}
             source = self.file(name) if made else None
             seg.update(loop=False, asset=source and source.relative_to(ROOT).as_posix(),
-                       src=source and music_copy(source, f"{self.project.name}/{name}", False))
+                       **self.music_files(source, f"{self.project.name}/{name}", False))
         for seg in self.segs:
             if seg in custom:
                 continue
@@ -444,7 +387,24 @@ class Episode:
             if not source.exists():
                 self.no_file.add(seg["track"])
             seg.update(loop=True, asset=source.relative_to(ROOT).as_posix() if source.exists() else None,
-                       src=music_copy(source, f"music/{source.stem}", True) if source.exists() else None)
+                       **self.music_files(source if source.exists() else None, f"music/{source.stem}", True))
+
+        self.tones, tone = [], ROOM_TONE
+        for scene, span in zip(self.sheet["scenes"], self.spans):
+            tone = scene.get("ambience", tone)
+            if self.library.sounds.get(tone, {}).get("category") != "ambience":
+                fail(f"scene {scene['id']}: no ambience sound called {tone} in the library")
+            if self.tones and self.tones[-1]["sound"] == tone:
+                self.tones[-1]["to"] = span["from"] + span["frames"]
+                continue
+            tone_copy(self.library.file(tone), PUBLIC / "audio" / "tones" / f"{tone}.wav")
+            self.tones.append({"sound": tone, "src": f"audio/tones/{tone}.wav", "from": span["from"], "to": span["from"] + span["frames"]})
+
+    def music_files(self, source, name, loop):
+        if not source:
+            return {"src": None, "pocket": None, "gainDb": 0}
+        pocket, gain = music_copies(source, PUBLIC / "audio" / f"{name}.wav", loop)
+        return {"src": f"audio/{name}.wav", "pocket": f"audio/{Path(name).parent}/{pocket.name}", "gainDb": gain}
 
     def missing(self):
         return len(self.voices.keys() - self.manifest.keys()) + len(self.new_music) + len(self.new_sounds) + len(self.no_file)
@@ -501,11 +461,11 @@ class Episode:
             "clips": [
                 {"id": c["id"], "kind": c["kind"], "scene": c["scene"], "from": c["start"], "frames": c["frames"], "trim": c["trim"], "ms": c["ms"],
                  "src": c["src"], "asset": c["asset"], "gainDb": c["gainDb"], "text": c["text"],
-                 **({"speaker": c["speaker"]} if c["speaker"] else {}), **({"steps": c["steps"]} if c["steps"] else {})}
+                 **({"speaker": c["speaker"]} if c["speaker"] else {}), **({"steps": c["steps"]} if c["steps"] else {}), **({"repeat": c["repeat"]} if c.get("repeat") else {})}
                 for c in sorted(self.placed, key=lambda c: c["start"])
             ],
             "voiceRanges": join_ranges([(c["start"], c["start"] + c["frames"]) for c in self.placed if c["kind"] == "voice"]),
-            "music": self.segs, "silences": self.silences,
+            "music": self.segs, "tones": self.tones, "silences": self.silences,
         }
         out = self.project / "timeline.json"
         out.write_text(json.dumps(timeline, indent=2, ensure_ascii=False) + "\n")

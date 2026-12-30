@@ -20,6 +20,10 @@ there are 7 rule files. **read all 7 in full before planning, scripting, storybo
 
 **before writing any story, episode script, outline or beat sheet, load `.claude/skills/high-retention-storyteller/SKILL.md`.** it owns the hook, story structure, banter and output format for finance and wealth episodes. where it differs from 01 on those, the skill wins. everything else in the 7 rule files still applies, above all right numbers (05) and the locked cast (07).
 
+### sound uses the skill
+
+**before planning, making, mixing or rendering any sound, load `.claude/skills/studio-sound-engineer/SKILL.md`.** it owns levels, eq, ducking, panning and mastering, and wins over 06 on those. how it's built is in 06, section 4.
+
 ### the cast is locked
 
 **every video uses only the 6 approved rigs in `renderer/src/engine/cast/`: max, gizmo, maya, tank, zippy, bolt.** no other characters, no changed colours, outfits or proportions, no redrawn or simplified versions. the old plain hero in `StudioCharacterRig.tsx` is for the engine demo only. any change needs the user's clear yes first, the steps are in 07.
@@ -67,7 +71,7 @@ rules carry tags. `[01]` to `[05]` were measured in `reference-analysis/`, `[tes
 | `particles.ts` + `EnvironmentFXLayer.tsx` | shadows, dust, sparks, rings, wind |
 | `VectorAndFormulaHUD.tsx` | live arrows, dotted paths, equations |
 | `StudioPostProcessing.tsx` | motion blur, grain, vignette |
-| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.json`: voices, effects, stingers, footsteps on the rig's contacts, looping themes and custom music, with ducking, crossfades and silence |
+| `audioMix.ts` + `AudioSyncTrack.tsx` | plays `timeline.json`: voices, effects, stingers, footsteps on the rig's contacts, room tone, looping themes and custom music, with ducking, a voice pocket, crossfades and silence |
 | `theme.ts` | the only place for colours |
 
 - `src/demo/` + `projects/engine-demo/`: three short shots that use every module. it's a test of the engine, **not an episode**, so it has no story, hook or ending
@@ -98,8 +102,10 @@ sound, from the repo root:
   2. custom music for every scene whose mood no signature theme fits, as `bgm_XXX.mp3`, made to the measured length
   3. every sound comes from `assets/sfx_library.json` first. only make what's missing, and add it to the library right away
   4. `build_timeline.py --final` has to pass before any render
+  5. every render is mastered to -14 LUFS with `scripts/master.py`. `npm run render:4k` does it by itself. only deliver the `_master` file
 - `python3 scripts/plan_to_cues.py projects/<slug>/plan.md` turns a beat sheet into `cues.json`
 - `python3 scripts/build_timeline.py projects/<slug>` measures the clips and writes `timeline.json`. `--todo` shows the next clips to make, `--save` stores one. never edit `timeline.json` by hand
+- `scripts/mix_bus.py` gives every clip its eq, level and panning during the build. don't mix by hand
 - `python3 scripts/sfx_library.py find|add|tag|check` is the shared sound library
 - run the build once on a fresh clone before rendering, it makes the render copies of the audio
 - the 7 voices are in `assets/audio_cast_config.json`, the show's music is in `assets/music/`, shared sounds in `assets/sfx/`

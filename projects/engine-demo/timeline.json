@@ -41,9 +41,9 @@
       "frames": 29,
       "trim": 3,
       "ms": 522,
-      "src": "audio/sfx/foley/footstep_run_sneaker.mp3",
+      "src": "audio/sfx/foley/footstep_run_sneaker.wav",
       "asset": "assets/sfx/foley/footstep_run_sneaker.mp3",
-      "gainDb": 3.7,
+      "gainDb": -3.5,
       "text": "running footsteps",
       "steps": "hero"
     },
@@ -71,7 +71,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": 4,
+      "gainDb": 0,
       "text": "person runs into a concrete wall, one dull body thud, dry, no music"
     },
     {
@@ -112,7 +112,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": 6,
+      "gainDb": 0,
       "text": "heavy stone block slams into a wooden stop, one low thud with short stone crack, no music"
     },
     {
@@ -125,7 +125,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -8,
+      "gainDb": 0,
       "text": "small ball thrown fast, one short whoosh, dry, no music"
     },
     {
@@ -138,7 +138,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -2,
+      "gainDb": 0,
       "text": "rubber ball bounces once on concrete, dry, no music"
     },
     {
@@ -175,5 +175,13 @@
     ]
   ],
   "music": [],
+  "tones": [
+    {
+      "sound": "room_tone_indoor",
+      "src": "audio/tones/room_tone_indoor.wav",
+      "from": 0,
+      "to": 999
+    }
+  ],
   "silences": []
 }

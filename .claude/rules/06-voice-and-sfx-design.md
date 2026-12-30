@@ -75,30 +75,48 @@ the references mostly **don't** use risers, they use a drop. so the drop is the 
 | number ticking | one tick per change, max 12 a second |
 
 - double the impact speed = about **+6 dB** `[own]`
-- same sound twice within 2s: change pitch by 3 to 6% with a seed
+- same sound twice within 2s: change pitch by 1 to 5% with a seed, the player does it
 - big stuff is low, small stuff is high
 - one sound owned by the hero, one by the enemy `[own]`
 
 ## 4. mix
 
-| layer | level against the voice `[own]` |
+**`.claude/skills/studio-sound-engineer/SKILL.md` owns the mix.** load it before touching sound. where it differs from this file on levels, eq, ducking, panning or mastering, the skill wins. all of it is built in, don't rebuild it and don't mix by hand:
+
+| where | does |
 |---|---|
-| voice | 0, the reference |
-| big hits | +3 to +6, never over a word |
-| small effects | -8 to -12 |
-| music, no voice | volume **0.38** |
-| **music under voice** | volume **0.12** |
+| `scripts/mix_bus.py` | eq, level and panning of every clip, baked into its render copy |
+| `scripts/build_timeline.py` | bus per clip, room tone, early music, stinger timing |
+| `audioMix.ts` + `AudioSyncTrack.tsx` | ducking, voice pocket, crossfades, silence, footsteps |
+| `scripts/master.py` | the final pass |
 
-`renderer/src/engine/audioMix.ts` does all of this, don't rebuild it:
+**levels before mastering.** short sounds are measured by their loudest 0.4s, the rest by overall lufs. a ceiling is the highest sample, for music the loudest 0.4s
 
-- every theme is first matched to -16 LUFS, so 0.38 and 0.12 mean the same for all of them
-- music is down 9 frames before the first word and takes 30 to come back up
-- gaps under 60 frames between lines: stay down, or it pumps. a 0.8s joke pause is 48, so music stays low through it
-- theme to theme is a **15 frame crossfade**
-- **before every punchline the music is cut 0.3s early.** any line with a pause of 0.5s or more counts as one, so `[PAUSE: 0.8s]` does it by itself. `"music_track": "KEEP"` on the line turns it off, only for a pause that isn't a joke
-- a cut drops music to exactly 0 in **3 frames**, and it comes back in 15
-- duck music and beds only. never duck hits, just move them off the words
-- final: about **-14 LUFS**, peaks under **-1 dBTP**. that's what most mixing guides say for youtube `[ext]`, no official page was found
+| layer | level | ceiling | library folder |
+|---|---|---|---|
+| voice | -16 | -3 | |
+| big effects, stingers | -11.5 | -3 | `impacts` `whooshes` `ui_money` `comedy` |
+| foley | -23 | -18 | `foley` |
+| music under a voice, volume **0.12** | about -29.5 | -26 | |
+| music alone, volume **0.38** | about -19.5 | -15 | |
+| room tone | -40 | -26 | `ambience` |
+
+- `gainDb` on a cue still works, but never past the ceiling
+- big effects belong in the gaps, voice lines wait for them. one marked `"under": true` drops 12 dB by itself. a stinger drops when the next line starts
+- music is down 7 frames before the first word and takes 21 to come back. gaps under 60 frames stay down, or it pumps
+- while someone talks the music fades to a copy with a -3.5 dB hole at 2.5 kHz
+- theme to theme is a **24 frame crossfade**. the new music starts **6 frames before the cut**
+- an effect may start up to 8 frames before its scene: `"at": -6`. only for whooshes and pre-laps, a hit stays on its contact frame
+- `"pan": -0.35` to `0.35` on effects only. voices, music and stingers stay in the middle
+- **voices always play at 1.00x speed**
+- steps: up to 5% speed and 2.5 dB off. pass the camera zoom with the contact frames and wide shots get quieter steps. the same effect again within 2s is varied too
+- room tone plays under everything. `"ambience": "<library sound>"` on a scene changes it
+- **before every punchline music and room tone are cut to exactly 0**, over 3 frames, then 0.3s of real silence. any line with a pause of 0.5s or more counts, so `[PAUSE: 0.8s]` does it by itself. `"music_track": "KEEP"` on the line turns it off, only for a pause that isn't a joke. it comes back in 15 frames
+- a stinger `at end` starts 0.1s after the last word
+
+**mastering, after every render.** `npm run render:4k` does it by itself. any other render: `python3 scripts/master.py renders/<file>.mp4`. it writes `<file>_master.mp4` at **-14 LUFS, -1 dBTP or lower** and fails if it can't. **only ever deliver the `_master` file**
+
+- youtube turns loud videos down but doesn't turn quiet ones up, and it doesn't squash them `[ext]`. no official page was found for the -14
 - check on a phone speaker and on mute
 
 ## 5. making the audio
@@ -141,7 +159,7 @@ add `--scenes b001,b002` to `--todo` for a small test. if a main download link i
 - names say what it is: `footstep_run_sneaker`, not `sound_12`. one sound per file, nothing baked together
 - never edit `sfx_library.json` by hand. `sfx_library.py check` runs with `npm test`
 
-**footsteps:** the library holds **one single step**. a cue with `"steps": "hero"` plays it on every frame that character's foot lands. pass the real contacts: `<AudioSyncTrack strides={{ "<scene>/hero": footfalls(...) }} />`. never place steps by hand and never use a recorded loop of walking. each step gets its own speed (1 to 4% off) and volume, left and right lean opposite ways
+**footsteps:** the library holds **one single step**. a cue with `"steps": "hero"` plays it on every frame that character's foot lands. pass the real contacts: `<AudioSyncTrack strides={{ "<scene>/hero": footfalls(...) }} />`. never place steps by hand and never use a recorded loop of walking. each step gets its own speed (1 to 5% off) and volume (2.5 dB at most), left and right lean opposite ways
 
 ### scoring: signature themes + custom tracks
 
@@ -198,7 +216,7 @@ stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute.
 
 - **exact gaps:** start a line with `[PAUSE: 0.8s]` or `[TIGHT CUT: 0.05s]`. it's silence on the timeline and never goes to the voice. without a tag the gap is `gapFrames`
 - a line with no `at` plays right after the line before it. no `speaker` means narrator
-- a scene with no `music_track` or `mood` keeps the last one. `SILENCE` on a scene mutes all of it. on a line it mutes from 0.3s before the line until it's said
+- a scene with no `music_track` or `mood` keeps the last one. `SILENCE` on a scene mutes all of it. on a line it mutes from 0.35s before the line until it's said
 - `stinger` can be just a name, then it plays on the scene's first frame. `"at"` takes a frame or `"end"`, right after the last word
 - `"under": true` on an effect lets voices play over it. never use it on the 3 biggest hits
 - `at` counts from the start of the scene
@@ -213,5 +231,6 @@ stingers: `record_scratch`, `sad_trombone`, `victory_fanfare`. max one a minute.
 - [ ] the loudest peak isn't on the biggest picture
 - [ ] there's no real silence in the first minute
 - [ ] `build_timeline.py --final` fails
+- [ ] the file wasn't mastered, or `master.py` failed
 - [ ] a theme plays under a mood it doesn't fit
 - [ ] any voice line only repeats what's on screen

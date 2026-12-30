@@ -79,7 +79,7 @@ def scenes_from(plan):
             cues.append({"id": f"{beat}-v{i + 1}", "speaker": who, "text": f"{gap + ' ' if gap else ''}{spoken(words)}"})
         for i, (sound, at) in enumerate(sounds_from(cells[-1])):
             effect = {"id": f"{beat}-s{i + 1}", "at": at, "text": f"[SFX: {sound}]", "seconds": 1.5}
-            cues.append(effect if silent else {**effect, "under": True, "gainDb": -6})
+            cues.append(effect if silent else {**effect, "under": True})
         scene = {"id": beat, "frames": (c * 60 + d - a * 60 - b) * 60, "tailFrames": 0, **tags.pop(f"{a}:{b:02d}", {}), "cues": cues}
         scenes.append(scene)
     if not scenes:

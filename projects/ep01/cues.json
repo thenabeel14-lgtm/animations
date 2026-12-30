@@ -2,7 +2,7 @@
   "fps": 60,
   "gapFrames": 9,
   "wpm": 190,
-  "planStamp": "30179e7cb8b9",
+  "planStamp": "d11ce5511310",
   "custom_music": {
     "poverty_violin": "Overly dramatic sad solo violin over sparse, slow piano, instrumental. Mock tragic poverty montage, 70 BPM, melodramatic and slightly out of tune for comedy, dry and close. Steady level, no big build.",
     "rocket_countdown": "Tense rocket launch countdown instrumental with ticking percussion, pulsing low synth and a snare roll that keeps climbing. 140 BPM, rising the whole way, then a bright brass blast in the last three seconds."
@@ -25,16 +25,14 @@
           "at": 0,
           "text": "[SFX: sneaker squeal]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b001-s2",
           "at": 30,
           "text": "[SFX: tiny choir]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -58,16 +56,14 @@
           "at": 0,
           "text": "[SFX: whistle]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b002-s2",
           "at": 30,
           "text": "[SFX: paper slam]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -86,16 +82,14 @@
           "at": 0,
           "text": "[SFX: pen scratch]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b003-s2",
           "at": 30,
           "text": "[SFX: low boom]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -129,8 +123,7 @@
           "at": 0,
           "text": "[SFX: paper thwap]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -161,24 +154,21 @@
           "at": 0,
           "text": "[SFX: sheet whoosh]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b005-s2",
           "at": 30,
           "text": "[SFX: trapdoor]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b005-s3",
           "at": 60,
           "text": "[SFX: fading yell]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -204,8 +194,7 @@
           "at": 0,
           "text": "[SFX: spring boing]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -236,8 +225,7 @@
           "at": 0,
           "text": "[SFX: light switch clunk]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -266,8 +254,7 @@
           "at": 0,
           "text": "[SFX: single plip]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -291,8 +278,7 @@
           "at": 0,
           "text": "[SFX: cricket chirp]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -321,8 +307,7 @@
           "at": 0,
           "text": "[SFX: safe dial clicks]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -351,8 +336,7 @@
           "at": 0,
           "text": "[SFX: receipt printer]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -378,16 +362,14 @@
           "at": 0,
           "text": "[SFX: cash flutter]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b012-s2",
           "at": 30,
           "text": "[SFX: nose squeak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -408,8 +390,7 @@
           "at": 0,
           "text": "[SFX: floorboard creak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -438,8 +419,7 @@
           "at": 0,
           "text": "[SFX: heartbeat]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -463,8 +443,7 @@
           "at": 0,
           "text": "[SFX: soft zwip]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -488,8 +467,7 @@
           "at": 0,
           "text": "[SFX: shrink pop]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -521,8 +499,7 @@
           "at": 0,
           "text": "[SFX: record scratch]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -551,8 +528,7 @@
           "at": 0,
           "text": "[SFX: tiny metal tink]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -576,8 +552,7 @@
           "at": 0,
           "text": "[SFX: needle tick]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -601,8 +576,7 @@
           "at": 0,
           "text": "[SFX: page flutter]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -623,8 +597,7 @@
           "at": 0,
           "text": "[SFX: party horn]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -664,8 +637,7 @@
           "at": 0,
           "text": "[SFX: ant-size squeak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -694,8 +666,7 @@
           "at": 0,
           "text": "[SFX: tape measure snap]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -724,16 +695,14 @@
           "at": 0,
           "text": "[SFX: tire screech]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b025-s2",
           "at": 30,
           "text": "[SFX: electric hum]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -757,8 +726,7 @@
           "at": 0,
           "text": "[SFX: whistle squashed mid-blow]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -789,8 +757,7 @@
           "at": 0,
           "text": "[SFX: rising whine]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -814,16 +781,14 @@
           "at": 0,
           "text": "[SFX: button slam]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b028-s2",
           "at": 30,
           "text": "[SFX: ignition]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -847,8 +812,7 @@
           "at": 0,
           "text": "[SFX: triumphant brass]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -916,8 +880,7 @@
           "at": 0,
           "text": "[SFX: slide whistle down]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -943,16 +906,14 @@
           "at": 0,
           "text": "[SFX: counter spins down]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b033-s2",
           "at": 30,
           "text": "[SFX: clunk]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -981,8 +942,7 @@
           "at": 0,
           "text": "[SFX: wheels rolling by]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1016,16 +976,14 @@
           "at": 0,
           "text": "[SFX: marker squeak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b035-s2",
           "at": 30,
           "text": "[SFX: fuse fizz]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1054,24 +1012,21 @@
           "at": 0,
           "text": "[SFX: tiny ignition]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b036-s2",
           "at": 30,
           "text": "[SFX: giant sneeze]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b036-s3",
           "at": 60,
           "text": "[SFX: sad pop]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1097,8 +1052,7 @@
           "at": 0,
           "text": "[SFX: clock tick]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1127,8 +1081,7 @@
           "at": 0,
           "text": "[SFX: mass paper thud]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1157,16 +1110,14 @@
           "at": 0,
           "text": "[SFX: small roll]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b039-s2",
           "at": 30,
           "text": "[SFX: light bulb pop]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1197,8 +1148,7 @@
           "at": 0,
           "text": "[SFX: cricket chirp]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1222,16 +1172,14 @@
           "at": 0,
           "text": "[SFX: grunts]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b041-s2",
           "at": 30,
           "text": "[SFX: casual humming]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1255,8 +1203,7 @@
           "at": 0,
           "text": "[SFX: sad clink]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1275,16 +1222,14 @@
           "at": 0,
           "text": "[SFX: tall stack thunk]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b043-s2",
           "at": 30,
           "text": "[SFX: tiny tick]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1313,8 +1258,7 @@
           "at": 0,
           "text": "[SFX: hair spring boing]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1343,16 +1287,14 @@
           "at": 0,
           "text": "[SFX: skate roll]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b045-s2",
           "at": 30,
           "text": "[SFX: crash]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1376,8 +1318,7 @@
           "at": 0,
           "text": "[SFX: awkward violin]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1406,8 +1347,7 @@
           "at": 0,
           "text": "[SFX: distant rumble]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1437,8 +1377,7 @@
           "at": 0,
           "text": "[SFX: ice crack]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1462,8 +1401,7 @@
           "at": 0,
           "text": "[SFX: freight train rumble]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1487,16 +1425,14 @@
           "at": 0,
           "text": "[SFX: deep roll]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b050-s2",
           "at": 30,
           "text": "[SFX: car alarms]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1522,8 +1458,7 @@
           "at": 0,
           "text": "[SFX: enormous soft fwump]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1552,8 +1487,7 @@
           "at": 0,
           "text": "[SFX: whistle]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1583,8 +1517,7 @@
           "at": 0,
           "text": "[SFX: buzzer]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1613,8 +1546,7 @@
           "at": 0,
           "text": "[SFX: lever clunk]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1638,16 +1570,14 @@
           "at": 0,
           "text": "[SFX: tape squeal]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b055-s2",
           "at": 30,
           "text": "[SFX: birdsong]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1686,8 +1616,7 @@
           "at": 0,
           "text": "[SFX: rushing water]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1716,16 +1645,14 @@
           "at": 0,
           "text": "[SFX: hair dryer roar]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b058-s2",
           "at": 30,
           "text": "[SFX: plug pop]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1749,8 +1676,7 @@
           "at": 0,
           "text": "[SFX: one soft ping]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1774,8 +1700,7 @@
           "at": 0,
           "text": "[SFX: ping ping ping]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1799,8 +1724,7 @@
           "at": 0,
           "text": "[SFX: thunder crack]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1824,8 +1748,7 @@
           "at": 0,
           "text": "[SFX: slow drip]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1845,8 +1768,7 @@
           "at": 0,
           "text": "[SFX: rain]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1872,8 +1794,7 @@
           "at": 0,
           "text": "[SFX: angelic choir]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1902,8 +1823,7 @@
           "at": 0,
           "text": "[SFX: heartbeat]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1934,24 +1854,21 @@
           "at": 0,
           "text": "[SFX: door smash]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b066-s2",
           "at": 30,
           "text": "[SFX: whistle]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b066-s3",
           "at": 60,
           "text": "[SFX: splash]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -1970,16 +1887,14 @@
           "at": 0,
           "text": "[SFX: stamp thud]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b067-s2",
           "at": 30,
           "text": "[SFX: bigger stamp thud]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2005,8 +1920,7 @@
           "at": 0,
           "text": "[SFX: card reader beep]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2035,8 +1949,7 @@
           "at": 0,
           "text": "[SFX: chip crunch]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2062,16 +1975,14 @@
           "at": 0,
           "text": "[SFX: warm swell]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b070-s2",
           "at": 30,
           "text": "[SFX: birds return]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2100,8 +2011,7 @@
           "at": 0,
           "text": "[SFX: low hum]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2127,8 +2037,7 @@
           "at": 0,
           "text": "[SFX: three soft clicks]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2157,8 +2066,7 @@
           "at": 0,
           "text": "[SFX: low boom]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2184,8 +2092,7 @@
           "at": 0,
           "text": "[SFX: heist bass line]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2214,8 +2121,7 @@
           "at": 0,
           "text": "[SFX: mouth-made engine noises]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2239,8 +2145,7 @@
           "at": 0,
           "text": "[SFX: chain clang]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2264,8 +2169,7 @@
           "at": 0,
           "text": "[SFX: metal growl]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2299,8 +2203,7 @@
           "at": 0,
           "text": "[SFX: accordion wheeze]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2351,8 +2254,7 @@
           "at": 0,
           "text": "[SFX: branding-iron sizzle]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2381,8 +2283,7 @@
           "at": 0,
           "text": "[SFX: metal snip]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2408,16 +2309,14 @@
           "at": 0,
           "text": "[SFX: laser hum]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b082-s2",
           "at": 30,
           "text": "[SFX: choir stab]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2446,8 +2345,7 @@
           "at": 0,
           "text": "[SFX: rope creak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2476,24 +2374,21 @@
           "at": 0,
           "text": "[SFX: giant sneeze]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b084-s2",
           "at": 30,
           "text": "[SFX: rope zing]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b084-s3",
           "at": 60,
           "text": "[SFX: 40 fast blips]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2522,8 +2417,7 @@
           "at": 0,
           "text": "[SFX: disco sting]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2549,16 +2443,14 @@
           "at": 0,
           "text": "[SFX: vault creak]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b086-s2",
           "at": 30,
           "text": "[SFX: one cough of dust]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2582,24 +2474,21 @@
           "at": 0,
           "text": "[SFX: coin]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b087-s2",
           "at": 30,
           "text": "[SFX: coin]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b087-s3",
           "at": 60,
           "text": "[SFX: brighter coin]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2628,8 +2517,7 @@
           "at": 0,
           "text": "[SFX: whistle]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2655,24 +2543,21 @@
           "at": 0,
           "text": "[SFX: chain snap]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b089-s2",
           "at": 30,
           "text": "[SFX: ball roll]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b089-s3",
           "at": 60,
           "text": "[SFX: crunch]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2701,16 +2586,14 @@
           "at": 0,
           "text": "[SFX: starting beeps]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b090-s2",
           "at": 30,
           "text": "[SFX: squeaky polish]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2736,16 +2619,14 @@
           "at": 0,
           "text": "[SFX: tape snap]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         },
         {
           "id": "b091-s2",
           "at": 30,
           "text": "[SFX: crowd pop]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2774,8 +2655,7 @@
           "at": 0,
           "text": "[SFX: thousand-marble rumble]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2801,8 +2681,7 @@
           "at": 0,
           "text": "[SFX: rising chime wave]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2831,8 +2710,7 @@
           "at": 0,
           "text": "[SFX: tiny squeaky roll]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2863,8 +2741,7 @@
           "at": 0,
           "text": "[SFX: riser]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2899,8 +2776,7 @@
           "at": 0,
           "text": "[SFX: ba-dump]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2920,8 +2796,7 @@
           "at": 0,
           "text": "[SFX: one clean bell]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     },
@@ -2952,8 +2827,7 @@
           "at": 0,
           "text": "[SFX: one tiny crunch]",
           "seconds": 1.5,
-          "under": true,
-          "gainDb": -6
+          "under": true
         }
       ]
     }

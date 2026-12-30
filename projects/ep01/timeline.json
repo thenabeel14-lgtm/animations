@@ -907,7 +907,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "sneaker squeal"
     },
     {
@@ -934,7 +934,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tiny choir"
     },
     {
@@ -947,7 +947,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "whistle"
     },
     {
@@ -974,7 +974,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "paper slam"
     },
     {
@@ -1001,7 +1001,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "pen scratch"
     },
     {
@@ -1028,7 +1028,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "low boom"
     },
     {
@@ -1041,7 +1041,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "paper thwap"
     },
     {
@@ -1110,7 +1110,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "sheet whoosh"
     },
     {
@@ -1137,7 +1137,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "trapdoor"
     },
     {
@@ -1150,7 +1150,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "fading yell"
     },
     {
@@ -1191,7 +1191,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "spring boing"
     },
     {
@@ -1232,7 +1232,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "light switch clunk"
     },
     {
@@ -1287,7 +1287,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "single plip"
     },
     {
@@ -1340,9 +1340,9 @@
       "frames": 83,
       "trim": 8,
       "ms": 1515,
-      "src": "audio/sfx/comedy/cricket_chirp.mp3",
+      "src": "audio/sfx/comedy/cricket_chirp.wav",
       "asset": "assets/sfx/comedy/cricket_chirp.mp3",
-      "gainDb": -0.5,
+      "gainDb": -12,
       "text": "cricket chirp"
     },
     {
@@ -1383,7 +1383,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "safe dial clicks"
     },
     {
@@ -1438,7 +1438,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "receipt printer"
     },
     {
@@ -1493,7 +1493,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "cash flutter"
     },
     {
@@ -1520,7 +1520,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "nose squeak"
     },
     {
@@ -1547,7 +1547,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "floorboard creak"
     },
     {
@@ -1574,7 +1574,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "heartbeat"
     },
     {
@@ -1629,7 +1629,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "soft zwip"
     },
     {
@@ -1670,7 +1670,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "shrink pop"
     },
     {
@@ -1711,7 +1711,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "record scratch"
     },
     {
@@ -1736,9 +1736,9 @@
       "frames": 75,
       "trim": 16,
       "ms": 1515,
-      "src": "audio/music/record_scratch.mp3",
+      "src": "audio/music/record_scratch.wav",
       "asset": "assets/music/stingers/record_scratch.mp3",
-      "gainDb": -5.0,
+      "gainDb": 0,
       "text": "record_scratch"
     },
     {
@@ -1779,7 +1779,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tiny metal tink"
     },
     {
@@ -1834,7 +1834,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "needle tick"
     },
     {
@@ -1875,7 +1875,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "page flutter"
     },
     {
@@ -1916,7 +1916,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "party horn"
     },
     {
@@ -1956,7 +1956,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ant-size squeak"
     },
     {
@@ -1997,7 +1997,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tape measure snap"
     },
     {
@@ -2052,7 +2052,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tire screech"
     },
     {
@@ -2079,7 +2079,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "electric hum"
     },
     {
@@ -2120,7 +2120,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "whistle squashed mid-blow"
     },
     {
@@ -2161,7 +2161,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rising whine"
     },
     {
@@ -2216,7 +2216,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "button slam"
     },
     {
@@ -2243,7 +2243,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ignition"
     },
     {
@@ -2270,7 +2270,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "triumphant brass"
     },
     {
@@ -2365,7 +2365,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "slide whistle down"
     },
     {
@@ -2420,7 +2420,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "counter spins down"
     },
     {
@@ -2447,7 +2447,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "clunk"
     },
     {
@@ -2474,7 +2474,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "wheels rolling by"
     },
     {
@@ -2529,7 +2529,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "marker squeak"
     },
     {
@@ -2556,7 +2556,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "fuse fizz"
     },
     {
@@ -2611,7 +2611,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tiny ignition"
     },
     {
@@ -2638,7 +2638,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "giant sneeze"
     },
     {
@@ -2651,7 +2651,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "sad pop"
     },
     {
@@ -2692,7 +2692,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "clock tick"
     },
     {
@@ -2733,7 +2733,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "mass paper thud"
     },
     {
@@ -2788,7 +2788,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "small roll"
     },
     {
@@ -2815,7 +2815,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "light bulb pop"
     },
     {
@@ -2854,9 +2854,9 @@
       "frames": 83,
       "trim": 8,
       "ms": 1515,
-      "src": "audio/sfx/comedy/cricket_chirp.mp3",
+      "src": "audio/sfx/comedy/cricket_chirp.wav",
       "asset": "assets/sfx/comedy/cricket_chirp.mp3",
-      "gainDb": -0.5,
+      "gainDb": -12,
       "text": "cricket chirp"
     },
     {
@@ -2911,7 +2911,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "grunts"
     },
     {
@@ -2938,7 +2938,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "casual humming"
     },
     {
@@ -2965,7 +2965,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "sad clink"
     },
     {
@@ -3006,7 +3006,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tall stack thunk"
     },
     {
@@ -3033,7 +3033,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tiny tick"
     },
     {
@@ -3046,7 +3046,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "hair spring boing"
     },
     {
@@ -3101,7 +3101,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "skate roll"
     },
     {
@@ -3128,7 +3128,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "crash"
     },
     {
@@ -3169,7 +3169,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "awkward violin"
     },
     {
@@ -3210,7 +3210,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "distant rumble"
     },
     {
@@ -3265,7 +3265,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ice crack"
     },
     {
@@ -3300,13 +3300,13 @@
       "id": "b048-stinger",
       "kind": "stinger",
       "scene": "b048",
-      "from": 16881,
+      "from": 16887,
       "frames": 123,
       "trim": 0,
       "ms": 2038,
-      "src": "audio/music/victory_fanfare.mp3",
+      "src": "audio/music/victory_fanfare.wav",
       "asset": "assets/music/stingers/victory_fanfare.mp3",
-      "gainDb": -2.2,
+      "gainDb": 0,
       "text": "victory_fanfare"
     },
     {
@@ -3319,7 +3319,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "freight train rumble"
     },
     {
@@ -3360,7 +3360,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "deep roll"
     },
     {
@@ -3387,7 +3387,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "car alarms"
     },
     {
@@ -3414,7 +3414,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "enormous soft fwump"
     },
     {
@@ -3455,7 +3455,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "whistle"
     },
     {
@@ -3510,7 +3510,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "buzzer"
     },
     {
@@ -3545,13 +3545,13 @@
       "id": "b053-stinger",
       "kind": "stinger",
       "scene": "b053",
-      "from": 18720,
+      "from": 18726,
       "frames": 123,
       "trim": 0,
       "ms": 2038,
-      "src": "audio/music/sad_trombone.mp3",
+      "src": "audio/music/sad_trombone.wav",
       "asset": "assets/music/stingers/sad_trombone.mp3",
-      "gainDb": 5.4,
+      "gainDb": 0,
       "text": "sad_trombone"
     },
     {
@@ -3564,7 +3564,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "lever clunk"
     },
     {
@@ -3619,7 +3619,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tape squeal"
     },
     {
@@ -3646,7 +3646,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "birdsong"
     },
     {
@@ -3687,7 +3687,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rushing water"
     },
     {
@@ -3728,7 +3728,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "hair dryer roar"
     },
     {
@@ -3755,7 +3755,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "plug pop"
     },
     {
@@ -3796,7 +3796,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "one soft ping"
     },
     {
@@ -3837,7 +3837,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ping ping ping"
     },
     {
@@ -3878,7 +3878,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "thunder crack"
     },
     {
@@ -3919,7 +3919,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "slow drip"
     },
     {
@@ -3960,7 +3960,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rain"
     },
     {
@@ -3987,7 +3987,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "angelic choir"
     },
     {
@@ -4028,7 +4028,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "heartbeat"
     },
     {
@@ -4083,7 +4083,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "door smash"
     },
     {
@@ -4110,7 +4110,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "whistle"
     },
     {
@@ -4123,7 +4123,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "splash"
     },
     {
@@ -4164,7 +4164,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "stamp thud"
     },
     {
@@ -4191,7 +4191,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "bigger stamp thud"
     },
     {
@@ -4204,7 +4204,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "card reader beep"
     },
     {
@@ -4245,7 +4245,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "chip crunch"
     },
     {
@@ -4300,7 +4300,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "warm swell"
     },
     {
@@ -4327,7 +4327,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "birds return"
     },
     {
@@ -4354,7 +4354,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "low hum"
     },
     {
@@ -4409,7 +4409,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "three soft clicks"
     },
     {
@@ -4450,7 +4450,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "low boom"
     },
     {
@@ -4505,7 +4505,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "heist bass line"
     },
     {
@@ -4546,7 +4546,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "mouth-made engine noises"
     },
     {
@@ -4601,7 +4601,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "chain clang"
     },
     {
@@ -4642,7 +4642,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "metal growl"
     },
     {
@@ -4683,7 +4683,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "accordion wheeze"
     },
     {
@@ -4778,7 +4778,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "branding-iron sizzle"
     },
     {
@@ -4833,7 +4833,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "metal snip"
     },
     {
@@ -4888,7 +4888,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "laser hum"
     },
     {
@@ -4915,7 +4915,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "choir stab"
     },
     {
@@ -4942,7 +4942,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rope creak"
     },
     {
@@ -4997,7 +4997,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "giant sneeze"
     },
     {
@@ -5010,7 +5010,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rope zing"
     },
     {
@@ -5037,7 +5037,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "40 fast blips"
     },
     {
@@ -5078,7 +5078,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "disco sting"
     },
     {
@@ -5133,7 +5133,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "vault creak"
     },
     {
@@ -5160,7 +5160,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "one cough of dust"
     },
     {
@@ -5187,7 +5187,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "coin"
     },
     {
@@ -5214,7 +5214,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "coin"
     },
     {
@@ -5227,7 +5227,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "brighter coin"
     },
     {
@@ -5254,7 +5254,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "whistle"
     },
     {
@@ -5309,7 +5309,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "chain snap"
     },
     {
@@ -5336,7 +5336,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ball roll"
     },
     {
@@ -5349,7 +5349,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "crunch"
     },
     {
@@ -5376,7 +5376,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "starting beeps"
     },
     {
@@ -5403,7 +5403,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "squeaky polish"
     },
     {
@@ -5444,7 +5444,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tape snap"
     },
     {
@@ -5471,7 +5471,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "crowd pop"
     },
     {
@@ -5498,7 +5498,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "thousand-marble rumble"
     },
     {
@@ -5553,7 +5553,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "rising chime wave"
     },
     {
@@ -5594,7 +5594,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "tiny squeaky roll"
     },
     {
@@ -5649,7 +5649,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "riser"
     },
     {
@@ -5717,7 +5717,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "ba-dump"
     },
     {
@@ -5744,7 +5744,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "one clean bell"
     },
     {
@@ -5771,7 +5771,7 @@
       "ms": null,
       "src": null,
       "asset": null,
-      "gainDb": -6,
+      "gainDb": 0,
       "text": "one tiny crunch"
     },
     {
@@ -6047,299 +6047,369 @@
     {
       "track": "max_capers",
       "from": 0,
-      "to": 1200,
+      "to": 1194,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "gizmo_lab",
-      "from": 1200,
-      "to": 1560,
+      "from": 1194,
+      "to": 1554,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "max_capers",
-      "from": 1560,
-      "to": 1980,
+      "from": 1554,
+      "to": 1974,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "bgm:poverty_violin",
-      "from": 1980,
-      "to": 3840,
+      "from": 1974,
+      "to": 3834,
       "loop": false,
       "asset": null,
-      "src": null
+      "src": null,
+      "pocket": null,
+      "gainDb": 0
     },
     {
       "track": "max_capers",
-      "from": 3840,
-      "to": 4200,
+      "from": 3834,
+      "to": 4194,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "dark_horror",
-      "from": 4200,
-      "to": 5460,
+      "from": 4194,
+      "to": 5454,
       "loop": true,
       "asset": "assets/music/05_theme_dark_horror.mp3",
-      "src": "audio/music/05_theme_dark_horror.wav"
+      "src": "audio/music/05_theme_dark_horror.wav",
+      "pocket": "audio/music/05_theme_dark_horror-pocket.wav",
+      "gainDb": 0.0
     },
     {
       "track": "gizmo_lab",
-      "from": 5460,
-      "to": 6906,
+      "from": 5454,
+      "to": 6900,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "epic_payoff",
-      "from": 6906,
-      "to": 7386,
+      "from": 6900,
+      "to": 7380,
       "loop": true,
       "asset": "assets/music/06_theme_epic_payoff.mp3",
-      "src": "audio/music/06_theme_epic_payoff.wav"
+      "src": "audio/music/06_theme_epic_payoff.wav",
+      "pocket": "audio/music/06_theme_epic_payoff-pocket.wav",
+      "gainDb": 2.4
     },
     {
       "track": "max_capers",
-      "from": 7386,
-      "to": 9006,
+      "from": 7380,
+      "to": 9000,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "bgm:rocket_countdown",
-      "from": 9006,
-      "to": 10386,
+      "from": 9000,
+      "to": 10380,
       "loop": false,
       "asset": null,
-      "src": null
+      "src": null,
+      "pocket": null,
+      "gainDb": 0
     },
     {
       "track": "danger_panic",
-      "from": 10386,
-      "to": 10686,
+      "from": 10380,
+      "to": 10680,
       "loop": true,
       "asset": "assets/music/04_theme_danger_panic.mp3",
-      "src": "audio/music/04_theme_danger_panic.wav"
+      "src": "audio/music/04_theme_danger_panic.wav",
+      "pocket": "audio/music/04_theme_danger_panic-pocket.wav",
+      "gainDb": 2.6
     },
     {
       "track": "max_capers",
-      "from": 10686,
-      "to": 12306,
+      "from": 10680,
+      "to": 12300,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "gizmo_lab",
-      "from": 12306,
-      "to": 13506,
+      "from": 12300,
+      "to": 13500,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "max_capers",
-      "from": 13506,
-      "to": 16626,
+      "from": 13500,
+      "to": 16620,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "epic_payoff",
-      "from": 16626,
-      "to": 17586,
+      "from": 16620,
+      "to": 17580,
       "loop": true,
       "asset": "assets/music/06_theme_epic_payoff.mp3",
-      "src": "audio/music/06_theme_epic_payoff.wav"
+      "src": "audio/music/06_theme_epic_payoff.wav",
+      "pocket": "audio/music/06_theme_epic_payoff-pocket.wav",
+      "gainDb": 2.4
     },
     {
       "track": "max_capers",
-      "from": 17586,
-      "to": 19686,
+      "from": 17580,
+      "to": 19680,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "dark_horror",
-      "from": 19686,
-      "to": 21966,
+      "from": 19680,
+      "to": 21960,
       "loop": true,
       "asset": "assets/music/05_theme_dark_horror.mp3",
-      "src": "audio/music/05_theme_dark_horror.wav"
+      "src": "audio/music/05_theme_dark_horror.wav",
+      "pocket": "audio/music/05_theme_dark_horror-pocket.wav",
+      "gainDb": 0.0
     },
     {
       "track": "heist_sneak",
-      "from": 21966,
-      "to": 22746,
+      "from": 21960,
+      "to": 22740,
       "loop": true,
       "asset": "assets/music/03_theme_heist_sneak.mp3",
-      "src": "audio/music/03_theme_heist_sneak.wav"
+      "src": "audio/music/03_theme_heist_sneak.wav",
+      "pocket": "audio/music/03_theme_heist_sneak-pocket.wav",
+      "gainDb": 6.4
     },
     {
       "track": "danger_panic",
-      "from": 22746,
-      "to": 23466,
+      "from": 22740,
+      "to": 23460,
       "loop": true,
       "asset": "assets/music/04_theme_danger_panic.mp3",
-      "src": "audio/music/04_theme_danger_panic.wav"
+      "src": "audio/music/04_theme_danger_panic.wav",
+      "pocket": "audio/music/04_theme_danger_panic-pocket.wav",
+      "gainDb": 2.6
     },
     {
       "track": "max_capers",
-      "from": 23466,
-      "to": 24186,
+      "from": 23460,
+      "to": 24180,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "epic_payoff",
-      "from": 24186,
-      "to": 24966,
+      "from": 24180,
+      "to": 24960,
       "loop": true,
       "asset": "assets/music/06_theme_epic_payoff.mp3",
-      "src": "audio/music/06_theme_epic_payoff.wav"
+      "src": "audio/music/06_theme_epic_payoff.wav",
+      "pocket": "audio/music/06_theme_epic_payoff-pocket.wav",
+      "gainDb": 2.4
     },
     {
       "track": "gizmo_lab",
-      "from": 24966,
-      "to": 25926,
+      "from": 24960,
+      "to": 25920,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "heist_sneak",
-      "from": 25926,
-      "to": 28026,
+      "from": 25920,
+      "to": 28020,
       "loop": true,
       "asset": "assets/music/03_theme_heist_sneak.mp3",
-      "src": "audio/music/03_theme_heist_sneak.wav"
+      "src": "audio/music/03_theme_heist_sneak.wav",
+      "pocket": "audio/music/03_theme_heist_sneak-pocket.wav",
+      "gainDb": 6.4
     },
     {
       "track": "gizmo_lab",
-      "from": 28026,
-      "to": 28926,
+      "from": 28020,
+      "to": 28920,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "heist_sneak",
-      "from": 28926,
-      "to": 30486,
+      "from": 28920,
+      "to": 30480,
       "loop": true,
       "asset": "assets/music/03_theme_heist_sneak.mp3",
-      "src": "audio/music/03_theme_heist_sneak.wav"
+      "src": "audio/music/03_theme_heist_sneak.wav",
+      "pocket": "audio/music/03_theme_heist_sneak-pocket.wav",
+      "gainDb": 6.4
     },
     {
       "track": "max_capers",
-      "from": 30486,
-      "to": 31746,
+      "from": 30480,
+      "to": 31740,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
     },
     {
       "track": "danger_panic",
-      "from": 31746,
-      "to": 32406,
+      "from": 31740,
+      "to": 32400,
       "loop": true,
       "asset": "assets/music/04_theme_danger_panic.mp3",
-      "src": "audio/music/04_theme_danger_panic.wav"
+      "src": "audio/music/04_theme_danger_panic.wav",
+      "pocket": "audio/music/04_theme_danger_panic-pocket.wav",
+      "gainDb": 2.6
     },
     {
       "track": "gizmo_lab",
-      "from": 32406,
-      "to": 33306,
+      "from": 32400,
+      "to": 33300,
       "loop": true,
       "asset": "assets/music/02_theme_gizmo_lab.mp3",
-      "src": "audio/music/02_theme_gizmo_lab.wav"
+      "src": "audio/music/02_theme_gizmo_lab.wav",
+      "pocket": "audio/music/02_theme_gizmo_lab-pocket.wav",
+      "gainDb": 4.1
     },
     {
       "track": "epic_payoff",
-      "from": 33306,
-      "to": 34146,
+      "from": 33300,
+      "to": 34140,
       "loop": true,
       "asset": "assets/music/06_theme_epic_payoff.mp3",
-      "src": "audio/music/06_theme_epic_payoff.wav"
+      "src": "audio/music/06_theme_epic_payoff.wav",
+      "pocket": "audio/music/06_theme_epic_payoff-pocket.wav",
+      "gainDb": 2.4
     },
     {
       "track": "danger_panic",
-      "from": 34146,
-      "to": 34686,
+      "from": 34140,
+      "to": 34680,
       "loop": true,
       "asset": "assets/music/04_theme_danger_panic.mp3",
-      "src": "audio/music/04_theme_danger_panic.wav"
+      "src": "audio/music/04_theme_danger_panic.wav",
+      "pocket": "audio/music/04_theme_danger_panic-pocket.wav",
+      "gainDb": 2.6
     },
     {
       "track": "max_capers",
-      "from": 34686,
+      "from": 34680,
       "to": 35532,
       "loop": true,
       "asset": "assets/music/01_theme_max_capers.mp3",
-      "src": "audio/music/01_theme_max_capers.wav"
+      "src": "audio/music/01_theme_max_capers.wav",
+      "pocket": "audio/music/01_theme_max_capers-pocket.wav",
+      "gainDb": 5.5
+    }
+  ],
+  "tones": [
+    {
+      "sound": "room_tone_indoor",
+      "src": "audio/tones/room_tone_indoor.wav",
+      "from": 0,
+      "to": 35532
     }
   ],
   "silences": [
     [
-      929,
+      926,
       1013
     ],
     [
-      1732,
+      1729,
       1892
     ],
     [
-      2202,
+      2199,
       2324
     ],
     [
-      2553,
+      2550,
       2618
     ],
     [
-      2790,
+      2787,
       2950
     ],
     [
-      3213,
+      3210,
       3259
     ],
     [
-      3289,
+      3286,
       3392
     ],
     [
-      3683,
+      3680,
       3767
     ],
     [
-      4555,
+      4552,
       4658
     ],
     [
-      5556,
+      5553,
       5697
     ],
     [
-      5973,
+      5970,
       6057
     ],
     [
-      6702,
+      6699,
       6824
     ],
     [
@@ -6347,15 +6417,15 @@
       7386
     ],
     [
-      7956,
+      7953,
       8078
     ],
     [
-      8492,
+      8489,
       8538
     ],
     [
-      9133,
+      9130,
       9198
     ],
     [
@@ -6363,55 +6433,55 @@
       10146
     ],
     [
-      11123,
+      11120,
       11245
     ],
     [
-      11757,
+      11754,
       11841
     ],
     [
-      12070,
+      12067,
       12135
     ],
     [
-      12869,
+      12866,
       12972
     ],
     [
-      13536,
+      13533,
       13620
     ],
     [
-      14136,
+      14133,
       14201
     ],
     [
-      14379,
+      14376,
       14520
     ],
     [
-      15162,
+      15159,
       15322
     ],
     [
-      16466,
+      16463,
       16531
     ],
     [
-      17616,
+      17613,
       17776
     ],
     [
-      18225,
+      18222,
       18328
     ],
     [
-      18598,
+      18595,
       18720
     ],
     [
-      18939,
+      18936,
       19004
     ],
     [
@@ -6419,11 +6489,11 @@
       19686
     ],
     [
-      19858,
+      19855,
       19942
     ],
     [
-      20145,
+      20142,
       20267
     ],
     [
@@ -6431,51 +6501,51 @@
       21966
     ],
     [
-      22157,
+      22154,
       22222
     ],
     [
-      22422,
+      22419,
       22582
     ],
     [
-      23034,
+      23031,
       23099
     ],
     [
-      23676,
+      23673,
       23760
     ],
     [
-      23938,
+      23935,
       24041
     ],
     [
-      24680,
+      24677,
       24802
     ],
     [
-      25176,
+      25173,
       25298
     ],
     [
-      25725,
+      25722,
       25847
     ],
     [
-      26379,
+      26376,
       26482
     ],
     [
-      27197,
+      27194,
       27262
     ],
     [
-      27481,
+      27478,
       27565
     ],
     [
-      27670,
+      27667,
       27716
     ],
     [
@@ -6483,55 +6553,55 @@
       28026
     ],
     [
-      28362,
+      28359,
       28427
     ],
     [
-      28697,
+      28694,
       28743
     ],
     [
-      29508,
+      29505,
       29554
     ],
     [
-      29676,
+      29673,
       29779
     ],
     [
-      29878,
+      29875,
       29943
     ],
     [
-      30156,
+      30153,
       30259
     ],
     [
-      30696,
+      30693,
       30818
     ],
     [
-      31479,
+      31476,
       31582
     ],
     [
-      32199,
+      32196,
       32283
     ],
     [
-      32673,
+      32670,
       32776
     ],
     [
-      33209,
+      33206,
       33274
     ],
     [
-      33838,
+      33835,
       33884
     ],
     [
-      34368,
+      34365,
       34433
     ],
     [
@@ -6543,7 +6613,7 @@
       35226
     ],
     [
-      35448,
+      35445,
       35532
     ]
   ]

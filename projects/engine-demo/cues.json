@@ -21,15 +21,13 @@
           "id": "s01",
           "at": 172,
           "text": "[SFX: person runs into a concrete wall, one dull body thud, dry, no music]",
-          "seconds": 0.8,
-          "gainDb": 4
+          "seconds": 0.8
         },
         {
           "id": "f01",
           "at": 0,
           "text": "[SFX: running footsteps]",
-          "steps": "hero",
-          "gainDb": -4
+          "steps": "hero"
         }
       ]
     },
@@ -47,8 +45,7 @@
           "id": "s02",
           "at": 218,
           "text": "[SFX: heavy stone block slams into a wooden stop, one low thud with short stone crack, no music]",
-          "seconds": 1.0,
-          "gainDb": 6
+          "seconds": 1.0
         }
       ]
     },
@@ -66,15 +63,13 @@
           "id": "s03",
           "at": 116,
           "text": "[SFX: small ball thrown fast, one short whoosh, dry, no music]",
-          "seconds": 0.5,
-          "gainDb": -8
+          "seconds": 0.5
         },
         {
           "id": "s04",
           "at": 201,
           "text": "[SFX: rubber ball bounces once on concrete, dry, no music]",
-          "seconds": 0.5,
-          "gainDb": -2
+          "seconds": 0.5
         }
       ]
     }

@@ -11,7 +11,9 @@ from pathlib import Path
 from unittest import mock
 
 import build_timeline
-from build_timeline import assign_files, check, join_ranges, layout, measure, music_plan, mutes, quiet_edges, recipe, seamless, segments
+from build_timeline import assign_files, check, join_ranges, layout, music_plan, mutes, recipe, segments
+from master import master
+from mix_bus import BUSES, bus_copy, listen, music_copies, quiet_edges, seamless
 from plan_to_cues import music_map, scenes_from, sounds_from
 from sfx_library import Library
 
@@ -129,19 +131,19 @@ class Layout(unittest.TestCase):
         spans = [{"from": i * 100, "frames": 100} for i in range(5)]
         line = {"mute": True, "quiet": 20, "start": 68, "frames": 30}
         segs, quiet = music_plan(scenes, spans, [line])
-        self.assertEqual(segs, [{"track": "max_capers", "from": 0, "to": 400}, {"track": "dark_horror", "from": 400, "to": 500}])
+        self.assertEqual(segs, [{"track": "max_capers", "from": 0, "to": 394}, {"track": "dark_horror", "from": 394, "to": 500}])
         self.assertEqual(quiet, [[20, 98], [200, 300]])
 
-    def test_music_is_cut_a_third_of_a_second_before_the_punchline(self):
+    def test_music_has_a_third_of_a_second_of_silence_before_the_punchline(self):
         placed, _, _ = layout([({"id": "s", "frames": 10}, [clip("a", "voice", 0, 50), dict(clip("b", "voice", 0, 20), gap=48)])])
-        self.assertEqual((placed[1]["quiet"], placed[1]["start"]), (80, 98))
+        self.assertEqual((placed[1]["quiet"], placed[1]["start"]), (77, 98))
 
     def test_measure_skips_the_quiet_ends(self):
         """1s of tone with 0.3s of silence before and 0.5s after."""
         with tempfile.TemporaryDirectory() as tmp:
             raw = Path(tmp) / "raw.mp3"
             subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=d=1", "-af", "adelay=300,apad=pad_dur=0.5", str(raw)], check=True)
-            voice, effect = measure(raw, "voice"), measure(raw, "sfx")
+            voice, effect = (bus_copy(raw, Path(tmp) / f"{b}.wav", b) for b in ("voice", "primary"))
         self.assertAlmostEqual(voice["trim"], 18, delta=1)
         self.assertAlmostEqual(voice["frames"], 60, delta=2)
         self.assertEqual(effect["trim"], voice["trim"])
@@ -229,7 +231,7 @@ class Layout(unittest.TestCase):
                 self.assertEqual((e.missing(), e.new_music["bgm_001"]["waits"]), (3, True))
                 with self.assertRaises(SystemExit):
                     e.save("bgm_001", str(Path(tmp) / "6.mp3"))
-                with mock.patch.object(build_timeline, "ROOT", Path(tmp)), mock.patch.object(build_timeline, "render_copy", lambda source, name: name):
+                with mock.patch.object(build_timeline, "ROOT", Path(tmp)):
                     e.save("vo_001", str(Path(tmp) / "2.mp3"))
                     (Path(tmp) / "projects").symlink_to(tmp)
                     e = build_timeline.Episode(project)
@@ -238,6 +240,51 @@ class Layout(unittest.TestCase):
                     self.assertFalse(e.new_music["bgm_001"]["waits"])
             finally:
                 shutil.rmtree(work, ignore_errors=True)
+
+    def test_every_bus_hits_its_lane(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw = Path(tmp) / "raw.mp3"
+            for quiet in (-30, 0):
+                noise = f"anoisesrc=c=pink:d=2:a=0.5:seed=1,volume={quiet}dB"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", noise, str(raw)], check=True)
+                for name, bus in BUSES.items():
+                    out = Path(tmp) / f"{name}{quiet}.wav"
+                    bus_copy(raw, out, name)
+                    heard = listen(out)
+                    self.assertLessEqual(heard["peak"], bus["ceiling"] + 0.1, name)
+                    if heard["peak"] < bus["ceiling"] - 0.2 or name == "voice":
+                        self.assertAlmostEqual(heard[bus["by"]], bus["level"], delta=0.6, msg=name)
+
+    def test_panning_only_turns_the_far_side_down(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw, out = Path(tmp) / "raw.mp3", Path(tmp) / "out.wav"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=d=1", str(raw)], check=True)
+            bus_copy(raw, out, "primary", -0.35)
+            left, right = (listen(out, f"pan=stereo|c0=c{c}|c1=c{c}")["peak"] for c in (0, 1))
+        self.assertAlmostEqual(left - right, 3.74, delta=0.15)
+        sound = {"id": "a", "at": 0, "text": "[SFX: x]"}
+        check(sheet({**sound, "pan": 0.35}), CAST)
+        for bad in ({**sound, "pan": 1}, {"id": "a", "text": "hi", "pan": 0.1}, {**sound, "at": -4}):
+            with self.assertRaises(SystemExit):
+                check(sheet(bad), CAST)
+
+    def test_music_has_a_pocket_for_the_voice(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw, out = Path(tmp) / "raw.mp3", Path(tmp) / "m.wav"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=f=2500:d=3:r=48000", str(raw)], check=True)
+            pocket, _ = music_copies(raw, out, False)
+            self.assertAlmostEqual(listen(out)["I"] - listen(pocket)["I"], 3.5, delta=0.2)
+
+    def test_master(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raw, out = Path(tmp) / "raw.mp4", Path(tmp) / "out.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=64x64:d=6", "-f", "lavfi", "-i",
+                            "anoisesrc=c=pink:d=6:a=0.2:seed=1,volume=if(between(t\\,2\\,3)\\,0\\,1):eval=frame", "-c:a", "aac", str(raw)], check=True)
+            loud, peak = master(raw, out)
+            self.assertAlmostEqual(loud, -14, delta=0.5)
+            self.assertLessEqual(peak, -1)
+            log = subprocess.run(["ffmpeg", "-i", str(out), "-af", "silencedetect=n=-80dB:d=0.7", "-f", "null", "-"], capture_output=True, text=True).stderr
+            self.assertIn("silence_start: 2.", log)  # a comedy silence stays silent
 
     def test_join(self):
         self.assertEqual(join_ranges([(100, 150), (0, 60), (300, 320)]), [[0, 150], [300, 320]])
