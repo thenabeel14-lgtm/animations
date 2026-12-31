@@ -8,6 +8,16 @@
     "ambience"
   ],
   "sounds": {
+    "belly_bump": {
+      "file": "assets/sfx/impacts/belly_bump.mp3",
+      "category": "impacts",
+      "tags": [
+        "belly bump",
+        "soft body thump"
+      ],
+      "ms": 836,
+      "prompt": "a person bumps into a big soft belly, one deep soft padded thump with a small rubbery bounce, cartoon but natural, dry room, no voice, no music, no echo"
+    },
     "body_swoosh_by": {
       "file": "assets/sfx/whooshes/body_swoosh_by.mp3",
       "category": "whooshes",

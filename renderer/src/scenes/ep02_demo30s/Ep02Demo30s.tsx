@@ -178,7 +178,8 @@ const Picture = () => {
           ), MACHINE_X, 1500)}
           {box(() => <Actor at={vec(MAYA_X, 0)}><MayaRig expression={frame < clipAt("glide-v2").from + 20 ? "Spots the flaw" : "Told you so"} pose={alive(MAYA, frame, "maya", talkMaya(frame))} facing={mayaTurn(frame)} /></Actor>, MAYA_X)}
           {box(() => <Actor at={vec(tankX(frame), 0)}><TankRig expression={tankFace(frame)} pose={alive(tankPose(frame), frame, "tank", talkTank(frame))} facing={tankTurn(frame)} /></Actor>, tankX(frame))}
-          <MotionBlur positionAt={(f) => vec(maxX(f), -500)} samples={7} render={(f) => <MaxHere f={f} />} />
+          {/* Not on a cut: a camera jump isn't speed, and blurring across it leaves a ghost. */}
+          {cuts.includes(frame) || cuts.includes(frame - 1) ? <MaxHere f={frame} /> : <MotionBlur positionAt={(f) => vec(maxX(f), -500)} samples={7} render={(f) => <MaxHere f={f} />} />}
           {box(() => <Kettlebell at={vec(TANK_X + 430, 90)} scale={CAST_SCALE} />, TANK_X)}
           <EnvironmentFXLayer seed="hall" events={[]} steps={stepDust} />
         </ParallaxStage25D>

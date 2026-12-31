@@ -2,7 +2,7 @@
   "episode": "ep02_demo30s",
   "fps": 60,
   "totalFrames": 1800,
-  "clipsMissing": 1,
+  "clipsMissing": 0,
   "scenes": [
     {
       "id": "run",
@@ -343,11 +343,11 @@
       "kind": "sfx",
       "scene": "bump",
       "from": 1356,
-      "frames": 42,
+      "frames": 51,
       "trim": 0,
-      "ms": null,
-      "src": null,
-      "asset": null,
+      "ms": 836,
+      "src": "audio/sfx/impacts/belly_bump.wav",
+      "asset": "assets/sfx/impacts/belly_bump.mp3",
       "gainDb": 0,
       "text": "belly bump"
     },
